@@ -22,8 +22,8 @@ This release has 451 rows across 48 jurisdictions:
 | Status | Rows | Meaning |
 |---|---|---|
 | `required` | 203 | An official source states a requirement |
-| `none_in_law` | 53 | An official source says it is not required |
-| `not_found` | 195 | No official statement found |
+| `none_in_law` | 56 | An official source says it is not required |
+| `not_found` | 192 | No official statement found |
 
 A `not_found` row means we could not find an official source that answers that topic for that option, so we left it blank rather than guess. It does not mean the state has no rule.
 
@@ -38,7 +38,8 @@ Columns: `state, option_id, option_name, legal_basis, topic, rule, value, status
 
 ## How it was built
 
-- **Official sources only.** Every row comes from the state's own code, an enacted bill, or the state education department's site. Secondary summaries are never used as a source.
+- **Official sources only.** Every row comes from the state's own code, an enacted bill, the state education department's site, or a school district's or county's own homeschool page. Secondary summaries are never used as a source.
+- **Law and practice.** Where the law names one office but filings are handled elsewhere in practice (for example a district's home education office), the `note` gives both. A practice detail we could only find in an unofficial source is marked unconfirmed in the `note`, with "check with your district".
 - **Exact wording.** Each row quotes the source word for word (40 words or fewer) and records the date it was read (`read`).
 - **Two reviews.** For 43 jurisdictions, a second reviewer checked every row against its source. For Alabama, California, Michigan and Rhode Island, the quotes were checked word for word in a regular browser, because those sites block automated readers.
 - **Flagged limits.** Where the source is an enacted bill rather than the compiled code, or an archived copy, the `note` field says so.
@@ -51,7 +52,12 @@ Columns: `state, option_id, option_name, legal_basis, topic, rule, value, status
 
 Suggested citation:
 
-> Yearbound. (2026). US homeschool laws by state: open dataset (updated 2026-12-08). https://yearbound.org/homeschool-laws-dataset. CC BY 4.0.
+> Yearbound. (2026). US homeschool laws by state: open dataset (updated 2026-12-11). https://yearbound.org/homeschool-laws-dataset. CC BY 4.0.
+
+## Changes
+
+- **2026-12-11:** 94 rows in 44 states corrected after a Florida homeschool evaluator showed where the first release followed the statute but not practice. Notices now name where they are filed in practice, records rules quote the law's full lists instead of narrower paraphrases, rarely used legal routes are labelled as such, and the evaluation date in Florida follows the Florida Department of Education's FAQ.
+- **2026-12-08:** first release.
 
 ## Corrections
 
