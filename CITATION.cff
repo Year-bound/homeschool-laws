@@ -5,7 +5,7 @@ type: dataset
 authors:
   - name: "Yearbound"
     website: "https://yearbound.org"
-date-released: 2026-12-08
+date-released: 2026-12-11
 license: CC-BY-4.0
 url: "https://yearbound.org/homeschool-laws-dataset"
 repository-code: "https://github.com/Year-bound/homeschool-laws"

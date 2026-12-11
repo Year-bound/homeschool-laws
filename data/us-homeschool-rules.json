@@ -1,7 +1,7 @@
 {
  "license": "CC BY 4.0",
  "source": "Yearbound (yearbound.org/homeschool-laws-dataset)",
- "updated": "2026-12-08",
+ "updated": "2026-12-11",
  "rows": [
   {
    "state": "AK",
@@ -9,14 +9,14 @@
    "option_name": "Home school by parent or guardian",
    "legal_basis": "AS 14.30.010(b)(12)",
    "topic": "notice",
-   "rule": "No official statement found",
-   "value": "",
-   "status": "not_found",
-   "source_title": "",
-   "source_url": "",
-   "quote": "",
-   "read": "",
-   "note": ""
+   "rule": "A parent homeschool files nothing with the state or district.",
+   "value": "none",
+   "status": "none_in_law",
+   "source_title": "Alaska DEED, Guide for Establishing an Exempt, Religious or Other Private School (form 05-01-019)",
+   "source_url": "https://education.alaska.gov/forms/05-01-019.docx",
+   "quote": "Home schooling in Alaska no longer requires paper work.",
+   "read": "2026-12-11",
+   "note": "AS 14.30.010(b)(12) exempts a child \"being educated in the child's home by a parent or legal guardian\" and sets no filing. If the child is enrolled in a public school, tell the school the child is leaving. (Guide read from the Internet Archive copy of 2026-03-24; the live site refused our connection.)"
   },
   {
    "state": "AK",
@@ -106,7 +106,7 @@
    "source_url": "https://www.akleg.gov/basis/statutes.asp#14.45.110",
    "quote": "shall file an annual notice of enrollment in the school for the child with the local public school superintendent for the area in which the child resides on a form provided by the department.",
    "read": "2026-12-08",
-   "note": "Statute sets no filing date. The form is signed by the parent and the school's chief administrative officer (AS 14.45.110(a))."
+   "note": "Statute sets no filing date. The form is signed by the parent and the school's chief administrative officer (AS 14.45.110(a)). DEED's Guide for Establishing an Exempt, Religious or Other Private School (https://education.alaska.gov/forms/05-01-019.docx) says the school's own packet goes to DEED (\"The deadline for submission of a complete packet to DEED is October 15.\"), while the parent's enrollment form is \"to be filed only with the local school district superintendent.\" The November 15 date in that guide is for immunization records sent to the state health department, not a DEED deadline. The same guide says: \"If all of the students in your school are members of your immediate family, then you are home schooling.\" (Guide read from the Internet Archive copy of 2026-03-24; the live site refused our connection.) Most families learning at home use the parent homeschool or a public correspondence program; DEED's correspondence school report (January 2025, https://www.akleg.gov/basis/get_documents.asp?docid=2644) counts 22,959 correspondence students."
   },
   {
    "state": "AK",
@@ -376,7 +376,7 @@
    "source_url": "https://alaleg.gov/code-of-alabama?section=16-28-3",
    "quote": "every child attending a church school as defined in Section 16-28-1 is exempt from the requirements of this section, provided the child complies with enrollment and reporting procedures specified in Section 16-28-7.",
    "read": "2026-12-08",
-   "note": ""
+   "note": "§ 16-28-7 could not be re-read on 2026-12-11 (alaleg.gov loads the text by script), so how often the church school enrollment form is filed and which office takes it are unconfirmed from an official source. In practice a school system's attendance or student services office often handles it (seen only in district form search results, unconfirmed). Check with your school system's central office."
   },
   {
    "state": "AL",
@@ -549,14 +549,14 @@
    "option_name": "Home school",
    "legal_basis": "Ark. Code §§ 6-15-501 to -509; 6 CAR Part 33",
    "topic": "notice",
-   "rule": "The notice of intent is submitted by August 15, or five school days before withdrawing a student during the school year.",
-   "value": "by Aug 15 yearly; 5 school days before mid-year withdrawal",
+   "rule": "The parent files a notice of intent with the superintendent of the resident school district by August 15 each year, or five school days before withdrawing a student during the school year; DESE's online portal is the preferred way to file.",
+   "value": "by Aug 15 yearly, to district superintendent (online portal preferred, or paper); 5 school days before mid-year withdrawal",
    "status": "required",
    "source_title": "6 CAR Part 33, Rules Governing Home Schools (DESE, 03/25/2026)",
    "source_url": "https://dese.ade.arkansas.gov/Files/Home_Schools_6CARpt.33_Legal.pdf",
    "quote": "must be submitted by August 15 or, subject to the provisions of 6 CAR § 33-103(c) – (f), five (5) school days prior to withdrawing the student during the school year.",
-   "read": "2026-12-08",
-   "note": "Filed with the superintendent of the resident school district (6 CAR § 33-104(a)); notice is given at the beginning of each school year (§ 33-103(a)(2)). The five-day wait can be waived by the superintendent or school board."
+   "read": "2026-12-11",
+   "note": "Filed with the superintendent of the resident school district (6 CAR § 33-104(a)); notice is given at the beginning of each school year (§ 33-103(a)(2)). In practice: DESE's NOI page says \"Parents may complete the NOI form online or on paper, as outlined below:\"; the 2026-27 NOI form calls the online system (noihs.ade.arkansas.gov, with a parent account) the \"preferred method\", and the notice goes to the district. For help with a paper form, the form says to contact the superintendent's office and \"ask to speak with the home school coordinator.\" Five-day wait: the superintendent or school board can waive it. DESE memo COM-25-076 (June 3, 2025, https://adecm.ade.arkansas.gov/ViewApprovedMemo.aspx?Id=5745): \"When submitting an NOI, parents will now be allowed to check a box and request the five-day wait period to be waived.\" and \"The child must be in attendance during the five (5) school day waiting period (ACA 6-15-201).\" The same memo lists reasons a student is ineligible for home school, including \"If a registered sex offender resides in the home.\" (Ark. Code § 6-15-508, cited by DESE; code text not read) and \"Open FINS/Truancy cases.\""
   },
   {
    "state": "AR",
@@ -639,14 +639,14 @@
    "option_name": "Homeschool",
    "legal_basis": "A.R.S. § 15-802",
    "topic": "notice",
-   "rule": "The parent files an affidavit of intent within 30 days of the child beginning homeschool.",
-   "value": "within 30 days of start",
+   "rule": "The parent files an affidavit of intent with the county school superintendent within 30 days of the child beginning homeschool; county forms ask for it notarized, which is county practice, not in the statute.",
+   "value": "within 30 days of start, to county school superintendent (county forms: notarized)",
    "status": "required",
    "source_title": "A.R.S. § 15-802 School instruction; exceptions",
    "source_url": "https://www.azleg.gov/ars/15/00802.htm",
    "quote": "An affidavit of intent shall be filed within thirty days from the time the child begins to attend a private school or homeschool",
-   "read": "2026-12-08",
-   "note": "Filed with the county school superintendent (§ 15-802(B)(2)); not required again unless instruction stops and resumes (§ 15-802(C)). The county superintendent must also be notified within 30 days of termination (§ 15-802(C)). Proof of identity and age is also due under § 15-828 (not quoted here)."
+   "read": "2026-12-11",
+   "note": "Filed with the county school superintendent (§ 15-802(B)(2)); not required again unless instruction stops and resumes (§ 15-802(C)). The county superintendent must also be notified within 30 days of termination (§ 15-802(C)); Maricopa takes its withdrawal form by mail or email. Notarization: § 15-802 says only \"affidavit\", but county offices ask for a notarized form. Maricopa County School Superintendent: \"Print and complete the affidavit, which must be notarized.\" (free notary by appointment); Maricopa files online through its Homeschool Connect app, by mail, or in person by appointment. Pima County's form (Sept 2023): \"Send the notarized original document to the Pima County School Superintendent's Office\". Other counties: check with your county office. Proof of identity and age is also due within 30 days under § 15-828(B): a certified copy (not a photocopy) of the birth certificate, other reliable proof (baptismal certificate, an application for a social security number, or original school registration records, with an affidavit), or an agency letter; the office copies it and returns the original (§ 15-828(C))."
   },
   {
    "state": "AZ",
@@ -819,14 +819,14 @@
    "option_name": "Home-based private school (Private School Affidavit)",
    "legal_basis": "Cal. Educ. Code §§ 48222, 33190",
    "topic": "notice",
-   "rule": "A home-based private school files an affidavit with the Superintendent of Public Instruction between October 1 and 15 each year.",
-   "value": "Oct 1–15 yearly",
+   "rule": "The law says a home-based private school files an affidavit with the Superintendent of Public Instruction between October 1 and 15 each year.",
+   "value": "Oct 1–15 yearly (law)",
    "status": "required",
    "source_title": "Cal. Educ. Code § 33190",
    "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=EDC&sectionNum=33190",
    "quote": "shall between the first and 15th day of October of each year, commencing on October 1, 1967, file with the Superintendent of Public Instruction an affidavit or statement, under penalty of perjury",
    "read": "2026-12-08",
-   "note": ""
+   "note": "In practice the affidavit is filed online in the California Department of Education's Private School Affidavit system, with an email confirmation. CDE's Private School Affidavit FAQ (https://www.cde.ca.gov/sp/ps/psafaq.asp) is reported to accept filings from August 1 to June 30, so a school starting mid-year files when it starts and one that files August 1–September 30 doesn't refile in October. Unconfirmed: CDE blocks automated reading, and these points were seen only as CDE's text in search results on 2026-12-11; check CDE's page."
   },
   {
    "state": "CA",
@@ -999,14 +999,14 @@
    "option_name": "Home instruction (equivalent instruction; \"parent-managed learning\" from July 1, 2027)",
    "legal_basis": "Conn. Gen. Stat. § 10-184; Public Act 26-37",
    "topic": "notice",
-   "rule": "Starting with the 2028-29 school year, the parent must complete an intent to educate form by October 1 each year saying whether the child will be in public school, a nonpublic school, or parent-managed learning.",
-   "value": "annual intent to educate form (from 2028-29)",
+   "rule": "Starting with the 2028-29 school year, by October 1 each year, the parent of a child being instructed through parent-managed learning who will be five on or before September 1, or for whom an intent to educate form or a withdrawal form was completed for the prior school year, or for whom an option form for the prior school year was signed, completes an intent to educate form; a family that moves into a district completes one within 14 days.",
+   "value": "intent to educate form by Oct 1 yearly (from 2028-29; listed children only); within 14 days of moving in",
    "status": "required",
    "source_title": "Conn. Public Act 26-37 (HB 5468), An Act Concerning the Provision of Parent-Managed Learning",
    "source_url": "https://www.cga.ct.gov/2026/ACT/PA/PDF/2026PA-00037-R00HB-05468-PA.PDF",
    "quote": "shall annually cause to be completed an intent to educate form to indicate whether such child will be enrolled in a public school, attending a nonpublic school or instructed through parent-managed learning for the school year.",
-   "read": "2026-12-08",
-   "note": "Future-dated: PA 26-37 § 1(c)(1) applies this \"for the school year commencing July 1, 2028, and each school year thereafter, on or before October first of each school year\". Section 1 takes effect July 1, 2027. PA 26-37 § 1 takes effect July 1, 2027; the annual form applies from the 2028-29 school year. The form goes to the school district office for the town of residence and may be filed electronically. From July 1, 2027, withdrawing a child from public school for parent-managed learning takes an in-person withdrawal form and a DCF records check of adults in the home before it is effective. Current law (to June 30, 2027) has no notice duty; the SDE page only asks parents to notify the district. Source is the enacted bill text, not the compiled code: later amendments can't be ruled out."
+   "read": "2026-12-11",
+   "note": "Future-dated: PA 26-37 § 1 takes effect July 1, 2027; the form applies \"for the school year commencing July 1, 2028, and each school year thereafter\" (§ 1(c)(1)); movers: § 1(c)(3). The form goes to the school district office for the town of residence and \"may be completed and submitted electronically to the school district office.\" From the 2027-28 year, withdrawing a child from public school for parent-managed learning takes an in-person withdrawal form and a DCF records check of adults in the home; the withdrawal \"shall not be effective until the superintendent of schools, or the superintendent's designee, notifies such parent or guardian\", which must happen within five business days of starting the check (§ 1(e)(2)). Current law (to June 30, 2027) has no notice duty; the SDE page only asks parents to notify the district. In practice many districts have their own notice form: SDE's intent to homeschool sample form says \"OBTAIN DISTRICT FORM FROM LOCAL SUPERINTENDENT'S OFFICE\", and that sample asks for instruction days and a portfolio review date the law doesn't require. As of December 11, 2026, SDE has not posted the PA 26-37 forms (due by July 1, 2027). Source is the enacted bill text, not the compiled code: later amendments can't be ruled out."
   },
   {
    "state": "CT",
@@ -1269,14 +1269,14 @@
    "option_name": "Multi-family homeschool",
    "legal_basis": "14 Del. C. §§ 2703, 2703A, 2704",
    "topic": "notice",
-   "rule": "Homeschools count as nonpublic schools, and persons conducting nonpublic schools submit a statement of pupil enrollment to the Department of Education every year by September 30.",
+   "rule": "Homeschools count as nonpublic schools, and persons conducting nonpublic schools submit a statement of pupil enrollment to the Department of Education every year by September 30; for a multi-family homeschool, its liaison does the registration and reporting.",
    "value": "enrollment by Sep 30 yearly; attendance by Jul 31 yearly",
    "status": "required",
    "source_title": "14 Del. C. ch. 27 subch. I (§§ 2703, 2703A, 2704)",
    "source_url": "https://delcode.delaware.gov/title14/c027/sc01/index.html",
    "quote": "(b) Such persons shall also submit annually, no later than September 30, a statement of pupil enrollment on such forms as prescribed by the Department of Education.",
    "read": "2026-12-08",
-   "note": "\"Such persons\" are those conducting nonpublic schools (§ 2704(a)); § 2703A(a) says a homeschool is considered a nonpublic school. § 2704(a) also requires an end-of-year attendance report on or before July 31. How a new homeschool first registers is on DOE pages that were blocked (Cloudflare) and is not covered. For multi-family homeschools, § 2703A(b)(1) says one person acts as liaison to the Department for reporting enrollment and attendance for all families."
+   "note": "\"Such persons\" are those conducting nonpublic schools (§ 2704(a)); § 2703A(a) says a homeschool is considered a nonpublic school. § 2704(a) also requires an end-of-year attendance report on or before July 31. § 2703A(b)(1) says one person acts as liaison to the Department for reporting enrollment and attendance for all families. In practice, families joining a multi-family homeschool don't register their own school: DDOE's Register for a Nonpublic School page (https://education.delaware.gov/families/k12/homeschools-and-private-schools/opening-a-nonpublic-school/) says \"For multi-family homeschools, the school’s liaison/administrator is responsible for registration, reporting, and enrollment. They will add students to the multi-family homeschool as part of the enrollment process and provide the parent/guardian with a copy of the acknowledgement page.\" (Read from the Internet Archive copy of 2026-08-14; the live page refused our connection.)"
   },
   {
    "state": "DE",
@@ -1356,7 +1356,7 @@
   {
    "state": "DE",
    "option_id": "single-family-coordinated",
-   "option_name": "Single-family homeschool coordinated with the local school district",
+   "option_name": "Single-family homeschool coordinated with the local school district (in the law; not one of DDOE's two main types)",
    "legal_basis": "14 Del. C. §§ 2703, 2703A, 2704",
    "topic": "notice",
    "rule": "Homeschools count as nonpublic schools, and persons conducting nonpublic schools submit a statement of pupil enrollment to the Department of Education every year by September 30.",
@@ -1366,12 +1366,12 @@
    "source_url": "https://delcode.delaware.gov/title14/c027/sc01/index.html",
    "quote": "(b) Such persons shall also submit annually, no later than September 30, a statement of pupil enrollment on such forms as prescribed by the Department of Education.",
    "read": "2026-12-08",
-   "note": "\"Such persons\" are those conducting nonpublic schools (§ 2704(a)); § 2703A(a) says a homeschool is considered a nonpublic school. § 2704(a) also requires an end-of-year attendance report on or before July 31. How a new homeschool first registers is on DOE pages that were blocked (Cloudflare) and is not covered."
+   "note": "\"Such persons\" are those conducting nonpublic schools (§ 2704(a)); § 2703A(a) says a homeschool is considered a nonpublic school. § 2704(a) also requires an end-of-year attendance report on or before July 31. How a new homeschool first registers is on DOE pages that were blocked (Cloudflare) and is not covered. This option is in the law (§ 2703A) but DDOE's Nonpublic Schools page (https://education.delaware.gov/families/k12/homeschools-and-private-schools/) says \"There are two main types of homeschool; single-family and multi-family.\" (Read from the Internet Archive copy of 2026-08-25; the live page refused our connection.) Check with your district whether it offers this option."
   },
   {
    "state": "DE",
    "option_id": "single-family-coordinated",
-   "option_name": "Single-family homeschool coordinated with the local school district",
+   "option_name": "Single-family homeschool coordinated with the local school district (in the law; not one of DDOE's two main types)",
    "legal_basis": "14 Del. C. §§ 2703, 2703A, 2704",
    "topic": "subjects",
    "rule": "The local superintendent must determine in writing that the child gets regular and thorough instruction in the subjects prescribed for Delaware public schools, using a superintendent-approved curriculum.",
@@ -1381,12 +1381,12 @@
    "source_url": "https://delcode.delaware.gov/title14/c027/sc01/index.html",
    "quote": "The local superintendent shall determine in writing that the student is or will be provided with regular and thorough instruction by the student’s parent or legal guardian in the subjects prescribed for the public schools of the State",
    "read": "2026-12-08",
-   "note": ""
+   "note": "This option is in the law (§ 2703A) but DDOE's Nonpublic Schools page (https://education.delaware.gov/families/k12/homeschools-and-private-schools/) says \"There are two main types of homeschool; single-family and multi-family.\" (Read from the Internet Archive copy of 2026-08-25; the live page refused our connection.) Check with your district whether it offers this option."
   },
   {
    "state": "DE",
    "option_id": "single-family-coordinated",
-   "option_name": "Single-family homeschool coordinated with the local school district",
+   "option_name": "Single-family homeschool coordinated with the local school district (in the law; not one of DDOE's two main types)",
    "legal_basis": "14 Del. C. §§ 2703, 2703A, 2704",
    "topic": "days_hours",
    "rule": "No official statement found",
@@ -1401,7 +1401,7 @@
   {
    "state": "DE",
    "option_id": "single-family-coordinated",
-   "option_name": "Single-family homeschool coordinated with the local school district",
+   "option_name": "Single-family homeschool coordinated with the local school district (in the law; not one of DDOE's two main types)",
    "legal_basis": "14 Del. C. §§ 2703, 2703A, 2704",
    "topic": "assessment",
    "rule": "No official statement found",
@@ -1416,7 +1416,7 @@
   {
    "state": "DE",
    "option_id": "single-family-coordinated",
-   "option_name": "Single-family homeschool coordinated with the local school district",
+   "option_name": "Single-family homeschool coordinated with the local school district (in the law; not one of DDOE's two main types)",
    "legal_basis": "14 Del. C. §§ 2703, 2703A, 2704",
    "topic": "records",
    "rule": "No official statement found",
@@ -1431,7 +1431,7 @@
   {
    "state": "DE",
    "option_id": "single-family-coordinated",
-   "option_name": "Single-family homeschool coordinated with the local school district",
+   "option_name": "Single-family homeschool coordinated with the local school district (in the law; not one of DDOE's two main types)",
    "legal_basis": "14 Del. C. §§ 2703, 2703A, 2704",
    "topic": "teacher",
    "rule": "No official statement found",
@@ -1449,14 +1449,14 @@
    "option_name": "Home education program",
    "legal_basis": "Fla. Stat. § 1002.41",
    "topic": "notice",
-   "rule": "The parent files a notice of intent in the county district school superintendent's office within 30 days of establishing the home education program.",
-   "value": "within 30 days of start; termination within 30 days of end",
+   "rule": "The parent files a signed written notice of intent with the county school district within 30 days of starting home education; the law names the district school superintendent's office, and in practice each district's home education office handles it.",
+   "value": "within 30 days of start, to the district (home education office); termination within 30 days of end",
    "status": "required",
    "source_title": "Fla. Stat. § 1002.41 Home education programs (2026)",
    "source_url": "https://www.flsenate.gov/Laws/Statutes/2026/1002.41",
    "quote": "The notice must be filed in the district school superintendent’s office within 30 days of the establishment of the home education program.",
-   "read": "2026-12-08",
-   "note": ""
+   "read": "2026-12-11",
+   "note": "Law says the district school superintendent's office; in practice every district has a home education office or contact that handles notices (FLDOE's FAQ, q19, refers parents to \"the local district home education office\"). FLDOE FAQ q2a: districts should verify receipt; keep a copy and proof the district received it. Moving to another Florida county is a transfer, not a termination (FAQ q2g)."
   },
   {
    "state": "FL",
@@ -1494,14 +1494,14 @@
    "option_name": "Home education program",
    "legal_basis": "Fla. Stat. § 1002.41",
    "topic": "assessment",
-   "rule": "The parent chooses the evaluation method and files a copy of the evaluation every year with the district school superintendent's office in the county where the student lives.",
-   "value": "annual evaluation, filed yearly",
+   "rule": "The parent picks one of the law's five evaluation methods and files a copy of the evaluation with the district every year; FLDOE reads \"annually\" as due by the anniversary of the notice of intent.",
+   "value": "annual evaluation, due by the notice-of-intent anniversary",
    "status": "required",
-   "source_title": "Fla. Stat. § 1002.41 Home education programs (2026)",
-   "source_url": "https://www.flsenate.gov/Laws/Statutes/2026/1002.41",
-   "quote": "The parent shall select the method of evaluation and shall file a copy of the evaluation annually with the district school superintendent’s office in the county in which the student resides.",
-   "read": "2026-12-08",
-   "note": "Statute sets no filing date. Five methods: certified-teacher portfolio review, nationally normed test, state assessment, licensed psychologist, or another agreed tool."
+   "source_title": "FLDOE Parent Home Education Frequently Asked Questions (revised December 2026), question 20",
+   "source_url": "https://www.fldoe.org/core/fileparse.php/4866/urlt/ParentHomeEdFAQ.pdf",
+   "quote": "“Annually” is defined in Florida Statute as one year from the date of the Letter of Intent, therefore the parent may submit as close to that start date as possible.",
+   "read": "2026-12-11",
+   "note": "Law (Fla. Stat. § 1002.41(1)(f)) says only that the parent \"shall file a copy of the evaluation annually with the district school superintendent’s office in the county in which the student resides\"; in practice it goes to the district's home education office, and each child's date is their own. Methods: review by a teacher holding \"a valid regular Florida certificate to teach academic subjects at the elementary or secondary level\", a nationally normed test, a state assessment, a licensed psychologist or school psychologist (s. 490.003(7) or (8)), or another tool agreed with the superintendent."
   },
   {
    "state": "FL",
@@ -1509,14 +1509,14 @@
    "option_name": "Home education program",
    "legal_basis": "Fla. Stat. § 1002.41",
    "topic": "records",
-   "rule": "The parent decides what goes in the portfolio, keeps it for 2 years, and makes it available for inspection if the district school superintendent asks.",
-   "value": "portfolio, keep 2 years",
+   "rule": "The parent keeps a portfolio: a log made as instruction happens that names reading materials by title, and samples of any writings, worksheets, workbooks, or creative materials used or developed by the student; kept 2 years and shown to the superintendent on 15 days' written notice if asked.",
+   "value": "portfolio (log + samples of any writings, worksheets, workbooks, or creative materials), keep 2 years",
    "status": "required",
    "source_title": "Fla. Stat. § 1002.41 Home education programs (2026)",
    "source_url": "https://www.flsenate.gov/Laws/Statutes/2026/1002.41",
-   "quote": "The parent shall determine the content of the portfolio, preserve it for 2 years, and make it available for inspection, if requested, by the district school superintendent",
-   "read": "2026-12-08",
-   "note": ""
+   "quote": "A log of educational activities that is made contemporaneously with the instruction and that designates by title any reading materials used. 2. Samples of any writings, worksheets, workbooks, or creative materials used or developed by the student.",
+   "read": "2026-12-11",
+   "note": "The statute's list covers materials the student used, not only finished work. The parent determines the content, preserves it for 2 years, and makes it available for inspection if requested, upon 15 days’ written notice (s. 1002.41(1)(e)); the superintendent isn't required to inspect it."
   },
   {
    "state": "FL",
@@ -1530,13 +1530,13 @@
    "source_title": "Fla. Stat. § 1002.41 Home education programs (2026)",
    "source_url": "https://www.flsenate.gov/Laws/Statutes/2026/1002.41",
    "quote": "The parent is not required to hold a valid regular Florida teaching certificate.",
-   "read": "2026-12-08",
-   "note": "An evaluator using the portfolio-review method must hold a Florida teaching certificate."
+   "read": "2026-12-11",
+   "note": "Evaluators are not the parent: a portfolio-review evaluator must hold \"a valid regular Florida certificate to teach academic subjects at the elementary or secondary level\" (s. 1002.41(1)(f)1); a psychologist evaluator is licensed under s. 490.003(7) or (8)."
   },
   {
    "state": "FL",
    "option_id": "private-school",
-   "option_name": "Private school (incl. umbrella schools)",
+   "option_name": "Private school located in Florida (incl. umbrella schools)",
    "legal_basis": "Fla. Stat. § 1002.42",
    "topic": "notice",
    "rule": "No official statement found",
@@ -1551,7 +1551,7 @@
   {
    "state": "FL",
    "option_id": "private-school",
-   "option_name": "Private school (incl. umbrella schools)",
+   "option_name": "Private school located in Florida (incl. umbrella schools)",
    "legal_basis": "Fla. Stat. § 1002.42",
    "topic": "subjects",
    "rule": "No official statement found",
@@ -1566,7 +1566,7 @@
   {
    "state": "FL",
    "option_id": "private-school",
-   "option_name": "Private school (incl. umbrella schools)",
+   "option_name": "Private school located in Florida (incl. umbrella schools)",
    "legal_basis": "Fla. Stat. § 1002.42",
    "topic": "days_hours",
    "rule": "No official statement found",
@@ -1581,7 +1581,7 @@
   {
    "state": "FL",
    "option_id": "private-school",
-   "option_name": "Private school (incl. umbrella schools)",
+   "option_name": "Private school located in Florida (incl. umbrella schools)",
    "legal_basis": "Fla. Stat. § 1002.42",
    "topic": "assessment",
    "rule": "No official statement found",
@@ -1596,7 +1596,7 @@
   {
    "state": "FL",
    "option_id": "private-school",
-   "option_name": "Private school (incl. umbrella schools)",
+   "option_name": "Private school located in Florida (incl. umbrella schools)",
    "legal_basis": "Fla. Stat. § 1002.42",
    "topic": "records",
    "rule": "No official statement found",
@@ -1611,7 +1611,7 @@
   {
    "state": "FL",
    "option_id": "private-school",
-   "option_name": "Private school (incl. umbrella schools)",
+   "option_name": "Private school located in Florida (incl. umbrella schools)",
    "legal_basis": "Fla. Stat. § 1002.42",
    "topic": "teacher",
    "rule": "No official statement found",
@@ -1716,7 +1716,7 @@
   {
    "state": "FL",
    "option_id": "private-tutor",
-   "option_name": "Private tutoring program",
+   "option_name": "Private tutoring program (rarely used; not the same as hiring a tutor under home education)",
    "legal_basis": "Fla. Stat. § 1002.43",
    "topic": "notice",
    "rule": "No official statement found",
@@ -1731,7 +1731,7 @@
   {
    "state": "FL",
    "option_id": "private-tutor",
-   "option_name": "Private tutoring program",
+   "option_name": "Private tutoring program (rarely used; not the same as hiring a tutor under home education)",
    "legal_basis": "Fla. Stat. § 1002.43",
    "topic": "subjects",
    "rule": "No official statement found",
@@ -1746,7 +1746,7 @@
   {
    "state": "FL",
    "option_id": "private-tutor",
-   "option_name": "Private tutoring program",
+   "option_name": "Private tutoring program (rarely used; not the same as hiring a tutor under home education)",
    "legal_basis": "Fla. Stat. § 1002.43",
    "topic": "days_hours",
    "rule": "The tutor requires students to be in actual attendance for the minimum term in s. 1011.60(2): 180 actual teaching days or the hourly equivalent.",
@@ -1756,12 +1756,12 @@
    "source_url": "https://www.flsenate.gov/Laws/Statutes/2026/1011.60",
    "quote": "Operate all schools for a term of 180 actual teaching days or the equivalent on an hourly basis as specified by rules of the State Board of Education each school year.",
    "read": "2026-12-08",
-   "note": "Applied to tutoring by § 1002.43(1)(c): students must be in actual attendance for the minimum length of time prescribed by s. 1011.60(2)."
+   "note": "Applied to tutoring by § 1002.43(1)(c): students must be in actual attendance for the minimum length of time prescribed by s. 1011.60(2). Rarely used by homeschool families; almost all Florida homeschoolers use the home education program, where hiring a tutor doesn't bring these rules."
   },
   {
    "state": "FL",
    "option_id": "private-tutor",
-   "option_name": "Private tutoring program",
+   "option_name": "Private tutoring program (rarely used; not the same as hiring a tutor under home education)",
    "legal_basis": "Fla. Stat. § 1002.43",
    "topic": "assessment",
    "rule": "No official statement found",
@@ -1776,7 +1776,7 @@
   {
    "state": "FL",
    "option_id": "private-tutor",
-   "option_name": "Private tutoring program",
+   "option_name": "Private tutoring program (rarely used; not the same as hiring a tutor under home education)",
    "legal_basis": "Fla. Stat. § 1002.43",
    "topic": "records",
    "rule": "The private tutor keeps and prepares records as required by s. 1003.23(2).",
@@ -1786,12 +1786,12 @@
    "source_url": "https://www.flsenate.gov/Laws/Statutes/2026/1002.43",
    "quote": "Private tutors shall keep and prepare records in accordance with the provisions of s. 1003.23 (2).",
    "read": "2026-12-08",
-   "note": "Duty falls on the tutor; s. 1003.23 itself was not read for this row."
+   "note": "Duty falls on the tutor; s. 1003.23 itself was not read for this row. Rarely used by homeschool families; almost all Florida homeschoolers use the home education program, where hiring a tutor doesn't bring these rules."
   },
   {
    "state": "FL",
    "option_id": "private-tutor",
-   "option_name": "Private tutoring program",
+   "option_name": "Private tutoring program (rarely used; not the same as hiring a tutor under home education)",
    "legal_basis": "Fla. Stat. § 1002.43",
    "topic": "teacher",
    "rule": "The tutor must hold a valid Florida certificate to teach the subjects or grades taught.",
@@ -1801,7 +1801,7 @@
    "source_url": "https://www.flsenate.gov/Laws/Statutes/2026/1002.43",
    "quote": "Holds a valid Florida certificate to teach the subjects or grades in which instruction is given.",
    "read": "2026-12-08",
-   "note": ""
+   "note": "Rarely used by homeschool families; almost all Florida homeschoolers use the home education program, where hiring a tutor doesn't bring these rules."
   },
   {
    "state": "GA",
@@ -1815,8 +1815,8 @@
    "source_title": "Georgia HB 530 (2019, as passed), amending O.C.G.A. § 20-2-690(c)(1)",
    "source_url": "https://gov.georgia.gov/document/signed-legislation/hb-530pdf/download",
    "quote": "The parent, parents, or guardian must submit within 30 days after the establishment of a home study program and by September 1 annually thereafter a declaration of intent to utilize a home study program to the Department of Education",
-   "read": "2026-12-08",
-   "note": "Source is the signed 2019 bill text amending § 20-2-690(c)(1); written or electronic filing allowed. The current codified text (hosted by LexisNexis) was not opened. Source is the enacted bill text, not the compiled code: later amendments can't be ruled out."
+   "read": "2026-12-11",
+   "note": "Source is the signed 2019 bill text amending § 20-2-690(c)(1); written or electronic filing allowed. The current codified text (hosted by LexisNexis) was not opened. Source is the enacted bill text, not the compiled code: later amendments can't be ruled out. Withdrawing from public school: 2025 HB 268 (as passed, https://gov.georgia.gov/document/2025-signed-legislation/hb-268/download, read 2026-12-11) rewrote O.C.G.A. § 20-2-785. If a student withdrawn \"without a declaration filed pursuant to subsection (c) of Code Section 20-2-690\" misses 30 consecutive days, \"the school shall refer the matter to the Division of Family and Children Services\" and the RESA student affairs officer; \"presentation of a copy of such filed declaration shall satisfy the assessment requirements of this paragraph\". The old rule was 45 days; some school pages still say 45."
   },
   {
    "state": "GA",
@@ -1899,14 +1899,14 @@
    "option_name": "Home schooling",
    "legal_basis": "HRS § 302A-1132; HAR §§ 8-12-13 to 8-12-22",
    "topic": "notice",
-   "rule": "The parent gives the local public school principal a notice of intent to home educate before starting, on Form 4140 or in a letter.",
-   "value": "before starting; not yearly if progress reports filed",
+   "rule": "The parent gives the local public school principal a notice of intent to home educate before starting, on Form 4140 or in a letter; the principal and the district (complex area) superintendent acknowledge it.",
+   "value": "before starting; once, new notice only when the child changes local public school",
    "status": "required",
    "source_title": "Haw. Admin. Rules Title 8 ch. 12 Compulsory Attendance Exceptions (Board of Education)",
    "source_url": "https://boe.hawaii.gov/wp-content/uploads/2024/07/12-Compulsory-Attendance-Exceptions.pdf",
    "quote": "The parent shall provide the local public school principal with a notice of intent to home educate the child before initiating home schooling.",
-   "read": "2026-12-08",
-   "note": "HAR § 8-12-13(c): no yearly resubmission if the annual progress report has been filed, except when the child moves to a different local public school."
+   "read": "2026-12-11",
+   "note": "HAR § 8-12-13(b): \"The notice of intent shall be acknowledged by the principal and the district superintendent.\" HAR § 8-12-13(c): no yearly resubmission if the annual progress report has been filed, \"except in cases where the child is transferring from one local public school to another\". HIDOE FAQ (rev. 2/2026, read 2026-12-11): a new notice goes to the new school's principal if \"Your family moves to another school’s geographic area; or Your child transitions to a different school level\"; the school returns the form after the principal and complex area superintendent have signed it."
   },
   {
    "state": "HI",
@@ -1986,7 +1986,7 @@
   {
    "state": "HI",
    "option_id": "alternative-program",
-   "option_name": "Alternative educational program other than home schooling (tutoring)",
+   "option_name": "Approved alternative educational program other than home schooling, e.g. tutoring (not described on HIDOE's homeschool page)",
    "legal_basis": "HRS § 302A-1132; HAR §§ 8-12-8 to 8-12-10",
    "topic": "notice",
    "rule": "The parent submits Form 4140 to the local public school with a planned curriculum, and the superintendent or designee must approve the program; the request is renewed every year.",
@@ -1996,12 +1996,12 @@
    "source_url": "https://boe.hawaii.gov/wp-content/uploads/2024/07/12-Compulsory-Attendance-Exceptions.pdf",
    "quote": "shall complete and submit Form 4140, Exceptions to Compulsory Education, to the local public school.",
    "read": "2026-12-08",
-   "note": "HAR § 8-12-8(a), (c)-(e)."
+   "note": "HAR § 8-12-8(a), (c)-(e). HIDOE's homeschool page does not describe this option; it covers home schooling only."
   },
   {
    "state": "HI",
    "option_id": "alternative-program",
-   "option_name": "Alternative educational program other than home schooling (tutoring)",
+   "option_name": "Approved alternative educational program other than home schooling, e.g. tutoring (not described on HIDOE's homeschool page)",
    "legal_basis": "HRS § 302A-1132; HAR §§ 8-12-8 to 8-12-10",
    "topic": "subjects",
    "rule": "No official statement found",
@@ -2016,7 +2016,7 @@
   {
    "state": "HI",
    "option_id": "alternative-program",
-   "option_name": "Alternative educational program other than home schooling (tutoring)",
+   "option_name": "Approved alternative educational program other than home schooling, e.g. tutoring (not described on HIDOE's homeschool page)",
    "legal_basis": "HRS § 302A-1132; HAR §§ 8-12-8 to 8-12-10",
    "topic": "days_hours",
    "rule": "Instruction must average approximately three hours per school day.",
@@ -2026,12 +2026,12 @@
    "source_url": "https://boe.hawaii.gov/wp-content/uploads/2024/07/12-Compulsory-Attendance-Exceptions.pdf",
    "quote": "The number of hours per week the child will spend in instruction which shall average approximately three hours per school day;",
    "read": "2026-12-08",
-   "note": ""
+   "note": "HIDOE's homeschool page does not describe this option; it covers home schooling only."
   },
   {
    "state": "HI",
    "option_id": "alternative-program",
-   "option_name": "Alternative educational program other than home schooling (tutoring)",
+   "option_name": "Approved alternative educational program other than home schooling, e.g. tutoring (not described on HIDOE's homeschool page)",
    "legal_basis": "HRS § 302A-1132; HAR §§ 8-12-8 to 8-12-10",
    "topic": "assessment",
    "rule": "The child must take part in the Statewide Testing Program (or comparable private testing), and the family submits a narrative progress report and report card at the end of each school year.",
@@ -2041,12 +2041,12 @@
    "source_url": "https://boe.hawaii.gov/wp-content/uploads/2024/07/12-Compulsory-Attendance-Exceptions.pdf",
    "quote": "Test scores are required for grades identified in the Statewide Testing Program. A child is eligible and required to participate in the Statewide Testing Program at the local public school.",
    "read": "2026-12-08",
-   "note": ""
+   "note": "HIDOE's homeschool page does not describe this option; it covers home schooling only."
   },
   {
    "state": "HI",
    "option_id": "alternative-program",
-   "option_name": "Alternative educational program other than home schooling (tutoring)",
+   "option_name": "Approved alternative educational program other than home schooling, e.g. tutoring (not described on HIDOE's homeschool page)",
    "legal_basis": "HRS § 302A-1132; HAR §§ 8-12-8 to 8-12-10",
    "topic": "records",
    "rule": "No official statement found",
@@ -2061,7 +2061,7 @@
   {
    "state": "HI",
    "option_id": "alternative-program",
-   "option_name": "Alternative educational program other than home schooling (tutoring)",
+   "option_name": "Approved alternative educational program other than home schooling, e.g. tutoring (not described on HIDOE's homeschool page)",
    "legal_basis": "HRS § 302A-1132; HAR §§ 8-12-8 to 8-12-10",
    "topic": "teacher",
    "rule": "Professional staff or tutors must have at least a bachelor's degree from an accredited college or university.",
@@ -2070,8 +2070,8 @@
    "source_title": "Haw. Admin. Rules Title 8 ch. 12 Compulsory Attendance Exceptions (Board of Education)",
    "source_url": "https://boe.hawaii.gov/wp-content/uploads/2024/07/12-Compulsory-Attendance-Exceptions.pdf",
    "quote": "Professional staff members or tutors, or both, providing instruction shall be persons who have at a minimum earned a bachelor's degree from an accredited college or university.",
-   "read": "2026-12-08",
-   "note": ""
+   "read": "2026-12-11",
+   "note": "HAR § 8-12-10(b): evidence goes to the local school principal with Form 4140 and includes names, addresses and telephone numbers of instructional personnel, any other place of employment, and \"Official transcripts verifying educational background.\" HIDOE's homeschool page does not describe this option."
   },
   {
    "state": "IA",
@@ -2079,14 +2079,14 @@
    "option_name": "Competent private instruction by a licensed practitioner (Option 1)",
    "legal_basis": "Iowa Code §§ 299A.1(2)(a)(1), 299A.2, 299.4",
    "topic": "notice",
-   "rule": "The parent files a report on district forms with the school district by September 1 of the school year the child will be under competent private instruction.",
+   "rule": "The parent files a report in duplicate on district forms with the school district by September 1, stating the child's name and age, the period of instruction, an outline of the course of study, texts used, and the instructor's name and address.",
    "value": "by Sep 1 yearly",
    "status": "required",
-   "source_title": "Iowa Code § 299.4 Reports as to private instruction (2026)",
-   "source_url": "https://www.legis.iowa.gov/docs/code/299.4.pdf",
+   "source_title": "Iowa Code 2026 § 299.4 Reports as to private instruction",
+   "source_url": "https://www.legis.iowa.gov/docs/code/2026/299.html",
    "quote": "shall furnish a report in duplicate on forms provided by the public school district, to the district by September 1 of the school year in which the child will be under competent private instruction.",
-   "read": "2026-12-08",
-   "note": "Not required when the child is in a district or accredited nonpublic school home school assistance program; the program files its own report."
+   "read": "2026-12-11",
+   "note": "§ 299.4: \"The term “outline of course of study” shall include subjects covered, lesson plans, and time spent on the areas of study.\" First-time filers also give immunization evidence and, for elementary-age children, a blood lead test. Law: a district or accredited nonpublic school home school assistance program (HSAP) files its own report (§ 299.4(2)). In practice, the Department's Form A (https://educate.iowa.gov/media/3767/download, \"Complete and return to the district office.\") is also filed for families joining the HSAP, by September 15, and asks them for less. Form A asks for less than the statute lists: the course of study only from families who dual enroll, or if the HSAP requires it."
   },
   {
    "state": "IA",
@@ -2176,7 +2176,7 @@
    "source_url": "https://www.legis.iowa.gov/docs/code/299A.pdf",
    "quote": "A parent, guardian, or legal custodian of a child of compulsory attendance age providing competent private instruction to the child may meet all of the following requirements:",
    "read": "2026-12-08",
-   "note": "The listed items are the 299.4 report, an annual evaluation, and reporting results by Aug 1. Families who opt in or dual enroll follow those deadlines."
+   "note": "The listed items are the 299.4 report, an annual evaluation, and reporting results by Aug 1. Families who opt in or dual enroll follow those deadlines. The § 299.4 report states the child's name and age, the period of instruction, an outline of the course of study (subjects covered, lesson plans, and time spent on the areas of study), texts used, and the instructor's name and address. In practice it is filed on the Department's Form A (https://educate.iowa.gov/media/3767/download), which asks for the course of study only from families who dual enroll or if the home school assistance program requires it."
   },
   {
    "state": "IA",
@@ -2220,8 +2220,8 @@
    "source_title": "Iowa Code ch. 299A Private Instruction (2026)",
    "source_url": "https://www.legis.iowa.gov/docs/code/299A.pdf",
    "quote": "A parent, guardian, or legal custodian of a child of compulsory attendance age providing competent private instruction to the child may meet all of the following requirements:",
-   "read": "2026-12-08",
-   "note": "If used: evaluation by May 31 and results to the district and Department by Aug 1 (§§ 299A.3, 299A.4)."
+   "read": "2026-12-11",
+   "note": "If used: evaluation by May 31 and results to the district and Department by Aug 1 (§§ 299A.3, 299A.4). Methods (§ 299A.4(1), (7)): \"a nationally recognized standardized achievement evaluation or other assessment tool developed or recognized by the department of education\" chosen from the Department's approved list, or instead a portfolio route reviewed by an Iowa-licensed practitioner the superintendent approves: \"A book of lesson plans, a diary, or other written record indicating the subjects taught and activities in which the child has been engaged\", plus a portfolio of the child's work \"including but not limited to\" a curriculum outline, homework copies and parent-produced evaluations, and any other completed assessments. A district or area education agency must give the evaluation at no cost if asked (§ 299A.4(6)). Source: https://www.legis.iowa.gov/docs/code/2026/299A.html (read 2026-12-11)."
   },
   {
    "state": "IA",
@@ -2356,7 +2356,7 @@
    "source_url": "https://www.sde.idaho.gov/about-us/departments/school-choice/home-school/",
    "quote": "There is no registration or sign up procedure required",
    "read": "2026-12-08",
-   "note": ""
+   "note": "No state filing. If your child is enrolled in a public school, check with the school or district about how it handles withdrawal; some districts use their own withdrawal form (not confirmed on official pages)."
   },
   {
    "state": "ID",
@@ -2445,8 +2445,8 @@
    "source_title": "ISBE, Illinois Homeschooling (PDF guide)",
    "source_url": "https://www.isbe.net/Documents/Illinois-Homeschooling.pdf",
    "quote": "There are no other forms, licenses, approvals, etc. that are required. ISBE no longer collects homeschool forms.",
-   "read": "2026-12-08",
-   "note": "ISBE PDF has no printed date (file metadata: modified 2023-03-15). Statute site ilga.gov timed out on 2026-12-08, so 105 ILCS 5/26-1 and 27-1 text was not read directly."
+   "read": "2026-12-11",
+   "note": "ISBE Homeschooling FAQs (May 2022), q4: \"Please notify the school the child is currently attending that you are withdrawing the student to home-school so the child is not marked absent and truant. The best way to do this is by sending a letter or email, or signing a withdrawal form and keeping a copy for yourself.\" Chicago: CPS asks families to file a voluntary Statement of Assurance yearly per child with CPS's Department of Policy, Ethics & Records (online form or email), not the school; CPS Board Policy 601.6 says parents are not required to cooperate. ISBE PDF has no printed date (file metadata: modified 2023-03-15)."
   },
   {
    "state": "IL",
@@ -2454,14 +2454,14 @@
    "option_name": "Homeschool as a private school",
    "legal_basis": "105 ILCS 5/26-1 and 27-1 (as cited by ISBE)",
    "topic": "subjects",
-   "rule": "Parents must provide instruction in English in language arts, mathematics, biological and physical science, social science, fine arts, and physical development and health.",
+   "rule": "The law (105 ILCS 5/26-1) requires the branches of education taught in the public schools, taught in English; ISBE reads these as the areas listed in 105 ILCS 5/27-1: language arts, mathematics, biological and physical science, social science, fine arts, and physical development and health.",
    "value": "language arts; mathematics; biological and physical science; social science; fine arts; physical development and health (in English)",
    "status": "required",
    "source_title": "ISBE, Illinois Homeschooling (PDF guide)",
    "source_url": "https://www.isbe.net/Documents/Illinois-Homeschooling.pdf",
    "quote": "Per 105 ILCS 5/26-1 and 27-1, you must provide instruction, in the English language, in the following subject areas:",
-   "read": "2026-12-08",
-   "note": "ISBE PDF has no printed date (file metadata: modified 2023-03-15). Statute site ilga.gov timed out on 2026-12-08, so 105 ILCS 5/26-1 and 27-1 text was not read directly."
+   "read": "2026-12-11",
+   "note": "105 ILCS 5/26-1 exempts a child at a private school where children are taught the branches of education taught to children of corresponding age and grade in the public schools, with instruction in English; it does not list the branches. The six areas are 27-1's list for public schools, applied by ISBE. Statute text read on an unofficial copy on 2026-12-11 because ilga.gov did not respond; not re-checked on ilga.gov. ISBE PDF has no printed date (file metadata: modified 2023-03-15)."
   },
   {
    "state": "IL",
@@ -2535,8 +2535,8 @@
    "source_title": "Indiana Department of Education: Indiana Homeschool Laws FAQ",
    "source_url": "https://www.in.gov/doe/files/Homeschool-FAQ-1.pdf",
    "quote": "Registration as a homeschool family is not required in the state of Indiana.",
-   "read": "2026-12-08",
-   "note": "High school students withdrawing to homeschool: the school asks the parent to sign a withdrawal form under IC 20-33-2-28.6; it is not a registration."
+   "read": "2026-12-11",
+   "note": "High school students withdrawing to homeschool: the school asks the parent to sign the State Board's \"Withdrawal to Non-Accredited Non-public School Located in Indiana\" form under IC 20-33-2-28.6; it is not a registration. IDOE FAQ: the IDOE verification email is attached only if available, and \"the form will still be considered complete with just the parent or guardian signature.\" IDOE's Homeschool Help Sheet says no homeschool number is needed before withdrawing."
   },
   {
    "state": "IN",
@@ -2589,14 +2589,14 @@
    "option_name": "Homeschool (non-public, non-accredited school)",
    "legal_basis": "IC 20-33-2-12, 20-33-2-20, 20-33-2-28",
    "topic": "records",
-   "rule": "Attendance records must be provided if the Secretary of Education or the local public school superintendent requests them.",
-   "value": "attendance records, on request",
+   "rule": "The homeschool keeps an accurate daily attendance record, used only to verify enrollment and attendance when the secretary of education or the superintendent of the school corporation where the nonpublic school is located asks.",
+   "value": "daily attendance record, shown on request",
    "status": "required",
-   "source_title": "Indiana Department of Education: Indiana Homeschool Laws FAQ",
-   "source_url": "https://www.in.gov/doe/files/Homeschool-FAQ-1.pdf",
-   "quote": "Attendance records must be provided upon the request of the Secretary of Education or the public school superintendent where the student resides.",
-   "read": "2026-12-08",
-   "note": "IC 20-33-2-20 requires an accurate daily attendance record."
+   "source_title": "Indiana Code 20-33-2-20 (2026)",
+   "source_url": "https://iga.in.gov/laws/2026/ic/titles/20#20-33-2-20",
+   "quote": "superintendent of the school corporation in which the nonpublic school is located",
+   "read": "2026-12-11",
+   "note": "Quote and wording recorded from the statute in today's guide check (iga.in.gov is a script-only site and did not render for this sync). IDOE's FAQ puts it as \"Attendance records must be provided upon the request of the Secretary of Education or the public school superintendent where the student resides.\" IDOE's Help Sheet names the local superintendent and the State Attendance Officer. No special form is required."
   },
   {
    "state": "IN",
@@ -2619,14 +2619,14 @@
    "option_name": "Non-accredited private school (homeschool)",
    "legal_basis": "K.S.A. 72-3120(a)(2), 72-4345, 72-4346",
    "topic": "notice",
-   "rule": "The school's official custodian registers its name and address with the state board of education.",
-   "value": "register name and address with KSDE",
+   "rule": "The school's official custodian registers its name and address with the state board of education; in practice this is done once, online, through KSDE's nonaccredited private school registration form.",
+   "value": "register name and address with KSDE, online, once",
    "status": "required",
    "source_title": "K.S.A. 72-4346 Nonaccredited private schools; registration",
    "source_url": "https://www.kslegislature.gov/li/b2025_26/statute/072_000_0000_chapter/072_043_0000_article/072_043_0046_section/072_043_0046_k/",
    "quote": "The official custodian of every private elementary or secondary school shall register the name and address of the private elementary or secondary school with the state board of education.",
    "read": "2026-12-08",
-   "note": "Statute sets no deadline or yearly renewal."
+   "note": "Statute sets no deadline or yearly renewal. In practice registration is online through KSDE's form (apps.ksde.gov/naps_form), which says \"You DO NOT need to register every year.\" KSDE's Nonaccredited Private Schools page (read 2026-12-11) links only that online form and lists no paper or mail-in form. KSDE's page says \"No confirmation of registration will be sent\", but the online form says \"Please make sure to print or save a copy of your registration confirmation letter for your records.\" KSDE's page links a Letter of Registration Request form for a copy."
   },
   {
    "state": "KS",
@@ -2715,8 +2715,8 @@
    "source_title": "DESE: Home Schooling",
    "source_url": "https://www.doe.mass.edu/homeschool/",
    "quote": "Parents planning to educate their child at home must notify (preferably in writing) the district in which they live as the first step in the approval process. Notification alone does not authorize a parent to begin home schooling.",
-   "read": "2026-12-08",
-   "note": "Applies to children of compulsory school age (6-16). Page last updated November 23, 2020. Statute site (malegislature.gov) did not respond on 2026-12-08."
+   "read": "2026-12-11",
+   "note": "Applies to children of compulsory school age (6-16). Page last updated November 23, 2020. Statute site (malegislature.gov) did not respond on 2026-12-08. In practice, larger districts (e.g., Boston, Springfield, Worcester) appear to run a home schooling office with their own yearly plan or notification form, by email, mail or online; seen only in search results on 2026-12-11, so unconfirmed. Check with your district for its form and whether it asks for a new plan each year."
   },
   {
    "state": "MA",
@@ -2724,14 +2724,14 @@
    "option_name": "District-approved home schooling",
    "legal_basis": "G.L. c. 76, § 1 (as described by DESE)",
    "topic": "subjects",
-   "rule": "Home instruction must cover all the studies required by law, with thoroughness, efficiency and progress equal to the local public schools; the official page does not list the subjects.",
+   "rule": "Home instruction must cover all the studies required by law, and must equal in thoroughness and efficiency, and in the progress made therein, the instruction in the public schools in the same town; the official page does not list the subjects.",
    "value": "all studies required by law (list not given)",
    "status": "required",
    "source_title": "DESE: Home Schooling",
    "source_url": "https://www.doe.mass.edu/homeschool/",
    "quote": "\"instruction in all the studies required by law equals in thoroughness and efficiency, and in the progress made therein, that in the public schools in the same town.\"",
-   "read": "2026-12-08",
-   "note": "The subject list (G.L. c. 71, § 1) could not be read: malegislature.gov did not respond."
+   "read": "2026-12-11",
+   "note": "The subject list (G.L. c. 71, § 1) was not confirmed on an official site (malegislature.gov did not respond); ask your district."
   },
   {
    "state": "MA",
@@ -2799,14 +2799,14 @@
    "option_name": "Home instruction with portfolio review by the local school system",
    "legal_basis": "COMAR 13A.10.01.01",
    "topic": "notice",
-   "rule": "A parent signs a State Department of Education form consenting to the home instruction requirements and submits it to the local superintendent at least 15 days before starting, then verifies continuation each year before the school year.",
-   "value": "form to local superintendent 15 days before start; annual verification",
+   "rule": "A parent signs a State Department of Education form consenting to the home instruction requirements and submits it at least 15 days before starting, then verifies continuation each year before the school year; the regulation names the local superintendent, and in practice the form goes to the county school system's home instruction coordinator.",
+   "value": "form to local school system (home instruction coordinator) 15 days before start; annual verification",
    "status": "required",
    "source_title": "COMAR 13A.10.01.01 Home Instruction Program",
    "source_url": "https://regs.maryland.gov/us/md/exec/comar/13A.10.01.01",
    "quote": "(b) Shall be submitted to the local superintendent at least 15 days before the beginning of a home instruction program. (2) Annual Verification. Annually thereafter, before the beginning of the school year, a parent or guardian shall verify the continuation of home schooling",
-   "read": "2026-12-08",
-   "note": "Parents must also notify the superintendent of any change in status during the year (.01B(3))."
+   "read": "2026-12-11",
+   "note": "Parents must also notify the superintendent of any change in status during the year (.01B(3)). MSDE's home instruction page (https://msde.maryland.gov/about/Pages/DEE/NPSA/Home-Instruction.aspx, read 2026-12-11): \"Fill out this form and send it to your local school system's home instruction coordinator.\" Some counties use their own version of the form, sent by email or online (Montgomery County: Form 270-34, emailed to its Home Instruction Office); check with your county."
   },
   {
    "state": "MD",
@@ -2859,14 +2859,14 @@
    "option_name": "Home instruction with portfolio review by the local school system",
    "legal_basis": "COMAR 13A.10.01.01",
    "topic": "records",
-   "rule": "The parent must keep a portfolio of materials showing regular, thorough instruction, such as instructional materials, reading materials, writings, worksheets, workbooks, creative materials, and tests.",
-   "value": "portfolio of materials",
+   "rule": "The parent keeps a portfolio showing regular, thorough instruction that includes relevant materials, such as instructional materials, reading materials, and examples of the child's writings, worksheets, workbooks, creative materials, and tests.",
+   "value": "portfolio of relevant materials (COMAR's list is examples, not exhaustive)",
    "status": "required",
    "source_title": "COMAR 13A.10.01.01 Home Instruction Program",
    "source_url": "https://regs.maryland.gov/us/md/exec/comar/13A.10.01.01",
    "quote": "(b) Includes relevant materials, such as instructional materials, reading materials, and examples of the child’s writings, worksheets, workbooks, creative materials, and tests",
-   "read": "2026-12-08",
-   "note": "A college report card or transcript may replace the portfolio for college courses (.01D(2))."
+   "read": "2026-12-11",
+   "note": "A college report card or transcript may replace the portfolio for college courses (.01D(2)). MSDE FAQ (https://msde.maryland.gov/media/18382, rev. June 9, 2022, q13): \"This is not an exhaustive list, though, and thus the parent or guardian may provide other materials that he or she finds relevant, so long as they are sufficient to demonstrate regular, thorough instruction.\""
   },
   {
    "state": "MD",
@@ -2889,14 +2889,14 @@
    "option_name": "Home instruction supervised by a church-operated school or a State Board-approved nonpublic school (umbrella)",
    "legal_basis": "COMAR 13A.10.01.05",
    "topic": "notice",
-   "rule": "A parent under school supervision still files the initial notice to the local superintendent at least 15 days before starting; the supervising school handles annual verification.",
-   "value": "form to local superintendent 15 days before start; school verifies yearly",
+   "rule": "A parent under school supervision still files the initial notice at least 15 days before starting (the regulation names the local superintendent; in practice the county school system's home instruction coordinator); the supervising school handles annual verification.",
+   "value": "form to local school system 15 days before start; school verifies yearly",
    "status": "required",
    "source_title": "COMAR 13A.10.01.05 Home Instruction Under Supervision of Nonpublic School or Institution",
    "source_url": "https://regs.maryland.gov/us/md/exec/comar/13A.10.01.05",
    "quote": "A parent or guardian may provide a home instruction program for his or her child without compliance with the requirements of this regulation, other than the requirements of Regulations .01B(1)(b) and .04 of this chapter",
-   "read": "2026-12-08",
-   "note": "Annual verification by the school: .05C. .01B(1)(b) is the 15-day submission rule."
+   "read": "2026-12-11",
+   "note": "Annual verification by the school: .05C. .01B(1)(b) is the 15-day submission rule. MSDE says to send the form to \"your local school system's home instruction coordinator\" (https://msde.maryland.gov/about/Pages/DEE/NPSA/Home-Instruction.aspx, read 2026-12-11). The supervising school must be registered with MSDE: its FAQ (https://msde.maryland.gov/media/18382, rev. June 9, 2022, q11–12) says a school or church organization \"must contact the Maryland State Department of Education for registration procedures\" and links a list of \"nonpublic entities registered to supervise home instruction\"."
   },
   {
    "state": "MD",
@@ -2979,14 +2979,14 @@
    "option_name": "Home instruction program",
    "legal_basis": "20-A M.R.S. § 5001-A(3)(A)(1)(c-1), (3)(A)(4)",
    "topic": "notice",
-   "rule": "The parent gives written notice of intent to provide home instruction to the local school officials and the commissioner at the same time, within 10 calendar days of the beginning of home instruction.",
-   "value": "within 10 calendar days of start",
+   "rule": "The parent gives written notice of intent to provide home instruction to the local school officials and the commissioner at the same time, within 10 calendar days of the beginning of home instruction; in practice one filing with the superintendent's office covers both.",
+   "value": "within 10 calendar days of start; one filing (portal or paper to superintendent's office) covers both",
    "status": "required",
    "source_title": "20-A M.R.S. § 5001-A Compulsory attendance",
    "source_url": "https://legislature.maine.gov/statutes/20-A/title20-Asec5001-A.html",
    "quote": "shall provide a written notice of intent to provide home instruction simultaneously to the school officials of the administrative unit in which the student resides and to the commissioner within 10 calendar days of the beginning of home instruction.",
-   "read": "2026-12-08",
-   "note": ""
+   "read": "2026-12-11",
+   "note": "Law names both recipients. In practice Maine DOE says \"One submission serves as notification to both the Maine Department of Education and the resident superintendent, as required by law.\" Portal filings are \"received directly by the resident superintendent's office\"; paper goes \"to the resident superintendent's office only\" (DOE Home Instruction Requirements page, read 2026-12-11). DOE says to file within 10 days of withdrawal from school, or by September 1 if beginning in the fall."
   },
   {
    "state": "ME",
@@ -3000,8 +3000,8 @@
    "source_title": "20-A M.R.S. § 5001-A Compulsory attendance",
    "source_url": "https://legislature.maine.gov/statutes/20-A/title20-Asec5001-A.html",
    "quote": "On or before September 1st of each subsequent year of home instruction, the student's parent or guardian shall file a letter with the school officials of the administrative unit in which the student resides and the commissioner",
-   "read": "2026-12-08",
-   "note": ""
+   "read": "2026-12-11",
+   "note": "In practice Maine DOE says to \"File a new Notice of Intent with prior year assessment results attached by September 1\", through the Home Instruction Portal or on paper to the resident superintendent's office; one submission covers both recipients (DOE Home Instruction Requirements page, read 2026-12-11)."
   },
   {
    "state": "ME",
@@ -3091,7 +3091,7 @@
    "source_url": "https://www.michigan.gov/mde/services/flexible-learning/options/nonpub-home/home-school-information/exemption-f-home-school",
    "quote": "The home school family does not report as a nonpublic school to the Michigan Department of Education.",
    "read": "2026-12-08",
-   "note": ""
+   "note": "Leaving a public school: no notice is required by law, but MDE's memo \"Homeschool Information for 2020-2021\" (Oct 8, 2020) says the Department \"strongly recommends\" that parents notify the local district of their intent to homeschool and follow the district's disenrollment procedures. Check with your district."
   },
   {
    "state": "MI",
@@ -3171,7 +3171,7 @@
   {
    "state": "MI",
    "option_id": "nonpublic-school",
-   "option_name": "Home school as a nonpublic school, exemption (a)",
+   "option_name": "Home school as a nonpublic school, exemption (a) (rarely used)",
    "legal_basis": "MCL 380.1561(3)(a)",
    "topic": "notice",
    "rule": "No official statement found",
@@ -3186,7 +3186,7 @@
   {
    "state": "MI",
    "option_id": "nonpublic-school",
-   "option_name": "Home school as a nonpublic school, exemption (a)",
+   "option_name": "Home school as a nonpublic school, exemption (a) (rarely used)",
    "legal_basis": "MCL 380.1561(3)(a)",
    "topic": "subjects",
    "rule": "No official statement found",
@@ -3201,7 +3201,7 @@
   {
    "state": "MI",
    "option_id": "nonpublic-school",
-   "option_name": "Home school as a nonpublic school, exemption (a)",
+   "option_name": "Home school as a nonpublic school, exemption (a) (rarely used)",
    "legal_basis": "MCL 380.1561(3)(a)",
    "topic": "days_hours",
    "rule": "No official statement found",
@@ -3216,7 +3216,7 @@
   {
    "state": "MI",
    "option_id": "nonpublic-school",
-   "option_name": "Home school as a nonpublic school, exemption (a)",
+   "option_name": "Home school as a nonpublic school, exemption (a) (rarely used)",
    "legal_basis": "MCL 380.1561(3)(a)",
    "topic": "assessment",
    "rule": "No official statement found",
@@ -3231,7 +3231,7 @@
   {
    "state": "MI",
    "option_id": "nonpublic-school",
-   "option_name": "Home school as a nonpublic school, exemption (a)",
+   "option_name": "Home school as a nonpublic school, exemption (a) (rarely used)",
    "legal_basis": "MCL 380.1561(3)(a)",
    "topic": "records",
    "rule": "No official statement found",
@@ -3246,7 +3246,7 @@
   {
    "state": "MI",
    "option_id": "nonpublic-school",
-   "option_name": "Home school as a nonpublic school, exemption (a)",
+   "option_name": "Home school as a nonpublic school, exemption (a) (rarely used)",
    "legal_basis": "MCL 380.1561(3)(a)",
    "topic": "teacher",
    "rule": "No official statement found",
@@ -3271,7 +3271,7 @@
    "source_url": "https://www.revisor.mn.gov/statutes/cite/120A.24",
    "quote": "evidence of compliance with one of the requirements specified in section 120A.22, subdivision 10 : (1) by October 1 of the first school year the child receives instruction after reaching the age of seven;",
    "read": "2026-12-08",
-   "note": "Report goes to the resident district superintendent and lists the child's name, birth date, address, planned tests, and each instructor's name. Also due within 15 days of withdrawing from public school after age 7, within 15 days of moving out of a district, and by Oct 1 after a new resident district is established."
+   "note": "Report goes to the resident district superintendent and lists the child's name, birth date, address, planned tests, and each instructor's name. Also due within 15 days of withdrawing from public school after age 7, within 15 days of moving out of a district, and by Oct 1 after a new resident district is established. Another law adds a duty: the parent gives the district superintendent the child's immunization statements (or exemption statements) \"by October 1 of the first year of their homeschooling in Minnesota and the grade 7 year\" (Minn. Stat. § 121A.15, subd. 8, read 2026-12-11). Law says the report goes to the superintendent; in practice the district's enrollment or homeschool office handles it, and some districts take it through an online form (seen only in district form search results, unconfirmed). Check with your district."
   },
   {
    "state": "MN",
@@ -3376,7 +3376,7 @@
    "source_url": "https://dese.mo.gov/communications/frequently-asked-questions-and-educational-topics",
    "quote": "The Department of Elementary and Secondary Education does not regulate or monitor home schooling. There is no registration required with the state.",
    "read": "2026-12-08",
-   "note": "RSMo § 167.042 lets a parent give written notice and ask that the child be dropped from public school rolls; it is not stated as a requirement."
+   "note": "RSMo § 167.042 (eff. Aug 28, 2025) lets a parent give written notice to \"such school\" (the child's public school) of intent to pursue other educational options and ask that the child be removed from the district's rolls; the school must remove the child promptly. It is not stated as a requirement, and the law doesn't say how to deliver the notice. Check with your district."
   },
   {
    "state": "MO",
@@ -3646,7 +3646,7 @@
    "source_url": "https://archive.legmt.gov/bills/mca/title_0200/chapter_0050/part_0010/section_0090/0200-0050-0010-0090.html",
    "quote": "shall notify the county superintendent of schools of the county in which the home school is located in each school fiscal year of the student's attendance at the school",
    "read": "2026-12-08",
-   "note": "Statute sets no deadline. School fiscal year is July 1 to June 30 (MCA 20-1-301)."
+   "note": "Statute sets no deadline. School fiscal year is July 1 to June 30 (MCA 20-1-301). MCA 20-5-102(2) requires enrollment \"within the first week of the school term\" unless the child is exempt (e.g. in a home school that complies with 20-5-109), so counties may ask for the notice by then (read 2026-12-11). In practice each county superintendent sets its own process and form: Yellowstone County uses a paper packet, Missoula County an online upload, per their pages as checked 2026-12-11; those pages refused automated access for this sync, so this is unconfirmed here. OPI's April 2026 slides for county superintendents say a new statewide collection is being developed. Check with your county."
   },
   {
    "state": "MT",
@@ -3706,7 +3706,7 @@
    "source_url": "https://archive.legmt.gov/bills/mca/title_0200/chapter_0050/part_0010/section_0090/0200-0050-0010-0090.html",
    "quote": "shall maintain records on pupil attendance and make the records available to the county superintendent on request",
    "read": "2026-12-08",
-   "note": ""
+   "note": "The law asks only for availability on request, but some counties make a standing yearly request: Yellowstone County's 2026-27 packet asks for each child's attendance and hours record by the end of the school year, and Missoula County asks for an attendance report by September 1 for the previous year (per county pages checked 2026-12-11; not re-readable for this sync, so unconfirmed here). Check with your county."
   },
   {
    "state": "MT",
@@ -3735,8 +3735,8 @@
    "source_title": "NC DOA Division of Non-Public Education, How to Start a Home School in North Carolina",
    "source_url": "https://www.doa.nc.gov/divisions/non-public-education/home-schools/requirements-recommendations",
    "quote": "Submit your Notice of Intent at least five business days before you plan to begin your home school.",
-   "read": "2026-12-08",
-   "note": "One notice per home school, not yearly. DNPE does not accept notices in May or June; wait for DNPE acknowledgment before withdrawing the child."
+   "read": "2026-12-11",
+   "note": "One notice per home school, not yearly. The law (G.S. 115C-552) also asks for the \"name of the school's owner\" with the school's name and address and chief administrator (read 2026-12-11 from the Internet Archive copy of 2026-11-05; ncleg.gov blocked). DNPE's filing page (https://www.doa.nc.gov/divisions/non-public-education/home-schools/file-notice-intent, read 2026-12-11): \"Notice of Intents may be submitted or filed July-April, Monday through Friday between the hours of 7 a.m. and 3 p.m.\" and \"Each household may have only one Notice of Intent on file (or one open home school).\" A past home school is reopened in the portal, not filed again. Wait for DNPE acknowledgment before withdrawing the child."
   },
   {
    "state": "NC",
@@ -3774,14 +3774,14 @@
    "option_name": "Home school",
    "legal_basis": "N.C.G.S. 115C-563 to 115C-565",
    "topic": "assessment",
-   "rule": "Each student takes a nationally standardized achievement test every academic year that measures English grammar, reading, spelling and mathematics.",
-   "value": "yearly nationally standardized test",
+   "rule": "Each student takes a nationally standardized test or other nationally standardized equivalent measurement every year, measuring achievement in English grammar, reading, spelling and mathematics.",
+   "value": "yearly nationally standardized test or equivalent measurement",
    "status": "required",
-   "source_title": "NC DOA Division of Non-Public Education, How to Start a Home School in North Carolina",
-   "source_url": "https://www.doa.nc.gov/divisions/non-public-education/home-schools/requirements-recommendations",
-   "quote": "Have each student take a nationally standardized achievement test each academic year. The test must measure English grammar, reading, spelling, and mathematics.",
-   "read": "2026-12-08",
-   "note": "Results are kept at the home school, not filed (see records)."
+   "source_title": "N.C. Gen. Stat. Chapter 115C, Article 39 (G.S. 115C-549, applied to home schools by G.S. 115C-564)",
+   "source_url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/ByArticle/Chapter_115C/Article_39.html",
+   "quote": "a nationally standardized test or other nationally standardized equivalent measurement",
+   "read": "2026-12-11",
+   "note": "ncleg.gov blocked this network (403); read 2026-12-11 from the Internet Archive copy of 2026-11-05. The test measures \"achievement in the areas of English grammar, reading, spelling and mathematics\". Results are kept at the home school, not filed (see records). DNPE's page still says \"nationally standardized achievement test\". DNPE testing FAQ (read 2026-12-11): the first test is due \"within the first 12 months of DNPE's initial acknowledgment\"; all enrolled students are tested; the SAT, PSAT, ACT and PreACT count."
   },
   {
    "state": "NC",
@@ -3804,14 +3804,14 @@
    "option_name": "Home school",
    "legal_basis": "N.C.G.S. 115C-563 to 115C-565",
    "topic": "teacher",
-   "rule": "The teacher listed for the home school has at least a high school diploma or its equivalent.",
+   "rule": "The chief administrator and everyone who teaches in the home school hold at least a high school diploma or its equivalent.",
    "value": "high school diploma or equivalent",
    "status": "required",
    "source_title": "NC DOA Division of Non-Public Education, How to Start a Home School in North Carolina",
    "source_url": "https://www.doa.nc.gov/divisions/non-public-education/home-schools/requirements-recommendations",
-   "quote": "The teacher listed for the home school must have at least a high school diploma or its equivalent.",
-   "read": "2026-12-08",
-   "note": ""
+   "quote": "The chief administrator and all instructors in the household(s) must hold at least a high school diploma or its equivalent.",
+   "read": "2026-12-11",
+   "note": "G.S. 115C-564 applies this to \"persons providing academic instruction\" (read 2026-12-11 from the Internet Archive copy of 2026-11-05; ncleg.gov blocked). DNPE asks for proof of the diploma for each adult who runs or teaches in the school (DNPE Opening, Closing, Reopening FAQ, read 2026-12-11)."
   },
   {
    "state": "ND",
@@ -3825,8 +3825,8 @@
    "source_title": "NDCC ch. 15.1-23 Home Education (ND Legislative Branch PDF)",
    "source_url": "https://ndlegis.gov/cencode/t15-1c23.pdf",
    "quote": "At least five days before beginning home education or within fourteen days of establishing a child's residence in a school district, and once each year thereafter, a parent intending to supervise or supervising home education shall file a statement",
-   "read": "2026-12-08",
-   "note": "Filed with the district superintendent, or the county superintendent if the district employs none; includes immunization record and proof of identity (15.1-23-02)."
+   "read": "2026-12-11",
+   "note": "Filed with the district superintendent, or the county superintendent if the district employs none; includes proof of identity and the child's immunization record (15.1-23-02). Under NDCC 23-07-17.1 (https://ndlegis.gov/cencode/t23c07.pdf), which names children \"supervised through home-based instruction\", the parent may instead submit \"a certificate from a licensed physician\" that immunization would endanger the child's life or health, or a certificate signed by the parent \"whose religious, philosophical, or moral beliefs are opposed to such immunization\"; form SFN 16909 points to that section. In practice, larger districts take the statement through a home education office or an online form (Bismarck Public Schools' Home Education page; West Fargo Public Schools' Home Education page, which sets its own dates, such as September 10). Those dates are district practice, not law; check with your district."
   },
   {
    "state": "ND",
@@ -3834,14 +3834,14 @@
    "option_name": "Home education",
    "legal_basis": "NDCC ch. 15.1-23",
    "topic": "subjects",
-   "rule": "The parent includes instruction in the subjects the law requires to be taught to public school students.",
-   "value": "public-school required subjects",
+   "rule": "The parent includes instruction in the subjects the law requires to be taught to public school students; for elementary and middle school, NDCC 15.1-21-01 lists them.",
+   "value": "public-school required subjects; grades K-8: English language arts, mathematics, social studies, science (including agriculture), physical education, health, computer science (including cybersecurity)",
    "status": "required",
    "source_title": "NDCC ch. 15.1-23 Home Education (ND Legislative Branch PDF)",
    "source_url": "https://ndlegis.gov/cencode/t15-1c23.pdf",
    "quote": "A parent supervising home education shall include instruction in those subjects required by law to be taught to public school students.",
-   "read": "2026-12-08",
-   "note": ""
+   "read": "2026-12-11",
+   "note": "NDCC 15.1-21-01 (https://ndlegis.gov/cencode/t15-1c21.pdf, read 2026-12-11) lists: \"English language arts, including reading, composition, creative writing, English grammar, and spelling\"; \"Mathematics\"; \"Social studies\" (including the United States Constitution, United States history, geography, government, and North Dakota studies in the fourth and eighth grades); \"Science, including agriculture\"; \"Physical education\"; \"Health\"; and \"Computer science, including cybersecurity.\" High school units are in 15.1-21-02."
   },
   {
    "state": "ND",
@@ -3870,8 +3870,8 @@
    "source_title": "NDCC ch. 15.1-23 Home Education (ND Legislative Branch PDF)",
    "source_url": "https://ndlegis.gov/cencode/t15-1c23.pdf",
    "quote": "While in grades four, six, eight, and ten, each child receiving home education shall take: (1) A standardized achievement test used by the school district in which the child resides; or (2) A nationally normed standardized achievement test",
-   "read": "2026-12-08",
-   "note": "Results are filed with the district superintendent (15.1-23-11). Exempt if the parent files a philosophical, moral or religious objection, or is ESPB-licensed/approved, holds a bachelor's degree, or passed a national teacher exam (15.1-23-09(2)). Below 30th percentile triggers assessment and possible remediation plan."
+   "read": "2026-12-11",
+   "note": "Results are filed with the district superintendent (15.1-23-11). Exempt if the parent files a philosophical, moral or religious objection, or is ESPB-licensed/approved, holds a bachelor's degree, or passed a national teacher exam (15.1-23-09(2)). Below 30th percentile triggers assessment and possible remediation plan. Cost (15.1-23-10): the district pays for its own test and for giving it. For a nationally normed test the district doesn't use, the parent pays for the test; the parent also pays to administer it if the parent picks the administrator, but the district pays to administer it if, at the parent's request, the district gives the test."
   },
   {
    "state": "ND",
@@ -3916,7 +3916,7 @@
    "source_url": "https://www.education.ne.gov/wp-content/uploads/2026/06/2627ESP_FAQs.pdf",
    "quote": "The deadline is July 15 of each year the school will be in operation, whether using the online system or mailing or dropping off paper documents to NDE.",
    "read": "2026-12-08",
-   "note": "Filing includes the Statement of Election and Assurances. Later filings are allowed for move-ins and withdrawals from an approved school after July 15 (Rule 13 § 003.02A, per FAQ). NDE FAQ (June 3, 2026) says Rule 13 is under revision; NDE program page lists a new Rule 13 effective 06/28/2026, not read (403)."
+   "note": "Filing includes the Statement of Election and Assurances. Later filings are allowed for move-ins and withdrawals from an approved school after July 15 (Rule 13 § 003.02A, per FAQ). NDE FAQ (June 3, 2026) says Rule 13 is under revision; NDE program page lists a new Rule 13 effective 06/28/2026, not read (403). Signature (NDE 2026/27 instructions): on paper, sign the form by hand (NDE says not to use fill-and-sign apps); online, upload the signed Statement of Election and Assurances or confirm the signature by email (https://www.education.ne.gov/wp-content/uploads/2026/06/2627ESP_OL_Instructions.pdf). Birth certificate: a certified copy the first time you file, and again if it has been more than five school years since you last filed, since NDE no longer has it (https://www.education.ne.gov/wp-content/uploads/2026/06/2627ESP_InstructionsAndForms.pdf). Since July 18, 2026, NDE quotes § 28-711.01 (https://www.education.ne.gov/fos/exempt-schools/, updated Dec 10, 2026): during an active child abuse or neglect investigation of the parent, the student can't be disenrolled \"for fourteen days after receipt of the notice or until further notice from the department, whichever occurs first.\" and \"Any new election filed under section 79-1601 for such student to attend an exempt school shall be invalid during such time period.\""
   },
   {
    "state": "NE",
@@ -3984,14 +3984,14 @@
    "option_name": "Exempt school",
    "legal_basis": "Neb. Rev. Stat. § 79-1601; 92 NAC 13 (Rule 13)",
    "topic": "teacher",
-   "rule": "Instructional monitors need no formal educational qualifications; the parent affirms on the Statement of Election and Assurances that they are qualified to monitor instruction in the basic skills. People convicted of certain felonies may not monitor or provide instruction (79-1601(5)(b)).",
-   "value": "none formal",
+   "rule": "Instructional monitors need no formal educational qualifications; the parent affirms on the Statement of Election and Assurances that they are qualified to monitor instruction in the basic skills. People convicted of a felony under §§ 28-319 to 28-322.05, 28-316.01, 28-323, 28-703, or 28-707 may not monitor or provide instruction (§ 79-1601(5)(b)).",
+   "value": "none formal; bar for listed felony convictions",
    "status": "required",
    "source_title": "NDE Exempt (Home) School FAQs, 2026/27 (current as of June 3, 2026)",
    "source_url": "https://www.education.ne.gov/wp-content/uploads/2026/06/2627ESP_FAQs.pdf",
    "quote": "There are no formal educational qualifications.",
    "read": "2026-12-08",
-   "note": "From July 18, 2026, people convicted of certain felonies may not monitor or provide instruction at an exempt school (§ 79-1601(5)(b), per NDE program page https://www.education.ne.gov/fos/exempt-schools/)."
+   "note": "From July 18, 2026, NDE quotes § 79-1601(5)(b) (https://www.education.ne.gov/fos/exempt-schools/, updated Dec 10, 2026, read 2026-12-11): \"Individuals monitoring or providing instruction at a school which elects not to meet state accreditation or approval requirements shall not have been convicted of any felony offense under sections 28-319 to 28-322.05 or section 28-316.01, 28-323, 28-703, or 28-707.\" FAQ quote not re-read on 2026-12-11."
   },
   {
    "state": "NH",
@@ -4006,7 +4006,7 @@
    "source_url": "https://www.education.nh.gov/sites/g/files/ehbemt326/files/inline-documents/2026/home-education-freedom-act-faq-updated.pdf",
    "quote": "Notification is only required if a student is being withdrawn from public school or when the family seeks access to public school courses, activities, or co-curricular programs under RSA 193:1-c.",
    "read": "2026-12-08",
-   "note": "Official site blocked this network (403/refused) on 2026-12-08; text read from the Internet Archive snapshot of this exact official URL dated 2026-09-10. NHED page (snapshot 2026-11-05) adds that NHED no longer accepts home education notifications. FAQ names no deadline or recipient."
+   "note": "Official site blocked this network (403/refused) on 2026-12-08; text read from the Internet Archive snapshot of this exact official URL dated 2026-09-10. NHED page (snapshot 2026-11-05) adds that NHED no longer accepts home education notifications. FAQ names no deadline or recipient. RSA 193-A:4(II) says no superintendent, school board, or other school, local, or state official shall \"propose, adopt, or enforce any policy or procedure governing home educated students except for policies related to the courses and programs described in RSA 193:1-c\" (read 2026-12-11 from the Internet Archive copy of 2026-11-25). Some district pages, such as Nashua's policy and form, still described the pre-July 2026 notice rules on 2026-12-11."
   },
   {
    "state": "NH",
@@ -4089,14 +4089,14 @@
    "option_name": "Equivalent instruction elsewhere than at school",
    "legal_basis": "N.J.S.A. 18A:38-25",
    "topic": "notice",
-   "rule": "No notice is required in general; NJDOE encourages parents to notify the local board. Exceptions: a parent withdrawing an enrolled high school student must complete a transfer form, and in some withdrawal cases a statement of verification is required (N.J.A.C. 6A:22-4.2(d)).",
+   "rule": "No notice is required in general; NJDOE encourages parents to notify the local board. Exception: a parent withdrawing an enrolled high school student completes the district's transfer form.",
    "value": "none routinely; transfer form when withdrawing a high school student",
    "status": "none_in_law",
    "source_title": "New Jersey Department of Education, Frequently Asked Questions: Homeschooling",
    "source_url": "https://www.nj.gov/education/safety/nontraditional/faq_homeschool.shtml",
    "quote": "the New Jersey Department of Education encourages parents to notify the local board of education",
-   "read": "2026-12-08",
-   "note": "Same page: \"the parent/guardian will be required to complete a transfer form\" (high school withdrawal); a statement of verification is required after a refused enrollment without an intent to appeal; a board with credible evidence may request documentation such as a letter of intent. Page carries no revision date."
+   "read": "2026-12-11",
+   "note": "Same page: \"the parent/guardian will be required to complete a transfer form\" (high school withdrawal); a board with credible evidence may request documentation such as a letter of intent. Not a step for starting a homeschool: after a district refuses to enroll a child (a residency dispute), the parent may give a written statement that the child will be educated elsewhere; NJDOE's residency page (https://www.nj.gov/education/residency/index.shtml, read 2026-12-11) lists the \"Statement of Compliance with Compulsory Education Law (N.J.A.C. 6A:22-4.1 and 4.2)\". For a child enrolled now, some districts have their own withdrawal form; check with your district. FAQ page carries no revision date."
   },
   {
    "state": "NJ",
@@ -4179,14 +4179,14 @@
    "option_name": "Home school",
    "legal_basis": "NMSA 1978 §§ 22-1-2(E), 22-1-2.1",
    "topic": "notice",
-   "rule": "The parent submits the PED home school registration form within 30 days of establishing the home school and on or before August 1 of each later year.",
-   "value": "within 30 days of start; by Aug 1 yearly",
+   "rule": "The parent registers the home school with PED within 30 days of establishing it and on or before August 1 of each later year; in practice registration is online, and PED's paper form is only for families who can't register online.",
+   "value": "online with PED, within 30 days of start; by Aug 1 yearly",
    "status": "required",
    "source_title": "NM PED, Home Schooling page (quoting § 22-1-2.1)",
    "source_url": "https://web.ped.nm.gov/bureaus/options-for-parents-and-families/home-schooling/",
-   "quote": "submit a home school registration form made available by the department and posted on the department's web site to notify the department within thirty days of the establishment of the home school",
-   "read": "2026-12-08",
-   "note": "Official site blocked this network (403/refused) on 2026-12-08; text read from the Internet Archive snapshot of this exact official URL dated 2026-10-08. The same sentence continues: and on or before August 1 of each subsequent year of operation."
+   "quote": "submit a home school registration form made available by the department and posted on the department’s web site to notify the department within thirty days of the establishment of the home school",
+   "read": "2026-12-11",
+   "note": "Read on the live PED page 2026-12-11. The same sentence continues: and on or before August 1 of each subsequent year of operation. PED's page links online registration (\"Notify Here\", homeschool.ped.state.nm.us). PED's paper Notification of a Home School form (rev. 09/15/2026) says \"Use this form only if you are unable to register online\"; PED's 2026-27 guidance says paper forms are typed in by hand, so the child's 5-digit ID is delayed."
   },
   {
    "state": "NM",
@@ -4269,14 +4269,14 @@
    "option_name": "Homeschool (notice of intent)",
    "legal_basis": "NRS 388D.020-388D.070; NRS 392.070",
    "topic": "notice",
-   "rule": "The parent files a written notice of intent to homeschool with the superintendent of the school district where the child lives, before starting, within 10 days of withdrawal from public school, or within 30 days of establishing Nevada residency.",
-   "value": "before starting; 10 days after withdrawal; 30 days after moving to NV",
+   "rule": "The parent files a written notice of intent to homeschool with the school district where the child lives, before starting, within 10 days of withdrawal from public school, or within 30 days of establishing Nevada residency; the law names the district superintendent, and in practice the district's homeschool office handles it.",
+   "value": "before starting; 10 days after withdrawal; 30 days after moving to NV; to the school district (homeschool office)",
    "status": "required",
    "source_title": "NRS 388D.020 Notice of intent to homeschool",
    "source_url": "https://www.leg.state.nv.us/nrs/NRS-388D.html",
    "quote": "the parent must file with the superintendent of schools of the school district in which the child resides a written notice of intent to homeschool the child.",
    "read": "2026-12-08",
-   "note": "Official site blocked this network (403/refused) on 2026-12-08; text read from the Internet Archive snapshot of this exact official URL dated 2026-11-22. Timing in 388D.020(2): before beginning, or not later than 10 days after withdrawal, or not later than 30 days after establishing residency. New notice within 30 days of a name or address change (388D.020(4))."
+   "note": "Statute text read from the Internet Archive snapshot of this exact official URL dated 2026-11-22 (official site blocked this network). Timing in 388D.020(2): before beginning, or not later than 10 days after withdrawal, or not later than 30 days after establishing residency. New notice within 30 days of a name or address change (388D.020(4)). Law says the superintendent of schools; in practice the NDE Nevada Homeschooling page (doe.nv.gov/offices/craleo/nevada-homeschooling, read 2026-12-11) says \"ALL NOTICE OF INTENT TO HOMESCHOOL FORMS MUST BE SUBMITTED TO THE SCHOOL DISTRICT IN WHICH THE CHILD RESIDES\" and links a district contact list; each district's homeschool office or contact takes it, so check with your district. The notice includes a signed and dated statement that the parent has \"control or charge of the child and the legal right to direct the education\" and \"assumes full responsibility\" for it (388D.020). The statute says signed by \"each such parent\"; NDE's Notice of Intent form (Jan 3, 2024) says \"(Only one parental signature is required.)\""
   },
   {
    "state": "NV",
@@ -4360,13 +4360,13 @@
    "legal_basis": "Education Law §§ 3204(2), 3210(2)(d), 3212(2); 8 NYCRR § 100.10",
    "topic": "notice",
    "rule": "Parents must give the superintendent of their school district of residence written notice of intent to home instruct by July 1 each school year.",
-   "value": "by Jul 1 yearly",
+   "value": "by Jul 1 yearly, to the superintendent (in practice often the district home schooling office)",
    "status": "required",
    "source_title": "8 NYCRR § 100.10 Home instruction (text via Cornell LII)",
    "source_url": "https://www.law.cornell.edu/regulations/new-york/8-NYCRR-100.10",
    "quote": "shall annually provide written notice to the superintendent of schools of their school district of residence of their intention to educate their child at home by July 1st of each school year.",
    "read": "2026-12-08",
-   "note": "LII mirror used: official NYCRR on govt.westlaw.com returned HTTP 403 and NYSED's p12 Part 100.10 link now redirects to the Home Instruction landing page (no regulation text). Read 2026-12-08."
+   "note": "LII mirror used: official NYCRR on govt.westlaw.com returned HTTP 403 and NYSED's p12 Part 100.10 link now redirects to the Home Instruction landing page (no regulation text). Read 2026-12-08. In practice: the regulation names the superintendent, but many districts have a home schooling office that takes the notice, often by email (Buffalo Office of Home Schooling, https://www.buffaloschools.org/o/dept-home-schooling/page/home-schooling; Rochester Home School Instruction, https://www.rcsdk12.org/departments/home-school-instruction/home-school-instruction; both read 2026-12-11). NYC Public Schools (https://www.schools.nyc.gov/enrollment/enrollment-help/home-schooling, read 2026-12-11): \"Email the Letter of Intent and required documents to letterofintent@schools.nyc.gov.\" Later documents go to homeschool@schools.nyc.gov. Check your district's website for the right office."
   },
   {
    "state": "NY",
@@ -4381,7 +4381,7 @@
    "source_url": "https://www.law.cornell.edu/regulations/new-york/8-NYCRR-100.10",
    "quote": "shall provide written notice of their intention to educate their child at home within 14 days following the commencement of home instruction within the school district.",
    "read": "2026-12-08",
-   "note": "LII mirror used: official NYCRR on govt.westlaw.com returned HTTP 403 and NYSED's p12 Part 100.10 link now redirects to the Home Instruction landing page (no regulation text). Read 2026-12-08."
+   "note": "LII mirror used: official NYCRR on govt.westlaw.com returned HTTP 403 and NYSED's p12 Part 100.10 link now redirects to the Home Instruction landing page (no regulation text). Read 2026-12-08. In practice: the regulation names the superintendent, but many districts have a home schooling office that takes the notice, often by email (Buffalo Office of Home Schooling, https://www.buffaloschools.org/o/dept-home-schooling/page/home-schooling; Rochester Home School Instruction, https://www.rcsdk12.org/departments/home-school-instruction/home-school-instruction; both read 2026-12-11). NYC Public Schools (https://www.schools.nyc.gov/enrollment/enrollment-help/home-schooling, read 2026-12-11): \"Email the Letter of Intent and required documents to letterofintent@schools.nyc.gov.\" Later documents go to homeschool@schools.nyc.gov. Check your district's website for the right office."
   },
   {
    "state": "NY",
@@ -4390,13 +4390,13 @@
    "legal_basis": "Education Law §§ 3204(2), 3210(2)(d), 3212(2); 8 NYCRR § 100.10",
    "topic": "subjects",
    "rule": "Grades 1 to 6 must receive instruction in a set list of subjects.",
-   "value": "grades 1-6: arithmetic, reading, spelling, writing, English language, geography, US history, science, health, music, visual arts, PE, bilingual/ESL where needed",
+   "value": "grades 1-6: arithmetic, reading, spelling, writing, English language, geography, US history, science, health education, music, visual arts, PE, bilingual education and/or English as a second language where the need is indicated",
    "status": "required",
    "source_title": "8 NYCRR § 100.10 Home instruction (text via Cornell LII)",
    "source_url": "https://www.law.cornell.edu/regulations/new-york/8-NYCRR-100.10",
    "quote": "For grades one through six: arithmetic, reading, spelling, writing, the English language, geography, United States history, science, health education, music, visual arts, physical education, bilingual education and/or English as a second language where the need is indicated.",
-   "read": "2026-12-08",
-   "note": "LII mirror used: official NYCRR on govt.westlaw.com returned HTTP 403 and NYSED's p12 Part 100.10 link now redirects to the Home Instruction landing page (no regulation text). Read 2026-12-08."
+   "read": "2026-12-11",
+   "note": "LII mirror used: official NYCRR on govt.westlaw.com returned HTTP 403 and NYSED's p12 Part 100.10 link now redirects to the Home Instruction landing page (no regulation text). Re-read 2026-12-11."
   },
   {
    "state": "NY",
@@ -4450,13 +4450,13 @@
    "legal_basis": "Education Law §§ 3204(2), 3210(2)(d), 3212(2); 8 NYCRR § 100.10",
    "topic": "subjects",
    "rule": "Patriotism and citizenship, alcohol/drug/tobacco misuse education, highway safety and traffic regulations including bicycle safety, and fire and arson prevention and safety must be covered in grades K to 12.",
-   "value": "K-12: patriotism/citizenship, alcohol-drug-tobacco, highway/bicycle safety, fire/arson safety",
+   "value": "K-12: patriotism and citizenship; alcohol, drug and tobacco misuse; highway safety and traffic regulations incl. bicycle safety; fire and arson prevention and safety",
    "status": "required",
    "source_title": "8 NYCRR § 100.10 Home instruction (text via Cornell LII)",
    "source_url": "https://www.law.cornell.edu/regulations/new-york/8-NYCRR-100.10",
    "quote": "(a) patriotism and citizenship; (b) health education regarding alcohol, drug and tobacco misuse; (c) highway safety and traffic regulations, including bicycle safety; and (d) fire and arson prevention and safety.",
-   "read": "2026-12-08",
-   "note": "LII mirror used: official NYCRR on govt.westlaw.com returned HTTP 403 and NYSED's p12 Part 100.10 link now redirects to the Home Instruction landing page (no regulation text). Read 2026-12-08."
+   "read": "2026-12-11",
+   "note": "LII mirror used: official NYCRR on govt.westlaw.com returned HTTP 403 and NYSED's p12 Part 100.10 link now redirects to the Home Instruction landing page (no regulation text). Re-read 2026-12-11."
   },
   {
    "state": "NY",
@@ -4570,13 +4570,13 @@
    "legal_basis": "ORC 3321.042",
    "topic": "notice",
    "rule": "The parent sends a notice to the superintendent of the child's district of residence within five calendar days after starting home education, moving into a new district, or withdrawing from a school, and by August 30 each year after that.",
-   "value": "within 5 days of start/move/withdrawal; by Aug 30 yearly",
+   "value": "within 5 days of start/move/withdrawal; by Aug 30 yearly, to the superintendent (in practice often the district home education office)",
    "status": "required",
    "source_title": "ORC 3321.042 Home education (eff. Oct 3, 2023)",
    "source_url": "https://codes.ohio.gov/ohio-revised-code/section-3321.042",
    "quote": "Within five calendar days after commencing home education, moving into a new school district, or withdrawing from a public or nonpublic school, and by the thirtieth day of August each year thereafter",
    "read": "2026-12-08",
-   "note": "Official site blocked this network (403/refused) on 2026-12-08; text read from the Internet Archive snapshot of this exact official URL dated 2026-07-14. Notice gives parent's name and address, child's name, and an assurance of instruction in the required subjects; superintendent acknowledges within 14 calendar days."
+   "note": "Official site blocked this network (403/refused) on 2026-12-08; text read from the Internet Archive snapshot of this exact official URL dated 2026-07-14. Notice gives parent's name and address, child's name, and an assurance of instruction in the required subjects; superintendent acknowledges within 14 calendar days. In practice many districts have a home education office that takes the notice by email, online form or mail (Columbus City Schools https://www.ccsoh.us/start-here/enroll-your-student/home-education; Cincinnati Public Schools https://www.cps-k12.org/our-district/enrollment/transferring-re-entering-or-leaving-cps; Cleveland https://www.clevelandmetroschools.org/services/schools/non-traditional-education-offerings/home-school; all read 2026-12-11). Some district forms ask for more than the law lists (phone, email, date of birth); the law asks only for the items above. Check with your district."
   },
   {
    "state": "OH",
@@ -4755,8 +4755,8 @@
    "source_title": "ODE, Home Schooling in Oregon: Information for Families",
    "source_url": "https://www.oregon.gov/ode/learning-options/HomeSchool/Pages/infoforfamilies.aspx",
    "quote": "Notify local Education Service District (ESD) of intent to homeschool (either electronically or through paper mail) within 10 days of withdrawing child from school or from the start of the school year",
-   "read": "2026-12-08",
-   "note": "Rules first apply to children who reach age 6 by September 1."
+   "read": "2026-12-11",
+   "note": "Rules first apply to children who reach age 6 by September 1. In practice most large ESDs take the notice through an online registration portal, and the confirmation is the acknowledgment; some also take a letter by email or mail (Northwest Regional ESD and Multnomah ESD homeschool pages, read 2026-12-11 from Internet Archive copies of 2026-03-16 and 2026-06-12). ODE's page links each ESD's notification page; check with your ESD. ODE's Homeschooling FAQs (May 2024) also ask families to tell their ESD if they move to a new school district, even within the same ESD."
   },
   {
    "state": "OR",
@@ -4840,13 +4840,13 @@
    "legal_basis": "24 P.S. § 13-1327.1",
    "topic": "notice",
    "rule": "The parent files an affidavit with the superintendent of the school district of residence before the program starts and annually thereafter on August 1.",
-   "value": "affidavit before start, then by Aug 1 yearly",
+   "value": "affidavit before start, then by Aug 1 yearly, to the superintendent (in practice the superintendent's office or district home education contact)",
    "status": "required",
    "source_title": "24 P.S. § 13-1327.1 Home Education Program (PA General Assembly)",
    "source_url": "https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?txtType=PDF&SessYr=1949&SessInd=0&ActNum=0014.&chpt=013.&subchpt=000.&sctn=027.&subsctn=001.",
    "quote": "filed prior to the commencement of the home education program and annually thereafter on August 1 with the superintendent of the school district of residence",
-   "read": "2026-12-08",
-   "note": "The affidavit also sets out the supervisor, each child's name and age, site address and phone, an outline of education objectives by subject, immunization and health evidence, and a criminal-history certification. PDE's guide (rev. May 2026) says an unsworn declaration, signed under penalty of perjury without a notary, may be used instead."
+   "read": "2026-12-11",
+   "note": "The affidavit also sets out the supervisor, each child's name and age, site address and phone, an outline of education objectives by subject, immunization and health evidence, and a criminal-history certification. PDE's guide (rev. May 2026) says an unsworn declaration, signed under penalty of perjury without a notary, may be used instead. In practice the affidavit goes to the superintendent's office or the district's home education contact, often by email: the School District of Philadelphia's Office of Home Education and Private Tutoring takes it by email only (https://www.philasd.org/homeschooling/, read 2026-12-11 from the Internet Archive copy of 2026-07-12; live page down), and Mt. Lebanon and North Allegheny take it by email, mail or in person (district pages, read 2026-12-11 from Internet Archive copies). Check with your district."
   },
   {
    "state": "PA",
@@ -4899,14 +4899,14 @@
    "option_name": "Home education program",
    "legal_basis": "24 P.S. § 13-1327.1",
    "topic": "records",
-   "rule": "The portfolio has a log made at the time of instruction naming the reading materials by title, plus samples of the student's writings, worksheets, workbooks or creative materials.",
-   "value": "portfolio kept by parent",
+   "rule": "The portfolio has a log, made at the time of instruction, naming by title the reading materials used, plus samples of any writings, worksheets, workbooks or creative materials used or developed by the student.",
+   "value": "portfolio kept by parent: log of reading materials + samples of any writings, worksheets, workbooks or creative materials used or developed by the student; grade 3, 5, 8 test results",
    "status": "required",
    "source_title": "24 P.S. § 13-1327.1 Home Education Program (PA General Assembly)",
    "source_url": "https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?txtType=PDF&SessYr=1949&SessInd=0&ActNum=0014.&chpt=013.&subchpt=000.&sctn=027.&subsctn=001.",
    "quote": "The portfolio shall consist of a log, made contemporaneously with the instruction, which designates by title the reading materials used, samples of any writings, worksheets, workbooks or creative materials used or developed by the student",
-   "read": "2026-12-08",
-   "note": "PDE guide (rev. May 2026): since Act 196 of 2014 'the portfolio no longer is submitted to the school district.'"
+   "read": "2026-12-11",
+   "note": "The statute's list covers materials the student used, not only finished work. § 1327.1(e)(1) also puts the grade 3, 5 and 8 test results (reading/language arts and mathematics) in the portfolio. PDE guide (rev. May 2026): since Act 196 of 2014 'the portfolio no longer is submitted to the school district.'"
   },
   {
    "state": "PA",
@@ -4926,7 +4926,7 @@
   {
    "state": "PA",
    "option_id": "private-tutor",
-   "option_name": "Properly qualified private tutor",
+   "option_name": "Properly qualified private tutor (rarely used: about 3% of children taught at home in 2025-26)",
    "legal_basis": "24 P.S. § 13-1327(a); 22 Pa. Code § 11.31",
    "topic": "notice",
    "rule": "The private tutor files a copy of their Pennsylvania teaching certification and the required criminal history record with the student's district of residence superintendent.",
@@ -4936,12 +4936,12 @@
    "source_url": "https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?txtType=PDF&SessYr=1949&SessInd=0&ActNum=0014.&chpt=013.&subchpt=000.&sctn=027.&subsctn=000.",
    "quote": "The private tutor must file a copy of his Pennsylvania certification and the required criminal history record with the student's district of residence superintendent.",
    "read": "2026-12-08",
-   "note": "22 Pa. Code § 11.31(b) adds: 'School district approval is not required to commence private tutoring' and 'The parent shall provide written assurance that the instructional requirements listed in this section have been met.' No deadline is stated."
+   "note": "22 Pa. Code § 11.31(b) adds: 'School district approval is not required to commence private tutoring' and 'The parent shall provide written assurance that the instructional requirements listed in this section have been met.' No deadline is stated. Rarely used: in 2025-26, 1,494 children were privately tutored against 47,590 in home education programs (PDE Home Education Data by District and County 2025-2026, https://www.pa.gov/content/dam/copapwp-pagov/en/education/documents/data-and-reporting/home-school-education/homeschool%20data%20by%20district%20and%20county.xlsx, read 2026-12-11)."
   },
   {
    "state": "PA",
    "option_id": "private-tutor",
-   "option_name": "Properly qualified private tutor",
+   "option_name": "Properly qualified private tutor (rarely used: about 3% of children taught at home in 2025-26)",
    "legal_basis": "24 P.S. § 13-1327(a); 22 Pa. Code § 11.31",
    "topic": "subjects",
    "rule": "Secondary tutoring must include art, English, health, mathematics, music, physical education, science and social studies (including civics, world history, and US and Pennsylvania history); elementary has a separate regulatory list.",
@@ -4951,12 +4951,12 @@
    "source_url": "https://www.pacodeandbulletin.gov/Display/pacode?file=/secure/pacode/data/022/chapter11/s11.31.html",
    "quote": "For secondary school level students, the instruction must include: art; English; health; mathematics; music; physical education; science; and social studies, including civics, world history, United States and Pennsylvania history.",
    "read": "2026-12-08",
-   "note": "Elementary list in § 11.31(a)(1): English, including spelling, reading and writing; arithmetic; geography; US and PA history; science; civics; safety education (fires); health, including physical education and physiology; music; art."
+   "note": "Elementary list in § 11.31(a)(1): English, including spelling, reading and writing; arithmetic; geography; US and PA history; science; civics; safety education (fires); health, including physical education and physiology; music; art. Rarely used: in 2025-26, 1,494 children were privately tutored against 47,590 in home education programs (PDE Home Education Data by District and County 2025-2026, https://www.pa.gov/content/dam/copapwp-pagov/en/education/documents/data-and-reporting/home-school-education/homeschool%20data%20by%20district%20and%20county.xlsx, read 2026-12-11)."
   },
   {
    "state": "PA",
    "option_id": "private-tutor",
-   "option_name": "Properly qualified private tutor",
+   "option_name": "Properly qualified private tutor (rarely used: about 3% of children taught at home in 2025-26)",
    "legal_basis": "24 P.S. § 13-1327(a); 22 Pa. Code § 11.31",
    "topic": "days_hours",
    "rule": "Tutoring must be given during the school year for at least 180 days, or 900 hours for elementary or 990 hours for secondary students.",
@@ -4966,12 +4966,12 @@
    "source_url": "https://www.pacodeandbulletin.gov/Display/pacode?file=/secure/pacode/data/022/chapter11/s11.31.html",
    "quote": "The instruction must be given during the school year for a minimum of 180 days of instruction or for a minimum of 900 hours of instruction for an elementary level student and a minimum of 990 hours",
    "read": "2026-12-08",
-   "note": ""
+   "note": "Rarely used: in 2025-26, 1,494 children were privately tutored against 47,590 in home education programs (PDE Home Education Data by District and County 2025-2026, https://www.pa.gov/content/dam/copapwp-pagov/en/education/documents/data-and-reporting/home-school-education/homeschool%20data%20by%20district%20and%20county.xlsx, read 2026-12-11)."
   },
   {
    "state": "PA",
    "option_id": "private-tutor",
-   "option_name": "Properly qualified private tutor",
+   "option_name": "Properly qualified private tutor (rarely used: about 3% of children taught at home in 2025-26)",
    "legal_basis": "24 P.S. § 13-1327(a); 22 Pa. Code § 11.31",
    "topic": "assessment",
    "rule": "No evaluation is required for privately tutored students.",
@@ -4981,12 +4981,12 @@
    "source_url": "https://www.pa.gov/content/dam/copapwp-pagov/en/education/documents/instruction/home-education-and-private-tutoring/home%20education%20and%20private%20tutoring%20guide.pdf",
    "quote": "No evaluation required",
    "read": "2026-12-08",
-   "note": "From PDE's 'Private Tutoring Versus Home Education Programs' list. Under 22 Pa. Code § 11.31(b)(3), after a complaint the superintendent may request evidence of academic progress."
+   "note": "From PDE's 'Private Tutoring Versus Home Education Programs' list. Under 22 Pa. Code § 11.31(b)(3), after a complaint the superintendent may request evidence of academic progress. Rarely used: in 2025-26, 1,494 children were privately tutored against 47,590 in home education programs (PDE Home Education Data by District and County 2025-2026, https://www.pa.gov/content/dam/copapwp-pagov/en/education/documents/data-and-reporting/home-school-education/homeschool%20data%20by%20district%20and%20county.xlsx, read 2026-12-11)."
   },
   {
    "state": "PA",
    "option_id": "private-tutor",
-   "option_name": "Properly qualified private tutor",
+   "option_name": "Properly qualified private tutor (rarely used: about 3% of children taught at home in 2025-26)",
    "legal_basis": "24 P.S. § 13-1327(a); 22 Pa. Code § 11.31",
    "topic": "records",
    "rule": "No official statement found",
@@ -5001,7 +5001,7 @@
   {
    "state": "PA",
    "option_id": "private-tutor",
-   "option_name": "Properly qualified private tutor",
+   "option_name": "Properly qualified private tutor (rarely used: about 3% of children taught at home in 2025-26)",
    "legal_basis": "24 P.S. § 13-1327(a); 22 Pa. Code § 11.31",
    "topic": "teacher",
    "rule": "The tutor must be certified to teach in Pennsylvania public schools and teach children of a single family.",
@@ -5011,7 +5011,7 @@
    "source_url": "https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?txtType=PDF&SessYr=1949&SessInd=0&ActNum=0014.&chpt=013.&subchpt=000.&sctn=027.&subsctn=000.",
    "quote": "\"properly qualified private tutor\" shall mean a person who is certified by the Commonwealth of Pennsylvania to teach in the public schools of Pennsylvania; who is teaching one or more children who are members of a single family",
    "read": "2026-12-08",
-   "note": "PDE guide: a parent may act as private tutor for their own children if PA-certified."
+   "note": "PDE guide: a parent may act as private tutor for their own children if PA-certified. Rarely used: in 2025-26, 1,494 children were privately tutored against 47,590 in home education programs (PDE Home Education Data by District and County 2025-2026, https://www.pa.gov/content/dam/copapwp-pagov/en/education/documents/data-and-reporting/home-school-education/homeschool%20data%20by%20district%20and%20county.xlsx, read 2026-12-11)."
   },
   {
    "state": "RI",
@@ -5019,14 +5019,14 @@
    "option_name": "At-home instruction approved by the school committee",
    "legal_basis": "R.I. Gen. Laws § 16-19-2",
    "topic": "notice",
-   "rule": "The parent presents an at-home instruction plan to the local school committee, which approves or denies it.",
-   "value": "plan approved by school committee",
+   "rule": "The parent presents an at-home instruction plan to the local school committee, which approves or denies it; each district sets its own process, and some approve one school year at a time.",
+   "value": "plan approved by school committee; renewal set by district (yearly in some)",
    "status": "required",
    "source_title": "RIDE, Homeschooling",
    "source_url": "https://ride.ri.gov/students-families/education-programs/home-schooling",
    "quote": "you must contact your local school committee of the town where your child resides and present an at-home instruction plan that complies with R.I. Gen. Laws § 16-19-2.",
    "read": "2026-12-08",
-   "note": "RIDE summary of R.I. Gen. Laws § 16-19-2; the statute page itself did not load."
+   "note": "RIDE summary of R.I. Gen. Laws § 16-19-2; the statute page itself did not load. The statute sets no renewal. West Warwick's policy V-A-22 (revised 09/16/2026, read 2026-12-11) has parents send the letter \"through the Assistant Superintendent's Office\" and says \"Upon submission of the Letter of Intent and proof of West Warwick residency, parents may proceed with their chosen Home School Program subject to annual renewal approval by the School Committee.\" RIDE's Home Schooling FAQ (Oct 2024) says the plan must be approved before you begin. District policies differ; check with your district."
   },
   {
    "state": "RI",
@@ -5079,7 +5079,7 @@
    "option_name": "At-home instruction approved by the school committee",
    "legal_basis": "R.I. Gen. Laws § 16-19-2",
    "topic": "records",
-   "rule": "Attendance records are kept and returned to school officials, like public school attendance records.",
+   "rule": "Attendance registers are kept like public school registers and returned to the school committee, the superintendent of schools, truant officers, and RIDE.",
    "value": "attendance records",
    "status": "required",
    "source_title": "RIDE, Homeschooling",
@@ -5116,7 +5116,7 @@
    "source_url": "https://www.scstatehouse.gov/code/t59c065.php",
    "quote": "Parents or guardians may teach their children at home if the instruction is approved by the district board of trustees of the district in which the children reside.",
    "read": "2026-12-08",
-   "note": "The board's application asks for a program description, texts and materials, evaluation methods, and place of instruction (§ 59-65-40(B)); parents also sign a hold-harmless agreement (§ 59-65-40(A)(7))."
+   "note": "The board's application asks for a program description, texts and materials, evaluation methods, and place of instruction (§ 59-65-40(B)); parents also sign a hold-harmless agreement (§ 59-65-40(A)(7)). In practice the district's homeschool office handles the application; Greenville County Schools (https://www.greenville.k12.sc.us/Parents/main.asp?titleid=counselhs, read 2026-12-11) asks for it by email as a PDF with a copy of the parent's high school diploma or GED and says \"Applications must be submitted and renewed annually.\" Check with your district for its form and dates."
   },
   {
    "state": "SC",
@@ -5169,14 +5169,14 @@
    "option_name": "District-approved home school",
    "legal_basis": "S.C. Code § 59-65-40",
    "topic": "records",
-   "rule": "A semiannual progress report including attendance records and individualized assessments of the student's academic progress in each basic instructional area must be submitted to the school district.",
-   "value": "plan book, portfolio, evaluations; semiannual report to district",
+   "rule": "The parent keeps a plan book, diary, or other written record of subjects taught and activities, a portfolio of samples of the student's academic work, and a record of evaluations of the student's academic progress, and submits a semiannual progress report to the district.",
+   "value": "plan book/diary, portfolio of samples of the student's academic work, record of evaluations; semiannual progress report to district",
    "status": "required",
    "source_title": "S.C. Code Title 59 Chapter 65 (SC Legislature), § 59-65-40",
    "source_url": "https://www.scstatehouse.gov/code/t59c065.php",
    "quote": "A semiannual progress report including attendance records and individualized assessments of the student's academic progress in each of the basic instructional areas specified in item (3) must be submitted to the school district.",
-   "read": "2026-12-08",
-   "note": "The three kept records are listed in § 59-65-40(A)(4)(a)-(c); quote shows the submitted report."
+   "read": "2026-12-11",
+   "note": "Kept records, in § 59-65-40(A)(4)(a)-(c): \"(a) a plan book, diary, or other written record indicating subjects taught and activities in which the student and parent engage;\" \"(b) a portfolio of samples of the student's academic work; and\" \"(c) a record of evaluations of the student's academic progress.\" They are kept for inspection upon reasonable notice by a representative of the school district (read 2026-12-11). Quote shows the submitted report."
   },
   {
    "state": "SC",
@@ -5349,14 +5349,14 @@
    "option_name": "Home school association (50+ members)",
    "legal_basis": "S.C. Code § 59-65-47",
    "topic": "records",
-   "rule": "Association standards must at a minimum require that educational records be maintained by the parent-teacher.",
-   "value": "plan book, portfolio, semiannual progress report",
+   "rule": "Association standards must at a minimum require the parent-teacher to keep a plan book, diary, or other record of subjects taught and activities, a portfolio of samples of the student's academic work, and a semiannual progress report with attendance records and individualized documentation of the student's academic progress.",
+   "value": "plan book/diary, portfolio of samples of the student's academic work, semiannual progress report (attendance + individualized documentation of progress)",
    "status": "required",
    "source_title": "S.C. Code Title 59 Chapter 65 (SC Legislature), § 59-65-47",
    "source_url": "https://www.scstatehouse.gov/code/t59c065.php",
    "quote": "educational records shall be maintained by the parent-teacher and include:",
-   "read": "2026-12-08",
-   "note": "Items listed in § 59-65-47(d)(1)-(3): plan book/diary, portfolio, semiannual progress report including attendance records."
+   "read": "2026-12-11",
+   "note": "Items in § 59-65-47(d): \"(1) a plan book, diary, or other record indicating subjects taught and activities in which the student and parent-teacher engage;\" \"(2) a portfolio of samples of the student's academic work; and\" \"(3) a semiannual progress report including attendance records and individualized documentation of the student's academic progress in each of the basic instructional areas specified in item (c) above.\" (read 2026-12-11)"
   },
   {
    "state": "SC",
@@ -5475,8 +5475,8 @@
    "source_title": "TDOE, Independent Home School Requirements: Grades K-12 (Revised June 2026)",
    "source_url": "https://www.tn.gov/content/dam/tn/education/nonpublic/Independent_Home_School_Requirements.pdf",
    "quote": "A new Intent to Home School Form or district specific electronic form must be submitted prior to the start of each school year.",
-   "read": "2026-12-08",
-   "note": "First registration: 'Anytime. There is no deadline for registering your child for home school the first time.'"
+   "read": "2026-12-11",
+   "note": "First registration: 'Anytime. There is no deadline for registering your child for home school the first time.' The law (T.C.A. § 49-6-3050(b)(1)) addresses the notice to the local director of schools; in practice each district's home school coordinator handles it, usually by email. TDOE's Home Schooling page says \"Each Tennessee school district has a home school coordinator\" and lists them. Most Tennessee homeschoolers use a church-related umbrella school instead (see that option)."
   },
   {
    "state": "TN",
@@ -5521,7 +5521,7 @@
    "source_url": "https://www.tn.gov/content/dam/tn/education/nonpublic/Independent_Home_School_Requirements.pdf",
    "quote": "Students in grades 5, 7, and 9 must take a standardized test.",
    "read": "2026-12-08",
-   "note": "Options: a parent-selected nationally normed test proctored by a non-relative, or the state tests given to public school students. Results go to the parent-teacher, director of schools (or designee), and state board."
+   "note": "Options: a parent-selected nationally normed test proctored by a non-relative, or the state tests given to public school students. Results go to the parent-teacher, director of schools (or designee), and state board. Some district pages still describe the pre-2026 testing rules (for example end-of-course exams in grade 9); TDOE's June 2026 documents reflect 2026 Public Chapter 912. Check with your district's home school coordinator if they differ."
   },
   {
    "state": "TN",
@@ -5535,8 +5535,8 @@
    "source_title": "TDOE, Independent Home School Requirements: Grades K-12 (Revised June 2026)",
    "source_url": "https://www.tn.gov/content/dam/tn/education/nonpublic/Independent_Home_School_Requirements.pdf",
    "quote": "Attendance records must be submitted to the director of schools (or designee) in the school district where the student lives at the end of each school year.",
-   "read": "2026-12-08",
-   "note": "TDOE also says the parent-teacher creates and maintains grades and transcripts."
+   "read": "2026-12-11",
+   "note": "In practice attendance goes to the district's home school coordinator; Knox County Schools asks for it by June 30 (Knox County home school page, read 2026-12-11). Check your district's due date. TDOE also says the parent-teacher creates and maintains grades and transcripts; that is Department guidance, not a duty in the statute."
   },
   {
    "state": "TN",
@@ -5556,22 +5556,22 @@
   {
    "state": "TN",
    "option_id": "church-related-umbrella",
-   "option_name": "Church-related umbrella school",
+   "option_name": "Church-related umbrella school (most common route)",
    "legal_basis": "Tenn. Code Ann. § 49-6-3050",
    "topic": "notice",
-   "rule": "No official statement found",
-   "value": "",
-   "status": "not_found",
-   "source_title": "",
-   "source_url": "",
-   "quote": "",
-   "read": "",
-   "note": ""
+   "rule": "A family enrolled in a church-related umbrella school files no Intent to Home School form with the district; on withdrawal from public school, the district may ask for proof of enrollment in the umbrella school.",
+   "value": "no notice of intent; proof of enrollment if the district asks",
+   "status": "none_in_law",
+   "source_title": "TDOE, Home Schooling in Tennessee",
+   "source_url": "https://www.tn.gov/education/families/school-options/home-schooling-in-tn.html",
+   "quote": "An Intent to Home School form is not required for students enrolled in a church-related school because these programs are approved non-public schools.",
+   "read": "2026-12-11",
+   "note": "Same page: \"However, upon withdrawal from public school, parents or legal guardians may be required to provide proof of enrollment in the church-related school to the local school district.\" The umbrella school is responsible for record-keeping and testing. Most Tennessee homeschoolers use this route: the Comptroller's research office (OREA, 2018 snapshot) estimated about 80% in 2016-17, its last count."
   },
   {
    "state": "TN",
    "option_id": "church-related-umbrella",
-   "option_name": "Church-related umbrella school",
+   "option_name": "Church-related umbrella school (most common route)",
    "legal_basis": "Tenn. Code Ann. § 49-6-3050",
    "topic": "subjects",
    "rule": "No official statement found",
@@ -5586,7 +5586,7 @@
   {
    "state": "TN",
    "option_id": "church-related-umbrella",
-   "option_name": "Church-related umbrella school",
+   "option_name": "Church-related umbrella school (most common route)",
    "legal_basis": "Tenn. Code Ann. § 49-6-3050",
    "topic": "days_hours",
    "rule": "No official statement found",
@@ -5601,7 +5601,7 @@
   {
    "state": "TN",
    "option_id": "church-related-umbrella",
-   "option_name": "Church-related umbrella school",
+   "option_name": "Church-related umbrella school (most common route)",
    "legal_basis": "Tenn. Code Ann. § 49-6-3050",
    "topic": "assessment",
    "rule": "No official statement found",
@@ -5616,7 +5616,7 @@
   {
    "state": "TN",
    "option_id": "church-related-umbrella",
-   "option_name": "Church-related umbrella school",
+   "option_name": "Church-related umbrella school (most common route)",
    "legal_basis": "Tenn. Code Ann. § 49-6-3050",
    "topic": "records",
    "rule": "No official statement found",
@@ -5631,7 +5631,7 @@
   {
    "state": "TN",
    "option_id": "church-related-umbrella",
-   "option_name": "Church-related umbrella school",
+   "option_name": "Church-related umbrella school (most common route)",
    "legal_basis": "Tenn. Code Ann. § 49-6-3050",
    "topic": "teacher",
    "rule": "No official statement found",
@@ -5649,14 +5649,14 @@
    "option_name": "Home school operating as a private school",
    "legal_basis": "Tex. Educ. Code § 25.086(a)(1); Texas Educ. Agency v. Leeper (Tex. 1994)",
    "topic": "notice",
-   "rule": "There is no state registration. A parent withdrawing a child from public school gives written notice (district withdrawal forms or a letter of withdrawal); a signed, dated letter stating the child is being homeschooled and the start date is sufficient documentation. A district may ask in writing for a letter of assurance.",
-   "value": "signed, dated withdrawal letter only when leaving a public school",
+   "rule": "There is no state registration. A parent withdrawing a child from public school gives written notice (district withdrawal forms or a letter of withdrawal); a signed, dated letter stating the child is being homeschooled and the start date is sufficient documentation. In practice the letter goes to the campus (registrar or front office). A district may ask in writing for a letter of assurance.",
+   "value": "signed, dated withdrawal letter to the campus, only when leaving a public school",
    "status": "required",
    "source_title": "TEA, To the Administrator Addressed: Home Schools (July 11, 2019)",
    "source_url": "https://tea.texas.gov/about-tea/news-and-multimedia/correspondence/taa-letters/home-schools",
    "quote": "a signed and dated letter from the parent or guardian stating that the student is being homeschooled",
-   "read": "2026-12-08",
-   "note": "Applies only on withdrawal from a public school. TEA Home Schooling page: \"The TEA does not regulate, index, monitor, approve, register, or accredit the programs\". A district may request a letter of assurance in writing; TEA: \"a letter of this type is not required each year.\""
+   "read": "2026-12-11",
+   "note": "Applies only on withdrawal from a public school. TEA Home Schooling page: \"The TEA does not regulate, index, monitor, approve, register, or accredit the programs\". Same TEA letter: \"It is not necessary for the parents to make a personal appearance with school officials\". In practice some campuses still ask for an in-person visit or their own form; an Austin ISD campus says \"All withdrawals during the school year must be completed in person at the Office of the Registrar.\" (Navarro ECHS, https://navarro.austinschools.org/parents/registration/withdrawals, read 2026-12-11). Check with your campus. A district may request a letter of assurance in writing; TEA: \"a letter of this type is not required each year.\""
   },
   {
    "state": "TX",
@@ -5739,14 +5739,14 @@
    "option_name": "Home school exemption",
    "legal_basis": "Utah Code § 53G-6-204",
    "topic": "notice",
-   "rule": "The parent gives a one-time notification to the local school board of the district where the child lives; a new notice is not needed each year.",
-   "value": "one-time notice to local school board",
+   "rule": "The parent gives a one-time notification to the local school board of the district where the child lives (in practice, the district's home school office); a new notice is not needed each year.",
+   "value": "one-time notice to local school board (in practice, district home school office)",
    "status": "required",
    "source_title": "USBE, Home School (parent page), rev. 8/20/26",
    "source_url": "https://schools.utah.gov/parent/homeschool",
    "quote": "You must notify your local school district that you plan to homeschool your child. This notice is only required once for each child. You do not need to submit a new notice every year.",
    "read": "2026-12-08",
-   "note": "Statute (le.utah.gov) unreachable on 2026-12-08; USBE page used. USBE says the district gives a receipt within 30 days."
+   "note": "Statute (le.utah.gov) unreachable on 2026-12-08; USBE page used. Utah Code 53G-6-204(3) names the local school board (read 2026-12-11 from the Internet Archive copy of 2026-02-07); the district must acknowledge receipt within 30 days. In practice the district's home school office takes the notice, often by email or a short district form. Example, Granite School District (https://www.graniteschools.org/ssp/home-school/, read 2026-12-11): parents give notice \"with the Granite School District’s Home School Office for each child when beginning to homeschool\", and \"an excuse certificate acknowledging the homeschool program will be sent to the parent/guardian within 30 days.\" Some district pages still show the pre-2025 affidavit; check with your district."
   },
   {
    "state": "UT",
@@ -5829,14 +5829,14 @@
    "option_name": "Home instruction",
    "legal_basis": "Va. Code § 22.1-254.1",
    "topic": "notice",
-   "rule": "The parent notifies the division superintendent each year of the intent to home instruct, with a list of subjects and evidence of meeting one qualification, no later than August 15.",
-   "value": "by Aug 15 yearly, to division superintendent",
+   "rule": "The parent notifies the division superintendent each year of the intent to home instruct, with a list of subjects and evidence of meeting one qualification, no later than August 15; in practice each division's home instruction office handles notices.",
+   "value": "by Aug 15 yearly, to division superintendent (in practice, division home instruction office)",
    "status": "required",
    "source_title": "Code of Virginia § 22.1-254.1. Declaration of policy; requirements for home instruction of children",
    "source_url": "https://law.lis.virginia.gov/vacode/title22.1/chapter14/section22.1-254.1/",
    "quote": "Parents electing to provide home instruction shall provide such annual notice no later than August 15.",
-   "read": "2026-12-08",
-   "note": "A parent who moves in or starts after the school year begins notifies as soon as practicable and complies within 30 days."
+   "read": "2026-12-11",
+   "note": "A parent who moves in or starts after the school year begins notifies as soon as practicable and complies within 30 days. The law says notice comes \"in August\", but divisions accept it earlier: Prince William County Public Schools opens April 15, and Fairfax County Public Schools suggests sending it with the August 1 evidence. In practice the notice goes to the division's home instruction office, often by email or online form (Fairfax: HomeInstruction@fcps.edu or its online notice; Prince William: ParentVUE form or PWCSHomeInstruction@pwcs.edu). Division pages read from Internet Archive copies of 2026-01-24; check with your division."
   },
   {
    "state": "VA",
@@ -5874,14 +5874,14 @@
    "option_name": "Home instruction",
    "legal_basis": "Va. Code § 22.1-254.1",
    "topic": "assessment",
-   "rule": "By August 1 after each school year, the parent gives the division superintendent a qualifying test score or an evaluation showing adequate progress.",
-   "value": "by Aug 1 yearly; filed with superintendent",
+   "rule": "By August 1 after each school year, the parent gives the division superintendent either a composite test score in or above the fourth stanine, or an evaluation or assessment showing an adequate level of educational growth and progress.",
+   "value": "by Aug 1 yearly; test score or evaluation/assessment, filed with superintendent",
    "status": "required",
    "source_title": "Code of Virginia § 22.1-254.1. Declaration of policy; requirements for home instruction of children",
    "source_url": "https://law.lis.virginia.gov/vacode/title22.1/chapter14/section22.1-254.1/",
    "quote": "shall provide the division superintendent by August 1 following the school year in which the child has received home instruction with either (i) evidence that the child has attained a composite score in or above the fourth stanine",
-   "read": "2026-12-08",
-   "note": "Option (ii) is an evaluation the superintendent accepts (licensed teacher or master's-degree evaluator letter, or college/correspondence school report card). Does not apply to children under 6 on Sept 30."
+   "read": "2026-12-11",
+   "note": "Option (ii) is an evaluation or assessment the superintendent finds shows \"an adequate level of educational growth and progress\", including a letter from a person licensed to teach in any state or with a master's degree or higher, or a report card or transcript from \"an institution of higher education\", a college distance learning program, or a home-education correspondence school. ACT, SAT or PSAT equivalents count for option (i). Does not apply to children under 6 on Sept 30."
   },
   {
    "state": "VA",
@@ -5916,7 +5916,7 @@
   {
    "state": "VA",
    "option_id": "religious-exemption",
-   "option_name": "Religious exemption",
+   "option_name": "Religious exemption (used far less than home instruction)",
    "legal_basis": "Va. Code § 22.1-254(B)(1)",
    "topic": "notice",
    "rule": "A school board must excuse a pupil who, together with the parents, is conscientiously opposed to school attendance by reason of bona fide religious training or belief; the statute sets no notice form or deadline, and political, sociological, philosophical or personal moral views do not qualify.",
@@ -5931,7 +5931,7 @@
   {
    "state": "VA",
    "option_id": "religious-exemption",
-   "option_name": "Religious exemption",
+   "option_name": "Religious exemption (used far less than home instruction)",
    "legal_basis": "Va. Code § 22.1-254(B)(1)",
    "topic": "subjects",
    "rule": "No official statement found",
@@ -5946,7 +5946,7 @@
   {
    "state": "VA",
    "option_id": "religious-exemption",
-   "option_name": "Religious exemption",
+   "option_name": "Religious exemption (used far less than home instruction)",
    "legal_basis": "Va. Code § 22.1-254(B)(1)",
    "topic": "days_hours",
    "rule": "No official statement found",
@@ -5961,7 +5961,7 @@
   {
    "state": "VA",
    "option_id": "religious-exemption",
-   "option_name": "Religious exemption",
+   "option_name": "Religious exemption (used far less than home instruction)",
    "legal_basis": "Va. Code § 22.1-254(B)(1)",
    "topic": "assessment",
    "rule": "No official statement found",
@@ -5976,7 +5976,7 @@
   {
    "state": "VA",
    "option_id": "religious-exemption",
-   "option_name": "Religious exemption",
+   "option_name": "Religious exemption (used far less than home instruction)",
    "legal_basis": "Va. Code § 22.1-254(B)(1)",
    "topic": "records",
    "rule": "No official statement found",
@@ -5991,7 +5991,7 @@
   {
    "state": "VA",
    "option_id": "religious-exemption",
-   "option_name": "Religious exemption",
+   "option_name": "Religious exemption (used far less than home instruction)",
    "legal_basis": "Va. Code § 22.1-254(B)(1)",
    "topic": "teacher",
    "rule": "No official statement found",
@@ -6105,8 +6105,8 @@
    "source_title": "16 V.S.A. § 166b Home study program",
    "source_url": "https://legislature.vermont.gov/statutes/section/16/003/00166b",
    "quote": "A parent or legal guardian shall send the Secretary notice of intent to enroll the parent’s or legal guardian’s child in a home study program at least 10 business days prior to commencing home study.",
-   "read": "2026-12-08",
-   "note": ""
+   "read": "2026-12-11",
+   "note": "Filings go to the Agency of Education's Home Study Office (online forms, or paper forms by email, fax or mail), not to the district. AOE's Home Study page (https://education.vermont.gov/schools/school-operations/home-study, read 2026-12-11) says: \"Submission of a Notice of Intent does not mean that the student has been enrolled in a Home Study program.\" AOE confirms enrollment by email and then by letter: \"Once you receive this confirmation, you may withdraw your student from their school and begin Home Study.\""
   },
   {
    "state": "VT",
@@ -6129,13 +6129,13 @@
    "option_name": "Home study program",
    "legal_basis": "16 V.S.A. § 166b",
    "topic": "subjects",
-   "rule": "The minimum course of study includes basic communication skills (reading, writing, use of numbers); citizenship, history and government in Vermont and the US; and physical education and comprehensive health education.",
-   "value": "reading, writing, numbers; VT/US citizenship, history, government; PE and health",
+   "rule": "The minimum course of study includes basic communication skills, including reading, writing, and the use of numbers; citizenship, history, and government in Vermont and the United States; and physical education and comprehensive health education.",
+   "value": "basic communication skills, including reading, writing, and the use of numbers; citizenship, history, and government in VT and US; PE and comprehensive health education",
    "status": "required",
    "source_title": "16 V.S.A. § 906 Course of study",
    "source_url": "https://legislature.vermont.gov/statutes/section/16/023/00906",
    "quote": "the fields of: (1) basic communication skills, including reading, writing, and the use of numbers; (2) citizenship, history, and government in Vermont and the United States; (3) physical education and comprehensive health education",
-   "read": "2026-12-08",
+   "read": "2026-12-11",
    "note": "Per § 166b(a)(5), a child 13 or older needs only items (1), (2), (4) and (5)."
   },
   {
@@ -6180,8 +6180,8 @@
    "source_title": "16 V.S.A. § 166b Home study program",
    "source_url": "https://legislature.vermont.gov/statutes/section/16/003/00166b",
    "quote": "An attestation that the academic progress of each child enrolled in a home study program will be assessed at the end of each school year and that the parent or guardian will maintain the record of such assessments.",
-   "read": "2026-12-08",
-   "note": "AOE says families are no longer required to submit the end-of-year assessment to AOE."
+   "read": "2026-12-11",
+   "note": "Permitted means of assessment \"shall include\" (an open list, § 166b(a)(3)): (A) a standardized assessment; (B) a review of the student’s progress by an individual who holds a current Vermont teacher’s certificate; (C) a parent or guardian report and portfolio with a summary of what the student learned and at least four samples of student work; (D) grades from an online academy or school; or (E) evidence of passing of the GED. AOE says families are no longer required to submit the end-of-year assessment to AOE."
   },
   {
    "state": "VT",
@@ -6219,14 +6219,14 @@
    "option_name": "Home-based instruction",
    "legal_basis": "RCW 28A.225.010(4), 28A.200.010",
    "topic": "notice",
-   "rule": "The parent files the declaration of intent with the superintendent of the resident school district by September 15 or within two weeks of the start of any public school quarter, trimester or semester.",
-   "value": "declaration by Sept 15",
+   "rule": "The parent files the declaration of intent with the superintendent of the resident school district by September 15 or within two weeks of the start of any public school quarter, trimester or semester; in practice each district names a home-based instruction contact who handles it.",
+   "value": "declaration by Sept 15, to the district (home-based instruction contact)",
    "status": "required",
    "source_title": "RCW 28A.200.010 Home-based instruction: duties of parents",
    "source_url": "https://app.leg.wa.gov/RCW/default.aspx?cite=28A.200.010",
    "quote": "file the statement by September 15th of the school year or within two weeks of the beginning of any public school quarter, trimester, or semester with the superintendent of the public school district within which the parent resides",
-   "read": "2026-12-08",
-   "note": "RCW 28A.200.010(1)(a) also says to \"File annually a signed declaration of intent\"; it may instead go to a nonresident district that accepts the transfer."
+   "read": "2026-12-11",
+   "note": "RCW 28A.200.010(1)(a) also says to \"File annually a signed declaration of intent\"; it may instead go to a nonresident district that accepts the transfer. In practice: OSPI keeps a \"Home-based Instruction School District Contact Information\" list (https://ospi.k12.wa.us/sites/default/files/2024-09/guidance-hbi-contact-information.pdf) and a sample declaration form (https://ospi.k12.wa.us/sites/default/files/2023-08/2.pdf); some districts take it online (Seattle Public Schools' online declaration form), others by email or mail. A district form may ask for more than the law does; check with your district."
   },
   {
    "state": "WA",
@@ -6406,7 +6406,7 @@
    "source_url": "https://dpi.state.wi.us/media/27643/download?inline",
    "quote": "Under current law, homeschooling parents are required to file the online PI-1206 homeschool report annually, on or before October 15.",
    "read": "2026-12-08",
-   "note": "Statute site (docs.legis.wisconsin.gov) unreachable on 2026-12-08; DPI FAQ used. If a child leaves a school after Oct 15, DPI says the report should be filed or updated by the date the child stops attending."
+   "note": "Statute site (docs.legis.wisconsin.gov) unreachable on 2026-12-08; DPI FAQ used. If a child leaves a school after Oct 15, DPI says the report should be filed or updated by the date the child stops attending. Withdrawing a child enrolled now: DPI's guidance to districts (WISEdata, Non-Traditional Students, https://dpi.wi.gov/wisedata/uncommon-situations/non-traditional-students, read 2026-12-11) says \"If a student is enrolled in a school prior to October 15 and then makes a shift to homeschooling after enrolling in an LEA, the parent is still responsible for following the district attendance policies.\" and \"Schools can record absences until the HOMER registration (PI-1206) is complete.\" Some districts have their own withdrawal form; check with your district."
   },
   {
    "state": "WI",
@@ -6489,14 +6489,14 @@
    "option_name": "Home instruction by notice of intent",
    "legal_basis": "W. Va. Code § 18-8-1(c)(2)",
    "topic": "notice",
-   "rule": "When home instruction begins, the parent gives the county superintendent or county board a notice of intent to provide home instruction.",
-   "value": "notice of intent at start",
+   "rule": "When home instruction begins, the parent gives the county superintendent or county board a one-time notice of intent to provide home instruction; in practice it goes to the county's attendance or homeschool office.",
+   "value": "one-time notice of intent at start, to the county (attendance or homeschool office in practice)",
    "status": "required",
    "source_title": "W. Va. Legislature, Enrolled Committee Substitute for SB 268 (2022), reenacting W. Va. Code § 18-8-1",
    "source_url": "https://www.wvlegislature.gov/Bill_Text_HTML/2022_SESSIONS/RS/bills/SB268%20SUB1%20ENR.pdf",
    "quote": "Upon commencing home instruction under this section the parent of a child receiving home instruction shall present to the county superintendent or county board a notice of intent to provide home instruction",
    "read": "2026-12-08",
-   "note": "Source is the 2022 enrolled act text of § 18-8-1; code.wvlegislature.gov blocked automated access on 2026-12-08, so later amendments could not be ruled out. If the child is in public school, notice is due on or before the date home instruction begins."
+   "note": "Source is the 2022 enrolled act text of § 18-8-1; code.wvlegislature.gov blocked automated access on 2026-12-08, so later amendments could not be ruled out. If the child is in public school, notice is due on or before the date home instruction begins. Law names the county superintendent or county board; WVDE's homeschool page says \"A one-time notice of intent to home school to the county superintendent or his/her designee\" (read from the Internet Archive copy of 2026-08-17). In practice counties handle it in an attendance or homeschool office: Wood County's page says the notice goes \"to the county superintendent or their designee\" and lists its Attendance/Home Services Department; Berkeley County uses its Office of Attendance & Homeschool (both read 2026-12-11). Check with your county."
   },
   {
    "state": "WV",
@@ -6519,14 +6519,14 @@
    "option_name": "Home instruction by notice of intent",
    "legal_basis": "W. Va. Code § 18-8-1(c)(2)",
    "topic": "days_hours",
-   "rule": "No official statement found",
-   "value": "",
-   "status": "not_found",
-   "source_title": "",
-   "source_url": "",
-   "quote": "",
-   "read": "",
-   "note": ""
+   "rule": "The notice of intent option sets no instructional year (no required days or hours).",
+   "value": "none",
+   "status": "none_in_law",
+   "source_title": "West Virginia Department of Education, Homeschool State Code",
+   "source_url": "https://wvde.us/academics/school-choice/homeschool-state-code",
+   "quote": "Parents who wish to provide home instruction do not have a set instructional year and are not required to be certified teachers.",
+   "read": "2026-12-11",
+   "note": "Read from the Internet Archive copy of 2026-08-17; the live page refuses automated access. The instructional term in § 18-5-45 applies only to the county board approval option."
   },
   {
    "state": "WV",
@@ -6549,14 +6549,14 @@
    "option_name": "Home instruction by notice of intent",
    "legal_basis": "W. Va. Code § 18-8-1(c)(2)",
    "topic": "assessment",
-   "rule": "The parent submits assessment results to the county superintendent for grades 3, 5, 8 and 11 by June 30 of the year the assessment was given.",
+   "rule": "The parent submits assessment results to the county superintendent for grades 3, 5, 8 and 11 by June 30 of the year the assessment was given; in practice the county's attendance or homeschool office receives them.",
    "value": "results filed grades 3, 5, 8, 11 by June 30",
    "status": "required",
    "source_title": "W. Va. Legislature, Enrolled Committee Substitute for SB 268 (2022), reenacting W. Va. Code § 18-8-1",
    "source_url": "https://www.wvlegislature.gov/Bill_Text_HTML/2022_SESSIONS/RS/bills/SB268%20SUB1%20ENR.pdf",
    "quote": "submit to the county superintendent the results of the academic assessment of the child at grade levels three, five, eight, and 11, as applicable, by June 30 of the year in which the assessment was administered.",
    "read": "2026-12-08",
-   "note": "2022 enrolled act text; current code not reachable."
+   "note": "2022 enrolled act text; current code not reachable. In practice, e.g. Berkeley County: \"Assessment or portfolio evaluation must be obtained on an annual basis, and are submitted to the BCS Office of Attendance and Homeschool at the end of grades 3, 5, 8, and 11 by June 30.\" (berkeleycountyschools.org/page/homeschool-hope-scholarship, read 2026-12-11). Check with your county."
   },
   {
    "state": "WV",
@@ -6591,7 +6591,7 @@
   {
    "state": "WV",
    "option_id": "board-approved",
-   "option_name": "Home instruction approved by county board",
+   "option_name": "Home instruction approved by county board (not described on WVDE's homeschool page)",
    "legal_basis": "W. Va. Code § 18-8-1(c)(1)",
    "topic": "notice",
    "rule": "No official statement found",
@@ -6606,7 +6606,7 @@
   {
    "state": "WV",
    "option_id": "board-approved",
-   "option_name": "Home instruction approved by county board",
+   "option_name": "Home instruction approved by county board (not described on WVDE's homeschool page)",
    "legal_basis": "W. Va. Code § 18-8-1(c)(1)",
    "topic": "subjects",
    "rule": "No official statement found",
@@ -6621,7 +6621,7 @@
   {
    "state": "WV",
    "option_id": "board-approved",
-   "option_name": "Home instruction approved by county board",
+   "option_name": "Home instruction approved by county board (not described on WVDE's homeschool page)",
    "legal_basis": "W. Va. Code § 18-8-1(c)(1)",
    "topic": "days_hours",
    "rule": "Board-approved home instruction lasts for a time equal to the instructional term set in W. Va. Code § 18-5-45.",
@@ -6631,12 +6631,12 @@
    "source_url": "https://www.wvlegislature.gov/Bill_Text_HTML/2022_SESSIONS/RS/bills/SB268%20SUB1%20ENR.pdf",
    "quote": "for a time equal to the instructional term set forth in §18-5-45 of this code",
    "read": "2026-12-08",
-   "note": "§ 18-5-45 not read; number of days not confirmed. 2022 enrolled act text. Source is the enacted bill text, not the compiled code: later amendments can't be ruled out."
+   "note": "§ 18-5-45 not read; number of days not confirmed. 2022 enrolled act text. Source is the enacted bill text, not the compiled code: later amendments can't be ruled out. WVDE's homeschool page does not describe this option; it describes the notice of intent option."
   },
   {
    "state": "WV",
    "option_id": "board-approved",
-   "option_name": "Home instruction approved by county board",
+   "option_name": "Home instruction approved by county board (not described on WVDE's homeschool page)",
    "legal_basis": "W. Va. Code § 18-8-1(c)(1)",
    "topic": "assessment",
    "rule": "No official statement found",
@@ -6651,7 +6651,7 @@
   {
    "state": "WV",
    "option_id": "board-approved",
-   "option_name": "Home instruction approved by county board",
+   "option_name": "Home instruction approved by county board (not described on WVDE's homeschool page)",
    "legal_basis": "W. Va. Code § 18-8-1(c)(1)",
    "topic": "records",
    "rule": "On request of the county superintendent, the instructor gives the county board attendance, instruction and progress records as required.",
@@ -6661,12 +6661,12 @@
    "source_url": "https://www.wvlegislature.gov/Bill_Text_HTML/2022_SESSIONS/RS/bills/SB268%20SUB1%20ENR.pdf",
    "quote": "shall furnish to the county board information and records as may be required periodically with respect to attendance, instruction, and progress of students receiving the instruction.",
    "read": "2026-12-08",
-   "note": "2022 enrolled act text. Source is the enacted bill text, not the compiled code: later amendments can't be ruled out."
+   "note": "2022 enrolled act text. Source is the enacted bill text, not the compiled code: later amendments can't be ruled out. WVDE's homeschool page does not describe this option; it describes the notice of intent option."
   },
   {
    "state": "WV",
    "option_id": "board-approved",
-   "option_name": "Home instruction approved by county board",
+   "option_name": "Home instruction approved by county board (not described on WVDE's homeschool page)",
    "legal_basis": "W. Va. Code § 18-8-1(c)(1)",
    "topic": "teacher",
    "rule": "Instruction is given by a person the county superintendent and county board judge qualified to teach the subjects required in public elementary schools.",
@@ -6676,7 +6676,7 @@
    "source_url": "https://www.wvlegislature.gov/Bill_Text_HTML/2022_SESSIONS/RS/bills/SB268%20SUB1%20ENR.pdf",
    "quote": "The instruction shall be conducted by a person or persons who, in the judgment of the county superintendent and county board, are qualified to give instruction in subjects required to be taught in public elementary schools in the state.",
    "read": "2026-12-08",
-   "note": "2022 enrolled act text. Source is the enacted bill text, not the compiled code: later amendments can't be ruled out."
+   "note": "2022 enrolled act text. Source is the enacted bill text, not the compiled code: later amendments can't be ruled out. WVDE's homeschool page does not describe this option; it describes the notice of intent option."
   },
   {
    "state": "WY",
@@ -6691,7 +6691,7 @@
    "source_url": "https://edu.wyoming.gov/parents/homeschooling/",
    "quote": "Per HB 46, effective July 1, 2025, the homeschooling entity is no longer required to submit this curriculum to the local school district.",
    "read": "2026-12-08",
-   "note": "W.S. 21-4-102(c): a parent of a child under 18 who has not otherwise notified the district of enrolling the child in a home-based program must meet in person with a district counselor or administrator to give written consent to withdrawal."
+   "note": "W.S. 21-4-102(c): a parent of a child under 18 who has not otherwise notified the district of enrolling the child in a home-based program must meet in person with a district counselor or administrator to give written consent to withdrawal. Education savings account (ESA) students are a separate category, not home-based students (W.S. 21-2-904(f)). An ESA child meets the attendance law if the family \"provides notice of participation in the ESA program to the child's school district\" (W.S. 21-4-102(d), read 2026-12-11); WDE's Homeschooling page says the same."
   },
   {
    "state": "WY",
