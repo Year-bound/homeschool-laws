@@ -22,8 +22,8 @@ This release has 516 rows across 51 jurisdictions:
 | Status | Rows | Meaning |
 |---|---|---|
 | `required` | 264 | An official source states a requirement |
-| `none_in_law` | 56 | An official source says it is not required |
-| `not_found` | 192 | No official statement found |
+| `none_in_law` | 88 | An official source says it is not required |
+| `not_found` | 164 | No official statement found |
 
 A `not_found` row means we could not find an official source that answers that topic for that option, so we left it blank rather than guess. It does not mean the state has no rule.
 
@@ -50,10 +50,11 @@ Columns: `state, option_id, option_name, legal_basis, topic, rule, value, status
 
 Suggested citation:
 
-> Yearbound. (2026). US homeschool laws by state: open dataset (updated 2026-12-11). https://yearbound.org/homeschool-laws-dataset. CC BY 4.0.
+> Yearbound. (2026). US homeschool laws by state: open dataset (updated 2026-12-29). https://yearbound.org/homeschool-laws-dataset. CC BY 4.0.
 
 ## Changes
 
+- **2026-12-29:** Added Colorado, Kentucky and Louisiana. The dataset now covers all 50 states and DC, with 516 rows. Every state was also compared with a second, law-by-law review, and rows were corrected where it found a rule we had missed.
 - **2026-12-11:** 94 rows in 44 states corrected after a Florida homeschool evaluator showed where the first release followed the statute but not practice. Notices now name where they are filed in practice, records rules quote the law's full lists instead of narrower paraphrases, rarely used legal routes are labelled as such, and the evaluation date in Florida follows the Florida Department of Education's FAQ.
 - **2026-12-08:** first release.
 
