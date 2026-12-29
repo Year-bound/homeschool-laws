@@ -1,7 +1,7 @@
 {
  "license": "CC BY 4.0",
  "source": "Yearbound (yearbound.org/homeschool-laws-dataset)",
- "updated": "2026-12-11",
+ "updated": "2026-12-29",
  "rows": [
   {
    "state": "AK",
@@ -31,7 +31,7 @@
    "source_url": "",
    "quote": "",
    "read": "",
-   "note": ""
+   "note": "Searched the state's law and official pages; no statement either way."
   },
   {
    "state": "AK",
@@ -46,7 +46,7 @@
    "source_url": "",
    "quote": "",
    "read": "",
-   "note": ""
+   "note": "Searched the state's law and official pages; no statement either way."
   },
   {
    "state": "AK",
@@ -61,7 +61,7 @@
    "source_url": "",
    "quote": "",
    "read": "",
-   "note": ""
+   "note": "Searched the state's law and official pages; no statement either way."
   },
   {
    "state": "AK",
@@ -76,7 +76,7 @@
    "source_url": "",
    "quote": "",
    "read": "",
-   "note": ""
+   "note": "Searched the state's law and official pages; no statement either way."
   },
   {
    "state": "AK",
@@ -91,7 +91,7 @@
    "source_url": "",
    "quote": "",
    "read": "",
-   "note": ""
+   "note": "Searched the state's law and official pages; no statement either way."
   },
   {
    "state": "AK",
@@ -121,7 +121,7 @@
    "source_url": "",
    "quote": "",
    "read": "",
-   "note": ""
+   "note": "Searched the state's law and official pages; no statement either way."
   },
   {
    "state": "AK",
@@ -181,7 +181,7 @@
    "source_url": "",
    "quote": "",
    "read": "",
-   "note": ""
+   "note": "Searched the state's law and official pages; no statement either way."
   },
   {
    "state": "AK",
@@ -196,7 +196,7 @@
    "source_url": "",
    "quote": "",
    "read": "",
-   "note": ""
+   "note": "Searched the state's law and official pages; no statement either way."
   },
   {
    "state": "AK",
@@ -211,7 +211,7 @@
    "source_url": "",
    "quote": "",
    "read": "",
-   "note": ""
+   "note": "Searched the state's law and official pages; no statement either way."
   },
   {
    "state": "AK",
@@ -226,7 +226,7 @@
    "source_url": "",
    "quote": "",
    "read": "",
-   "note": ""
+   "note": "Searched the state's law and official pages; no statement either way."
   },
   {
    "state": "AK",
@@ -241,7 +241,7 @@
    "source_url": "",
    "quote": "",
    "read": "",
-   "note": ""
+   "note": "Searched the state's law and official pages; no statement either way."
   },
   {
    "state": "AK",
@@ -256,7 +256,7 @@
    "source_url": "",
    "quote": "",
    "read": "",
-   "note": ""
+   "note": "Searched the state's law and official pages; no statement either way."
   },
   {
    "state": "AK",
@@ -271,7 +271,7 @@
    "source_url": "",
    "quote": "",
    "read": "",
-   "note": ""
+   "note": "Searched the state's law and official pages; no statement either way."
   },
   {
    "state": "AK",
@@ -286,7 +286,7 @@
    "source_url": "",
    "quote": "",
    "read": "",
-   "note": ""
+   "note": "Searched the state's law and official pages; no statement either way."
   },
   {
    "state": "AK",
@@ -301,7 +301,7 @@
    "source_url": "",
    "quote": "",
    "read": "",
-   "note": ""
+   "note": "Searched the state's law and official pages; no statement either way."
   },
   {
    "state": "AK",
@@ -316,7 +316,7 @@
    "source_url": "",
    "quote": "",
    "read": "",
-   "note": ""
+   "note": "Searched the state's law and official pages; no statement either way."
   },
   {
    "state": "AK",
@@ -331,7 +331,7 @@
    "source_url": "",
    "quote": "",
    "read": "",
-   "note": ""
+   "note": "Searched the state's law and official pages; no statement either way."
   },
   {
    "state": "AK",
@@ -346,7 +346,7 @@
    "source_url": "",
    "quote": "",
    "read": "",
-   "note": ""
+   "note": "Searched the state's law and official pages; no statement either way."
   },
   {
    "state": "AK",
@@ -391,7 +391,7 @@
    "source_url": "",
    "quote": "",
    "read": "",
-   "note": ""
+   "note": "Searched the state's law and official pages; no statement either way."
   },
   {
    "state": "AL",
@@ -406,7 +406,7 @@
    "source_url": "",
    "quote": "",
    "read": "",
-   "note": ""
+   "note": "Searched the state's law and official pages; no statement either way."
   },
   {
    "state": "AL",
@@ -421,7 +421,7 @@
    "source_url": "",
    "quote": "",
    "read": "",
-   "note": ""
+   "note": "Searched the state's law and official pages; no statement either way."
   },
   {
    "state": "AL",
@@ -429,13 +429,13 @@
    "option_name": "Church school (umbrella school)",
    "legal_basis": "Ala. Code §§ 16-28-1, 16-28-3",
    "topic": "records",
-   "rule": "No official statement found",
-   "value": "",
-   "status": "not_found",
-   "source_title": "",
-   "source_url": "",
-   "quote": "",
-   "read": "",
+   "rule": "The church school keeps an attendance register for every pupil.",
+   "value": "attendance register",
+   "status": "required",
+   "source_title": "Alabama law: Attendance register (§ 16-28-8)",
+   "source_url": "https://alaleg.gov/code-of-alabama?section=16-28-8",
+   "quote": "The principal teacher of each public school, private school, church school and each private tutor shall keep an attendance register",
+   "read": "2026-12-29",
    "note": ""
   },
   {
@@ -451,7 +451,7 @@
    "source_url": "",
    "quote": "",
    "read": "",
-   "note": ""
+   "note": "Searched the state's law and official pages; no statement either way."
   },
   {
    "state": "AL",
@@ -511,7 +511,7 @@
    "source_url": "",
    "quote": "",
    "read": "",
-   "note": ""
+   "note": "Searched the state's law and official pages; no statement either way."
   },
   {
    "state": "AL",
@@ -519,13 +519,13 @@
    "option_name": "Certified private tutor",
    "legal_basis": "Ala. Code § 16-28-5",
    "topic": "records",
-   "rule": "The tutor reports enrolled children's names and addresses after the fifth day of public school, then at least weekly through the compulsory attendance period.",
-   "value": "enrollment and weekly reports",
+   "rule": "The tutor keeps a register of work showing daily the hours of instruction and each child's presence or absence.",
+   "value": "register of work, daily",
    "status": "required",
-   "source_title": "Code of Alabama § 16-28-7",
-   "source_url": "https://alaleg.gov/code-of-alabama?section=16-28-7",
-   "quote": "thereafter, throughout the compulsory attendance period, the principal teacher of each school and private tutor shall report at least weekly the names and addresses of all children of mandatory school attendance age",
-   "read": "2026-12-08",
+   "source_title": "Alabama law: Private tutors (§ 16-28-5)",
+   "source_url": "https://alaleg.gov/code-of-alabama?section=16-28-5",
+   "quote": "Such tutor shall keep a register of work, showing daily the hours used for instruction and the presence or absence of any child being instructed",
+   "read": "2026-12-29",
    "note": ""
   },
   {
@@ -542,6 +542,96 @@
    "quote": "instruction by a person who holds a certificate issued by the State Superintendent of Education",
    "read": "2026-12-08",
    "note": ""
+  },
+  {
+   "state": "AL",
+   "option_id": "private-school",
+   "option_name": "Private school",
+   "legal_basis": "Code of Ala. §§ 16-1-11.1, 16-28-7, 16-28-8",
+   "topic": "notice",
+   "rule": "A private school registers with the Department of Education each year by October 10 and reports its enrollment and absences to the local superintendent.",
+   "value": "yearly registration by Oct 10; enrollment and weekly reports",
+   "status": "required",
+   "source_title": "Alabama law: Yearly private school registration (§ 16-1-11)",
+   "source_url": "https://alaleg.gov/code-of-alabama?section=16-1-11",
+   "quote": "shall register annually on or before October 10 with the Department of Education",
+   "read": "2026-12-29",
+   "note": ""
+  },
+  {
+   "state": "AL",
+   "option_id": "private-school",
+   "option_name": "Private school",
+   "legal_basis": "Code of Ala. §§ 16-1-11.1, 16-28-7, 16-28-8",
+   "topic": "subjects",
+   "rule": "Every private school (not a church school) runs a system of physical education.",
+   "value": "physical education",
+   "status": "required",
+   "source_title": "Alabama law: Physical education (§ 16-40-1)",
+   "source_url": "https://alaleg.gov/code-of-alabama?section=16-40-1",
+   "quote": "Every public school and private school, except church schools as defined in Section 16-28-1, shall carry out a system of physical education",
+   "read": "2026-12-29",
+   "note": ""
+  },
+  {
+   "state": "AL",
+   "option_id": "private-school",
+   "option_name": "Private school",
+   "legal_basis": "Code of Ala. §§ 16-1-11.1, 16-28-7, 16-28-8",
+   "topic": "days_hours",
+   "rule": "No official statement found",
+   "value": "",
+   "status": "not_found",
+   "source_title": "",
+   "source_url": "",
+   "quote": "",
+   "read": "",
+   "note": "Searched the state's law and official pages; no statement either way."
+  },
+  {
+   "state": "AL",
+   "option_id": "private-school",
+   "option_name": "Private school",
+   "legal_basis": "Code of Ala. §§ 16-1-11.1, 16-28-7, 16-28-8",
+   "topic": "assessment",
+   "rule": "No official statement found",
+   "value": "",
+   "status": "not_found",
+   "source_title": "",
+   "source_url": "",
+   "quote": "",
+   "read": "",
+   "note": "Searched the state's law and official pages; no statement either way."
+  },
+  {
+   "state": "AL",
+   "option_id": "private-school",
+   "option_name": "Private school",
+   "legal_basis": "Code of Ala. §§ 16-1-11.1, 16-28-7, 16-28-8",
+   "topic": "records",
+   "rule": "The private school keeps an attendance register for every pupil.",
+   "value": "attendance register",
+   "status": "required",
+   "source_title": "Alabama law: Attendance register (§ 16-28-8)",
+   "source_url": "https://alaleg.gov/code-of-alabama?section=16-28-8",
+   "quote": "The principal teacher of each public school, private school, church school and each private tutor shall keep an attendance register",
+   "read": "2026-12-29",
+   "note": ""
+  },
+  {
+   "state": "AL",
+   "option_id": "private-school",
+   "option_name": "Private school",
+   "legal_basis": "Code of Ala. §§ 16-1-11.1, 16-28-7, 16-28-8",
+   "topic": "teacher",
+   "rule": "No official statement found",
+   "value": "",
+   "status": "not_found",
+   "source_title": "",
+   "source_url": "",
+   "quote": "",
+   "read": "",
+   "note": "Searched the state's law and official pages; no statement either way."
   },
   {
    "state": "AR",
@@ -564,13 +654,13 @@
    "option_name": "Home school",
    "legal_basis": "Ark. Code §§ 6-15-501 to -509; 6 CAR Part 33",
    "topic": "subjects",
-   "rule": "No official statement found",
-   "value": "",
-   "status": "not_found",
-   "source_title": "",
-   "source_url": "",
-   "quote": "",
-   "read": "",
+   "rule": "No required subjects: parents are not regulated on books or curriculum.",
+   "value": "parents choose the curriculum",
+   "status": "none_in_law",
+   "source_title": "Arkansas Department of Education: Fact sheet on homeschooling (April 2024)",
+   "source_url": "https://dese.ade.arkansas.gov/Files/AR_Home_School_Fact_Sheet_2024_4_18_OSCPE.pdf",
+   "quote": "Parents/legal guardians are not regulated with regards to choice of books, curriculum, online, or correspondence programs.",
+   "read": "2026-12-29",
    "note": ""
   },
   {
@@ -579,13 +669,13 @@
    "option_name": "Home school",
    "legal_basis": "Ark. Code §§ 6-15-501 to -509; 6 CAR Part 33",
    "topic": "days_hours",
-   "rule": "No official statement found",
-   "value": "",
-   "status": "not_found",
-   "source_title": "",
-   "source_url": "",
-   "quote": "",
-   "read": "",
+   "rule": "No set days or hours: parents set their own schedule of instruction.",
+   "value": "parents set the schedule",
+   "status": "none_in_law",
+   "source_title": "Arkansas Department of Education: Fact sheet on homeschooling (April 2024)",
+   "source_url": "https://dese.ade.arkansas.gov/Files/AR_Home_School_Fact_Sheet_2024_4_18_OSCPE.pdf",
+   "quote": "Parents/guardians also set their own schedule of instruction for their child(ren).",
+   "read": "2026-12-29",
    "note": ""
   },
   {
@@ -616,7 +706,7 @@
    "source_url": "",
    "quote": "",
    "read": "",
-   "note": ""
+   "note": "Searched the state's law and official pages; no statement either way."
   },
   {
    "state": "AR",
@@ -631,7 +721,7 @@
    "source_url": "",
    "quote": "",
    "read": "",
-   "note": ""
+   "note": "Searched the state's law and official pages; no statement either way."
   },
   {
    "state": "AZ",
@@ -676,7 +766,7 @@
    "source_url": "",
    "quote": "",
    "read": "",
-   "note": ""
+   "note": "Searched the state's law and official pages; no statement either way."
   },
   {
    "state": "AZ",
@@ -706,7 +796,7 @@
    "source_url": "",
    "quote": "",
    "read": "",
-   "note": ""
+   "note": "Searched the state's law and official pages; no statement either way."
   },
   {
    "state": "AZ",
@@ -721,7 +811,7 @@
    "source_url": "",
    "quote": "",
    "read": "",
-   "note": ""
+   "note": "Searched the state's law and official pages; no statement either way."
   },
   {
    "state": "AZ",
@@ -781,7 +871,7 @@
    "source_url": "",
    "quote": "",
    "read": "",
-   "note": ""
+   "note": "Searched the state's law and official pages; no statement either way."
   },
   {
    "state": "AZ",
@@ -796,7 +886,7 @@
    "source_url": "",
    "quote": "",
    "read": "",
-   "note": ""
+   "note": "Searched the state's law and official pages; no statement either way."
   },
   {
    "state": "AZ",
@@ -811,7 +901,7 @@
    "source_url": "",
    "quote": "",
    "read": "",
-   "note": ""
+   "note": "Searched the state's law and official pages; no statement either way."
   },
   {
    "state": "CA",
@@ -856,7 +946,7 @@
    "source_url": "",
    "quote": "",
    "read": "",
-   "note": ""
+   "note": "Searched the state's law and official pages; no statement either way."
   },
   {
    "state": "CA",
@@ -871,7 +961,7 @@
    "source_url": "",
    "quote": "",
    "read": "",
-   "note": ""
+   "note": "Searched the state's law and official pages; no statement either way."
   },
   {
    "state": "CA",
@@ -916,7 +1006,7 @@
    "source_url": "",
    "quote": "",
    "read": "",
-   "note": ""
+   "note": "Searched the state's law and official pages; no statement either way."
   },
   {
    "state": "CA",
@@ -961,7 +1051,7 @@
    "source_url": "",
    "quote": "",
    "read": "",
-   "note": ""
+   "note": "Searched the state's law and official pages; no statement either way."
   },
   {
    "state": "CA",
@@ -976,7 +1066,7 @@
    "source_url": "",
    "quote": "",
    "read": "",
-   "note": ""
+   "note": "Searched the state's law and official pages; no statement either way."
   },
   {
    "state": "CA",
@@ -991,6 +1081,291 @@
    "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=EDC&sectionNum=48224",
    "quote": "The tutor or other person shall hold a valid state credential for the grade taught.",
    "read": "2026-12-08",
+   "note": ""
+  },
+  {
+   "state": "CO",
+   "option_id": "home-based",
+   "option_name": "Home-based educational program",
+   "legal_basis": "C.R.S. § 22-33-104.5",
+   "topic": "notice",
+   "rule": "The parent sends the school district written notice of the home-based program 14 days before it begins, and every year after.",
+   "value": "14 days before starting, then every year",
+   "status": "required",
+   "source_title": "Colorado law: School attendance and exemptions (C.R.S. § 22-33-104, in the 2026 Title 22 PDF)",
+   "source_url": "https://olls.info/crs/crs2026-title-22.pdf",
+   "quote": "shall provide written notification of the establishment of said program to a school district within the state fourteen days prior to the establishment of said program",
+   "read": "2026-12-29",
+   "note": ""
+  },
+  {
+   "state": "CO",
+   "option_id": "home-based",
+   "option_name": "Home-based educational program",
+   "legal_basis": "C.R.S. § 22-33-104.5",
+   "topic": "subjects",
+   "rule": "The program includes reading, writing and speaking, mathematics, history, civics, literature, science and the Constitution of the United States.",
+   "value": "reading, writing, speaking, math, history, civics, literature, science, Constitution",
+   "status": "required",
+   "source_title": "Colorado law: School attendance and exemptions (C.R.S. § 22-33-104, in the 2026 Title 22 PDF)",
+   "source_url": "https://olls.info/crs/crs2026-title-22.pdf",
+   "quote": "shall include, but need not be limited to, communication skills of reading, writing, and speaking, mathematics, history, civics, literature, science, and regular courses of instruction in the constitution of the United States",
+   "read": "2026-12-29",
+   "note": ""
+  },
+  {
+   "state": "CO",
+   "option_id": "home-based",
+   "option_name": "Home-based educational program",
+   "legal_basis": "C.R.S. § 22-33-104.5",
+   "topic": "days_hours",
+   "rule": "At least 172 days of instruction a year, averaging four instructional contact hours a day.",
+   "value": "172 days, 4 h average",
+   "status": "required",
+   "source_title": "Colorado law: School attendance and exemptions (C.R.S. § 22-33-104, in the 2026 Title 22 PDF)",
+   "source_url": "https://olls.info/crs/crs2026-title-22.pdf",
+   "quote": "A nonpublic home-based educational program shall include no less than one hundred seventy-two days of instruction, averaging four instructional contact hours per day.",
+   "read": "2026-12-29",
+   "note": ""
+  },
+  {
+   "state": "CO",
+   "option_id": "home-based",
+   "option_name": "Home-based educational program",
+   "legal_basis": "C.R.S. § 22-33-104.5",
+   "topic": "assessment",
+   "rule": "In grades 3, 5, 7, 9 and 11 the child takes a nationally standardized achievement test or is evaluated by a qualified person.",
+   "value": "grades 3, 5, 7, 9, 11",
+   "status": "required",
+   "source_title": "Colorado law: School attendance and exemptions (C.R.S. § 22-33-104, in the 2026 Title 22 PDF)",
+   "source_url": "https://olls.info/crs/crs2026-title-22.pdf",
+   "quote": "Each child participating in a nonpublic home-based educational program shall be evaluated when such child reaches grades three, five, seven, nine, and eleven.",
+   "read": "2026-12-29",
+   "note": ""
+  },
+  {
+   "state": "CO",
+   "option_id": "home-based",
+   "option_name": "Home-based educational program",
+   "legal_basis": "C.R.S. § 22-33-104.5",
+   "topic": "assessment",
+   "rule": "The family chooses a nationally standardized achievement test or an evaluation by a qualified person.",
+   "value": "test or evaluation",
+   "status": "required",
+   "source_title": "Colorado law: School attendance and exemptions (C.R.S. § 22-33-104, in the 2026 Title 22 PDF)",
+   "source_url": "https://olls.info/crs/crs2026-title-22.pdf",
+   "quote": "Each child shall be given a nationally standardized achievement test to evaluate the child's academic progress, or a qualified person shall evaluate the child's academic progress.",
+   "read": "2026-12-29",
+   "note": ""
+  },
+  {
+   "state": "CO",
+   "option_id": "home-based",
+   "option_name": "Home-based educational program",
+   "legal_basis": "C.R.S. § 22-33-104.5",
+   "topic": "records",
+   "rule": "The parent keeps attendance data, test and evaluation results and immunization records.",
+   "value": "attendance, test results, immunization",
+   "status": "required",
+   "source_title": "Colorado law: School attendance and exemptions (C.R.S. § 22-33-104, in the 2026 Title 22 PDF)",
+   "source_url": "https://olls.info/crs/crs2026-title-22.pdf",
+   "quote": "The records shall include, but need not be limited to, attendance data, test and evaluation results, and immunization records",
+   "read": "2026-12-29",
+   "note": ""
+  },
+  {
+   "state": "CO",
+   "option_id": "home-based",
+   "option_name": "Home-based educational program",
+   "legal_basis": "C.R.S. § 22-33-104.5",
+   "topic": "teacher",
+   "rule": "Instruction is given by the child's parent or an adult relative the parent designates.",
+   "value": "parent or designated adult relative",
+   "status": "required",
+   "source_title": "Colorado law: School attendance and exemptions (C.R.S. § 22-33-104, in the 2026 Title 22 PDF)",
+   "source_url": "https://olls.info/crs/crs2026-title-22.pdf",
+   "quote": "which is provided by the child's parent or by an adult relative of the child designated by the parent, and which is not under the supervision and control of a school district",
+   "read": "2026-12-29",
+   "note": ""
+  },
+  {
+   "state": "CO",
+   "option_id": "independent-school",
+   "option_name": "Independent or parochial school enrollment",
+   "legal_basis": "C.R.S. § 22-33-104(2)(b)",
+   "topic": "notice",
+   "rule": "No district notice: the law asks only for enrollment in the independent or parochial school.",
+   "value": "none to the district (enroll in the school)",
+   "status": "none_in_law",
+   "source_title": "Colorado law: School attendance and exemptions (C.R.S. § 22-33-104, in the 2026 Title 22 PDF)",
+   "source_url": "https://olls.info/crs/crs2026-title-22.pdf",
+   "quote": "Exemption of subsection (2) requires only enrollment, not attendance, at independent or parochial school.",
+   "read": "2026-12-29",
+   "note": ""
+  },
+  {
+   "state": "CO",
+   "option_id": "independent-school",
+   "option_name": "Independent or parochial school enrollment",
+   "legal_basis": "C.R.S. § 22-33-104(2)(b)",
+   "topic": "subjects",
+   "rule": "The school's program includes reading, writing and speaking, mathematics, history, civics, literature and science.",
+   "value": "reading, writing, speaking, math, history, civics, literature, science, Constitution",
+   "status": "required",
+   "source_title": "Colorado law: School attendance and exemptions (C.R.S. § 22-33-104, in the 2026 Title 22 PDF)",
+   "source_url": "https://olls.info/crs/crs2026-title-22.pdf",
+   "quote": "Such program shall include, but not be limited to, communication skills of reading, writing, and speaking, mathematics, history, civics, literature, and science.",
+   "read": "2026-12-29",
+   "note": ""
+  },
+  {
+   "state": "CO",
+   "option_id": "independent-school",
+   "option_name": "Independent or parochial school enrollment",
+   "legal_basis": "C.R.S. § 22-33-104(2)(b)",
+   "topic": "days_hours",
+   "rule": "The child is enrolled for at least 172 days a year in an independent or parochial school.",
+   "value": "172 days",
+   "status": "required",
+   "source_title": "Colorado law: School attendance and exemptions (C.R.S. § 22-33-104, in the 2026 Title 22 PDF)",
+   "source_url": "https://olls.info/crs/crs2026-title-22.pdf",
+   "quote": "Who is enrolled for a minimum of one hundred seventy-two days in an independent or parochial school which provides a basic academic education.",
+   "read": "2026-12-29",
+   "note": ""
+  },
+  {
+   "state": "CO",
+   "option_id": "independent-school",
+   "option_name": "Independent or parochial school enrollment",
+   "legal_basis": "C.R.S. § 22-33-104(2)(b)",
+   "topic": "assessment",
+   "rule": "No official statement found",
+   "value": "",
+   "status": "not_found",
+   "source_title": "",
+   "source_url": "",
+   "quote": "",
+   "read": "",
+   "note": "Searched the state's law and official pages; no statement either way."
+  },
+  {
+   "state": "CO",
+   "option_id": "independent-school",
+   "option_name": "Independent or parochial school enrollment",
+   "legal_basis": "C.R.S. § 22-33-104(2)(b)",
+   "topic": "records",
+   "rule": "No official statement found",
+   "value": "",
+   "status": "not_found",
+   "source_title": "",
+   "source_url": "",
+   "quote": "",
+   "read": "",
+   "note": "Searched the state's law and official pages; no statement either way."
+  },
+  {
+   "state": "CO",
+   "option_id": "independent-school",
+   "option_name": "Independent or parochial school enrollment",
+   "legal_basis": "C.R.S. § 22-33-104(2)(b)",
+   "topic": "teacher",
+   "rule": "No official statement found",
+   "value": "",
+   "status": "not_found",
+   "source_title": "",
+   "source_url": "",
+   "quote": "",
+   "read": "",
+   "note": "Searched the state's law and official pages; no statement either way."
+  },
+  {
+   "state": "CO",
+   "option_id": "licensed-teacher",
+   "option_name": "Teaching by a licensed teacher",
+   "legal_basis": "C.R.S. § 22-33-104(2)(i)(I)",
+   "topic": "notice",
+   "rule": "No official statement found",
+   "value": "",
+   "status": "not_found",
+   "source_title": "",
+   "source_url": "",
+   "quote": "",
+   "read": "",
+   "note": "Searched the state's law and official pages; no statement either way."
+  },
+  {
+   "state": "CO",
+   "option_id": "licensed-teacher",
+   "option_name": "Teaching by a licensed teacher",
+   "legal_basis": "C.R.S. § 22-33-104(2)(i)(I)",
+   "topic": "subjects",
+   "rule": "No official statement found",
+   "value": "",
+   "status": "not_found",
+   "source_title": "",
+   "source_url": "",
+   "quote": "",
+   "read": "",
+   "note": "Searched the state's law and official pages; no statement either way."
+  },
+  {
+   "state": "CO",
+   "option_id": "licensed-teacher",
+   "option_name": "Teaching by a licensed teacher",
+   "legal_basis": "C.R.S. § 22-33-104(2)(i)(I)",
+   "topic": "days_hours",
+   "rule": "No official statement found",
+   "value": "",
+   "status": "not_found",
+   "source_title": "",
+   "source_url": "",
+   "quote": "",
+   "read": "",
+   "note": "Searched the state's law and official pages; no statement either way."
+  },
+  {
+   "state": "CO",
+   "option_id": "licensed-teacher",
+   "option_name": "Teaching by a licensed teacher",
+   "legal_basis": "C.R.S. § 22-33-104(2)(i)(I)",
+   "topic": "assessment",
+   "rule": "No official statement found",
+   "value": "",
+   "status": "not_found",
+   "source_title": "",
+   "source_url": "",
+   "quote": "",
+   "read": "",
+   "note": "Searched the state's law and official pages; no statement either way."
+  },
+  {
+   "state": "CO",
+   "option_id": "licensed-teacher",
+   "option_name": "Teaching by a licensed teacher",
+   "legal_basis": "C.R.S. § 22-33-104(2)(i)(I)",
+   "topic": "records",
+   "rule": "No official statement found",
+   "value": "",
+   "status": "not_found",
+   "source_title": "",
+   "source_url": "",
+   "quote": "",
+   "read": "",
+   "note": "Searched the state's law and official pages; no statement either way."
+  },
+  {
+   "state": "CO",
+   "option_id": "licensed-teacher",
+   "option_name": "Teaching by a licensed teacher",
+   "legal_basis": "C.R.S. § 22-33-104(2)(i)(I)",
+   "topic": "teacher",
+   "rule": "The child is taught at home by a teacher who holds a Colorado teaching license.",
+   "value": "Colorado teacher license",
+   "status": "required",
+   "source_title": "Colorado law: School attendance and exemptions (C.R.S. § 22-33-104, in the 2026 Title 22 PDF)",
+   "source_url": "https://olls.info/crs/crs2026-title-22.pdf",
+   "quote": "Who is being instructed at home: (I) By a teacher licensed pursuant to article 60.5 or 61 of this title; or",
+   "read": "2026-12-29",
    "note": ""
   },
   {
@@ -1029,13 +1404,13 @@
    "option_name": "Home instruction (equivalent instruction; \"parent-managed learning\" from July 1, 2027)",
    "legal_basis": "Conn. Gen. Stat. § 10-184; Public Act 26-37",
    "topic": "days_hours",
-   "rule": "No official statement found",
-   "value": "",
-   "status": "not_found",
-   "source_title": "",
-   "source_url": "",
-   "quote": "",
-   "read": "",
+   "rule": "No set number of days or hours; the parent must be able to show the child is receiving equivalent instruction.",
+   "value": "no set number; equivalent instruction",
+   "status": "none_in_law",
+   "source_title": "Connecticut Office of Legislative Research: What the homeschool law asks for (2025 report, PDF)",
+   "source_url": "https://www.cga.ct.gov/2025/rpt/pdf/2025-R-0078.pdf",
+   "quote": "Not explicit, but the parent must show that the child is receiving “equivalent instruction” elsewhere to be exempt from compulsory attendance",
+   "read": "2026-12-29",
    "note": ""
   },
   {
@@ -1044,13 +1419,13 @@
    "option_name": "Home instruction (equivalent instruction; \"parent-managed learning\" from July 1, 2027)",
    "legal_basis": "Conn. Gen. Stat. § 10-184; Public Act 26-37",
    "topic": "assessment",
-   "rule": "No official statement found",
-   "value": "",
-   "status": "not_found",
-   "source_title": "",
-   "source_url": "",
-   "quote": "",
-   "read": "",
+   "rule": "No testing is required; state guidelines recommend naming an assessment method in the notice of intent.",
+   "value": "none",
+   "status": "none_in_law",
+   "source_title": "Connecticut Office of Legislative Research: What the homeschool law asks for (2025 report, PDF)",
+   "source_url": "https://www.cga.ct.gov/2025/rpt/pdf/2025-R-0078.pdf",
+   "quote": "None, but SDE guidelines recommend the assessment method be stated in the recommended notice of intent to homeschool",
+   "read": "2026-12-29",
    "note": ""
   },
   {
@@ -1066,7 +1441,7 @@
    "source_url": "",
    "quote": "",
    "read": "",
-   "note": ""
+   "note": "Searched the state's law and official pages; no statement either way."
   },
   {
    "state": "CT",
@@ -1081,7 +1456,7 @@
    "source_url": "",
    "quote": "",
    "read": "",
-   "note": ""
+   "note": "Searched the state's law and official pages; no statement either way."
   },
   {
    "state": "DC",
@@ -1201,7 +1576,7 @@
    "source_url": "",
    "quote": "",
    "read": "",
-   "note": ""
+   "note": "Searched the state's law and official pages; no statement either way."
   },
   {
    "state": "DE",
@@ -1209,13 +1584,13 @@
    "option_name": "Single-family homeschool",
    "legal_basis": "14 Del. C. §§ 2703, 2703A, 2704",
    "topic": "days_hours",
-   "rule": "No official statement found",
-   "value": "",
-   "status": "not_found",
-   "source_title": "",
-   "source_url": "",
-   "quote": "",
-   "read": "",
+   "rule": "No set number of days: the Department of Education does not require nonpublic schools to be open a specific number of days.",
+   "value": "none",
+   "status": "none_in_law",
+   "source_title": "Delaware Department of Education: Homeschool questions and answers",
+   "source_url": "https://education.delaware.gov/families/k12/homeschools-and-private-schools/frequently-asked-questions-faqs/",
+   "quote": "The DDOE does not require a specific number of days for nonpublic schools to be open during a school year.",
+   "read": "2026-12-29",
    "note": ""
   },
   {
@@ -1224,13 +1599,13 @@
    "option_name": "Single-family homeschool",
    "legal_basis": "14 Del. C. §§ 2703, 2703A, 2704",
    "topic": "assessment",
-   "rule": "No official statement found",
-   "value": "",
-   "status": "not_found",
-   "source_title": "",
-   "source_url": "",
-   "quote": "",
-   "read": "",
+   "rule": "No testing is required; private testing is optional.",
+   "value": "none",
+   "status": "none_in_law",
+   "source_title": "Delaware Department of Education: Homeschool questions and answers",
+   "source_url": "https://education.delaware.gov/families/k12/homeschools-and-private-schools/frequently-asked-questions-faqs/",
+   "quote": "There are private options available if you wish to pursue annual testing for you child(ren).",
+   "read": "2026-12-29",
    "note": ""
   },
   {
@@ -1246,7 +1621,7 @@
    "source_url": "",
    "quote": "",
    "read": "",
-   "note": ""
+   "note": "Searched the state's law and official pages; no statement either way."
   },
   {
    "state": "DE",
@@ -1261,7 +1636,7 @@
    "source_url": "",
    "quote": "",
    "read": "",
-   "note": ""
+   "note": "Searched the state's law and official pages; no statement either way."
   },
   {
    "state": "DE",
@@ -1291,7 +1666,7 @@
    "source_url": "",
    "quote": "",
    "read": "",
-   "note": ""
+   "note": "Searched the state's law and official pages; no statement either way."
   },
   {
    "state": "DE",
@@ -1299,13 +1674,13 @@
    "option_name": "Multi-family homeschool",
    "legal_basis": "14 Del. C. §§ 2703, 2703A, 2704",
    "topic": "days_hours",
-   "rule": "No official statement found",
-   "value": "",
-   "status": "not_found",
-   "source_title": "",
-   "source_url": "",
-   "quote": "",
-   "read": "",
+   "rule": "No set number of days: the Department of Education does not require nonpublic schools to be open a specific number of days.",
+   "value": "none",
+   "status": "none_in_law",
+   "source_title": "Delaware Department of Education: Homeschool questions and answers",
+   "source_url": "https://education.delaware.gov/families/k12/homeschools-and-private-schools/frequently-asked-questions-faqs/",
+   "quote": "The DDOE does not require a specific number of days for nonpublic schools to be open during a school year.",
+   "read": "2026-12-29",
    "note": ""
   },
   {
@@ -1314,13 +1689,13 @@
    "option_name": "Multi-family homeschool",
    "legal_basis": "14 Del. C. §§ 2703, 2703A, 2704",
    "topic": "assessment",
-   "rule": "No official statement found",
-   "value": "",
-   "status": "not_found",
-   "source_title": "",
-   "source_url": "",
-   "quote": "",
-   "read": "",
+   "rule": "No testing is required; private testing is optional.",
+   "value": "none",
+   "status": "none_in_law",
+   "source_title": "Delaware Department of Education: Homeschool questions and answers",
+   "source_url": "https://education.delaware.gov/families/k12/homeschools-and-private-schools/frequently-asked-questions-faqs/",
+   "quote": "There are private options available if you wish to pursue annual testing for you child(ren).",
+   "read": "2026-12-29",
    "note": ""
   },
   {
@@ -1336,7 +1711,7 @@
    "source_url": "",
    "quote": "",
    "read": "",
-   "note": ""
+   "note": "Searched the state's law and official pages; no statement either way."
   },
   {
    "state": "DE",
@@ -1351,7 +1726,7 @@
    "source_url": "",
    "quote": "",
    "read": "",
-   "note": ""
+   "note": "Searched the state's law and official pages; no statement either way."
   },
   {
    "state": "DE",
@@ -1396,7 +1771,7 @@
    "source_url": "",
    "quote": "",
    "read": "",
-   "note": ""
+   "note": "Searched the state's law and official pages; no statement either way."
   },
   {
    "state": "DE",
@@ -1411,7 +1786,7 @@
    "source_url": "",
    "quote": "",
    "read": "",
-   "note": ""
+   "note": "Searched the state's law and official pages; no statement either way."
   },
   {
    "state": "DE",
@@ -1426,7 +1801,7 @@
    "source_url": "",
    "quote": "",
    "read": "",
-   "note": ""
+   "note": "Searched the state's law and official pages; no statement either way."
   },
   {
    "state": "DE",
@@ -1441,7 +1816,7 @@
    "source_url": "",
    "quote": "",
    "read": "",
-   "note": ""
+   "note": "Searched the state's law and official pages; no statement either way."
   },
   {
    "state": "FL",
@@ -1471,7 +1846,7 @@
    "source_url": "",
    "quote": "",
    "read": "",
-   "note": ""
+   "note": "Searched the state's law and official pages; no statement either way."
   },
   {
    "state": "FL",
@@ -1546,7 +1921,7 @@
    "source_url": "",
    "quote": "",
    "read": "",
-   "note": ""
+   "note": "Searched the state's law and official pages; no statement either way."
   },
   {
    "state": "FL",
@@ -1561,7 +1936,7 @@
    "source_url": "",
    "quote": "",
    "read": "",
-   "note": ""
+   "note": "Searched the state's law and official pages; no statement either way."
   },
   {
    "state": "FL",
@@ -1576,7 +1951,7 @@
    "source_url": "",
    "quote": "",
    "read": "",
-   "note": ""
+   "note": "Searched the state's law and official pages; no statement either way."
   },
   {
    "state": "FL",
@@ -1591,7 +1966,7 @@
    "source_url": "",
    "quote": "",
    "read": "",
-   "note": ""
+   "note": "Searched the state's law and official pages; no statement either way."
   },
   {
    "state": "FL",
@@ -1606,7 +1981,7 @@
    "source_url": "",
    "quote": "",
    "read": "",
-   "note": ""
+   "note": "Searched the state's law and official pages; no statement either way."
   },
   {
    "state": "FL",
@@ -1621,7 +1996,7 @@
    "source_url": "",
    "quote": "",
    "read": "",
-   "note": ""
+   "note": "Searched the state's law and official pages; no statement either way."
   },
   {
    "state": "FL",
@@ -1651,7 +2026,7 @@
    "source_url": "",
    "quote": "",
    "read": "",
-   "note": ""
+   "note": "Searched the state's law and official pages; no statement either way."
   },
   {
    "state": "FL",
@@ -1666,7 +2041,7 @@
    "source_url": "",
    "quote": "",
    "read": "",
-   "note": ""
+   "note": "Searched the state's law and official pages; no statement either way."
   },
   {
    "state": "FL",
@@ -1696,7 +2071,7 @@
    "source_url": "",
    "quote": "",
    "read": "",
-   "note": ""
+   "note": "Searched the state's law and official pages; no statement either way."
   },
   {
    "state": "FL",
@@ -1711,7 +2086,7 @@
    "source_url": "",
    "quote": "",
    "read": "",
-   "note": ""
+   "note": "Searched the state's law and official pages; no statement either way."
   },
   {
    "state": "FL",
@@ -1726,7 +2101,7 @@
    "source_url": "",
    "quote": "",
    "read": "",
-   "note": ""
+   "note": "Searched the state's law and official pages; no statement either way."
   },
   {
    "state": "FL",
@@ -1741,7 +2116,7 @@
    "source_url": "",
    "quote": "",
    "read": "",
-   "note": ""
+   "note": "Searched the state's law and official pages; no statement either way."
   },
   {
    "state": "FL",
@@ -1771,7 +2146,7 @@
    "source_url": "",
    "quote": "",
    "read": "",
-   "note": ""
+   "note": "Searched the state's law and official pages; no statement either way."
   },
   {
    "state": "FL",
@@ -1824,13 +2199,13 @@
    "option_name": "Home study program",
    "legal_basis": "O.C.G.A. § 20-2-690(c)",
    "topic": "subjects",
-   "rule": "No official statement found",
-   "value": "",
-   "status": "not_found",
-   "source_title": "",
-   "source_url": "",
-   "quote": "",
-   "read": "",
+   "rule": "The program includes at least reading, language arts, mathematics, social studies and science.",
+   "value": "reading, language arts, math, social studies, science",
+   "status": "required",
+   "source_title": "Georgia law: Home study programs (O.C.G.A. § 20-2-690, 2026 edition, PDF)",
+   "source_url": "https://www.legis.ga.gov/api/document/docs/default-source/joint-features-document-library/t20-ch1-2b-%28v17%29-2026-pdf.pdf#page=732",
+   "quote": "The home study program shall provide a basic academic educational program which includes, but is not limited to, reading, language arts, mathematics, social studies, and science;",
+   "read": "2026-12-29",
    "note": ""
   },
   {
@@ -1839,13 +2214,13 @@
    "option_name": "Home study program",
    "legal_basis": "O.C.G.A. § 20-2-690(c)",
    "topic": "days_hours",
-   "rule": "No official statement found",
-   "value": "",
-   "status": "not_found",
-   "source_title": "",
-   "source_url": "",
-   "quote": "",
-   "read": "",
+   "rule": "Instruction each 12 months equivalent to 180 school days, each day at least four and a half school hours.",
+   "value": "180 days of 4.5 hours",
+   "status": "required",
+   "source_title": "Georgia law: Home study programs (O.C.G.A. § 20-2-690, 2026 edition, PDF)",
+   "source_url": "https://www.legis.ga.gov/api/document/docs/default-source/joint-features-document-library/t20-ch1-2b-%28v17%29-2026-pdf.pdf#page=732",
+   "quote": "must provide instruction each 12 months to home study students equivalent to 180 school days of education with each school day consisting of at least four and one-half school hours",
+   "read": "2026-12-29",
    "note": ""
   },
   {
@@ -1854,13 +2229,13 @@
    "option_name": "Home study program",
    "legal_basis": "O.C.G.A. § 20-2-690(c)",
    "topic": "assessment",
-   "rule": "No official statement found",
-   "value": "",
-   "status": "not_found",
-   "source_title": "",
-   "source_url": "",
-   "quote": "",
-   "read": "",
+   "rule": "A nationally standardized test at least every three years, beginning at the end of the third grade; scores are kept, not submitted.",
+   "value": "at least every 3 years from end of grade 3",
+   "status": "required",
+   "source_title": "Georgia law: Home study programs (O.C.G.A. § 20-2-690, 2026 edition, PDF)",
+   "source_url": "https://www.legis.ga.gov/api/document/docs/default-source/joint-features-document-library/t20-ch1-2b-%28v17%29-2026-pdf.pdf#page=732",
+   "quote": "at least every three years beginning at the end of the third grade and records of such tests and scores shall be retained but shall not be required to be submitted to public educational authorities;",
+   "read": "2026-12-29",
    "note": ""
   },
   {
@@ -1869,13 +2244,28 @@
    "option_name": "Home study program",
    "legal_basis": "O.C.G.A. § 20-2-690(c)",
    "topic": "records",
-   "rule": "No official statement found",
-   "value": "",
-   "status": "not_found",
-   "source_title": "",
-   "source_url": "",
-   "quote": "",
-   "read": "",
+   "rule": "The instructor writes a yearly progress assessment report; progress reports are kept for at least three years.",
+   "value": "yearly progress report and test scores",
+   "status": "required",
+   "source_title": "Georgia law: Home study programs (O.C.G.A. § 20-2-690, 2026 edition, PDF)",
+   "source_url": "https://www.legis.ga.gov/api/document/docs/default-source/joint-features-document-library/t20-ch1-2b-%28v17%29-2026-pdf.pdf#page=732",
+   "quote": "The home study program instructor shall write an annual progress assessment report",
+   "read": "2026-12-29",
+   "note": ""
+  },
+  {
+   "state": "GA",
+   "option_id": "home-study",
+   "option_name": "Home study program",
+   "legal_basis": "O.C.G.A. § 20-2-690(c)",
+   "topic": "records",
+   "rule": "Progress reports are kept for at least three years.",
+   "value": "keep progress reports 3 years",
+   "status": "required",
+   "source_title": "Georgia Department of Education: Information about home study programs (August 2025, PDF)",
+   "source_url": "https://lor2.gadoe.org/gadoe/file/e89d40ff-e5e7-475a-99a1-e38a6f3afd2e/1/Home%20School%20Overview%20August%202025%20update.pdf",
+   "quote": "Progress reports must be retained by the parent/guardian of children in the home study program for a period of at least three years.",
+   "read": "2026-12-29",
    "note": ""
   },
   {
@@ -1884,13 +2274,13 @@
    "option_name": "Home study program",
    "legal_basis": "O.C.G.A. § 20-2-690(c)",
    "topic": "teacher",
-   "rule": "No official statement found",
-   "value": "",
-   "status": "not_found",
-   "source_title": "",
-   "source_url": "",
-   "quote": "",
-   "read": "",
+   "rule": "The teaching parent or guardian needs at least a high school diploma or a state approved equivalency diploma.",
+   "value": "high school diploma or equivalency",
+   "status": "required",
+   "source_title": "Georgia law: Home study programs (O.C.G.A. § 20-2-690, 2026 edition, PDF)",
+   "source_url": "https://www.legis.ga.gov/api/document/docs/default-source/joint-features-document-library/t20-ch1-2b-%28v17%29-2026-pdf.pdf#page=732",
+   "quote": "provided the teaching parent or guardian possesses at least a high school diploma or a state approved high school equivalency (HSE) diploma",
+   "read": "2026-12-29",
    "note": ""
   },
   {
@@ -1914,13 +2304,13 @@
    "option_name": "Home schooling",
    "legal_basis": "HRS § 302A-1132; HAR §§ 8-12-13 to 8-12-22",
    "topic": "subjects",
-   "rule": "No official statement found",
-   "value": "",
-   "status": "not_found",
-   "source_title": "",
-   "source_url": "",
-   "quote": "",
-   "read": "",
+   "rule": "No subjects are required; an elementary curriculum may include areas such as language arts, mathematics, social studies and science.",
+   "value": "none required",
+   "status": "none_in_law",
+   "source_title": "Hawaii rule: Homeschooling (HAR chapter 8-12)",
+   "source_url": "https://boe.hawaii.gov/wp-content/uploads/2024/07/12-Compulsory-Attendance-Exceptions.pdf",
+   "quote": "An elementary school curriculum may include the areas of language arts, mathematics, social studies, science, art, music, health and physical education",
+   "read": "2026-12-29",
    "note": ""
   },
   {
@@ -1936,7 +2326,7 @@
    "source_url": "",
    "quote": "",
    "read": "",
-   "note": ""
+   "note": "Searched the state's law and official pages; no statement either way."
   },
   {
    "state": "HI",
@@ -2011,7 +2401,7 @@
    "source_url": "",
    "quote": "",
    "read": "",
-   "note": ""
+   "note": "Searched the state's law and official pages; no statement either way."
   },
   {
    "state": "HI",
@@ -2056,7 +2446,7 @@
    "source_url": "",
    "quote": "",
    "read": "",
-   "note": ""
+   "note": "Searched the state's law and official pages; no statement either way."
   },
   {
    "state": "HI",
@@ -2079,13 +2469,13 @@
    "option_name": "Competent private instruction by a licensed practitioner (Option 1)",
    "legal_basis": "Iowa Code §§ 299A.1(2)(a)(1), 299A.2, 299.4",
    "topic": "notice",
-   "rule": "The parent files a report in duplicate on district forms with the school district by September 1, stating the child's name and age, the period of instruction, an outline of the course of study, texts used, and the instructor's name and address.",
+   "rule": "The parent files a report in duplicate on district forms with the school district by September 1, stating the child's name and age, the period of instruction, an outline of the course of study or texts that will be used, and the name and address of the instructor.",
    "value": "by Sep 1 yearly",
    "status": "required",
-   "source_title": "Iowa Code 2026 § 299.4 Reports as to private instruction",
-   "source_url": "https://www.legis.iowa.gov/docs/code/2026/299.html",
+   "source_title": "Iowa Code 2027 § 299.4 Reports as to private instruction",
+   "source_url": "https://www.legis.iowa.gov/docs/code/2027/299.html",
    "quote": "shall furnish a report in duplicate on forms provided by the public school district, to the district by September 1 of the school year in which the child will be under competent private instruction.",
-   "read": "2026-12-11",
+   "read": "2026-12-27",
    "note": "§ 299.4: \"The term “outline of course of study” shall include subjects covered, lesson plans, and time spent on the areas of study.\" First-time filers also give immunization evidence and, for elementary-age children, a blood lead test. Law: a district or accredited nonpublic school home school assistance program (HSAP) files its own report (§ 299.4(2)). In practice, the Department's Form A (https://educate.iowa.gov/media/3767/download, \"Complete and return to the district office.\") is also filed for families joining the HSAP, by September 15, and asks them for less. Form A asks for less than the statute lists: the course of study only from families who dual enroll, or if the HSAP requires it."
   },
   {
@@ -2101,7 +2491,7 @@
    "source_url": "",
    "quote": "",
    "read": "",
-   "note": ""
+   "note": "Searched the state's law and official pages; no statement either way."
   },
   {
    "state": "IA",
@@ -2146,7 +2536,7 @@
    "source_url": "",
    "quote": "",
    "read": "",
-   "note": ""
+   "note": "Searched the state's law and official pages; no statement either way."
   },
   {
    "state": "IA",
@@ -2184,13 +2574,13 @@
    "option_name": "Competent private instruction by a parent (Option 2)",
    "legal_basis": "Iowa Code § 299A.3",
    "topic": "subjects",
-   "rule": "No official statement found",
-   "value": "",
-   "status": "not_found",
-   "source_title": "",
-   "source_url": "",
-   "quote": "",
-   "read": "",
+   "rule": "The statute lists none. The Department's handbook says families who don't report are required to teach reading/language arts, mathematics, science and social studies, and encourages it for families who report.",
+   "value": "reading/language arts, math, science, social studies (Department handbook, if you don't report)",
+   "status": "required",
+   "source_title": "Iowa Department of Education: private instruction handbook (August 2026), page 8",
+   "source_url": "https://educate.iowa.gov/media/7743/download",
+   "quote": "However, you are required to provide instruction in reading/language arts, mathematics, science and social studies.",
+   "read": "2026-12-27",
    "note": ""
   },
   {
@@ -2199,13 +2589,13 @@
    "option_name": "Competent private instruction by a parent (Option 2)",
    "legal_basis": "Iowa Code § 299A.3",
    "topic": "days_hours",
-   "rule": "No official statement found",
-   "value": "",
-   "status": "not_found",
-   "source_title": "",
-   "source_url": "",
-   "quote": "",
-   "read": "",
+   "rule": "At least 148 days of instruction each school year, with at least 37 days each quarter.",
+   "value": "148 days (37 per quarter)",
+   "status": "required",
+   "source_title": "Iowa Department of Education: Private Instruction Handbook (August 2026)",
+   "source_url": "https://educate.iowa.gov/media/7743/download",
+   "quote": "Homeschool students under CPI must be provided with instruction for a minimum of 148 days each school year.",
+   "read": "2026-12-29",
    "note": ""
   },
   {
@@ -2236,7 +2626,7 @@
    "source_url": "",
    "quote": "",
    "read": "",
-   "note": ""
+   "note": "Searched the state's law and official pages; no statement either way."
   },
   {
    "state": "IA",
@@ -2296,7 +2686,7 @@
    "source_url": "",
    "quote": "",
    "read": "",
-   "note": ""
+   "note": "Searched the state's law and official pages; no statement either way."
   },
   {
    "state": "IA",
@@ -2311,7 +2701,7 @@
    "source_url": "",
    "quote": "",
    "read": "",
-   "note": ""
+   "note": "Searched the state's law and official pages; no statement either way."
   },
   {
    "state": "IA",
@@ -2326,7 +2716,7 @@
    "source_url": "",
    "quote": "",
    "read": "",
-   "note": ""
+   "note": "Searched the state's law and official pages; no statement either way."
   },
   {
    "state": "IA",
@@ -2341,7 +2731,112 @@
    "source_url": "",
    "quote": "",
    "read": "",
+   "note": "Searched the state's law and official pages; no statement either way."
+  },
+  {
+   "state": "IA",
+   "option_id": "cpi-parent-reporting",
+   "option_name": "Competent private instruction by a parent, with reporting",
+   "legal_basis": "Iowa Code §§ 299.4, 299A.3, 299A.4",
+   "topic": "notice",
+   "rule": "The parent files a report on the district's forms by September 1 of the school year.",
+   "value": "Form A by Sep 1 each year",
+   "status": "required",
+   "source_title": "Iowa law: School ages and the yearly report (Iowa Code chapter 299)",
+   "source_url": "https://www.legis.iowa.gov/docs/code/299.pdf",
+   "quote": "shall furnish a report in duplicate on forms provided by the public school district, to the district by September 1 of the school year in which the child will be under competent private instruction.",
+   "read": "2026-12-29",
    "note": ""
+  },
+  {
+   "state": "IA",
+   "option_id": "cpi-parent-reporting",
+   "option_name": "Competent private instruction by a parent, with reporting",
+   "legal_basis": "Iowa Code §§ 299.4, 299A.3, 299A.4",
+   "topic": "subjects",
+   "rule": "No official statement found",
+   "value": "",
+   "status": "not_found",
+   "source_title": "",
+   "source_url": "",
+   "quote": "",
+   "read": "",
+   "note": "Searched the state's law and official pages; no statement either way."
+  },
+  {
+   "state": "IA",
+   "option_id": "cpi-parent-reporting",
+   "option_name": "Competent private instruction by a parent, with reporting",
+   "legal_basis": "Iowa Code §§ 299.4, 299A.3, 299A.4",
+   "topic": "days_hours",
+   "rule": "At least 148 days of instruction each school year, with at least 37 days each quarter.",
+   "value": "148 days (37 per quarter)",
+   "status": "required",
+   "source_title": "Iowa Department of Education: Private Instruction Handbook (August 2026)",
+   "source_url": "https://educate.iowa.gov/media/7743/download",
+   "quote": "Homeschool students under CPI must be provided with instruction for a minimum of 148 days each school year.",
+   "read": "2026-12-29",
+   "note": ""
+  },
+  {
+   "state": "IA",
+   "option_id": "cpi-parent-reporting",
+   "option_name": "Competent private instruction by a parent, with reporting",
+   "legal_basis": "Iowa Code §§ 299.4, 299A.3, 299A.4",
+   "topic": "assessment",
+   "rule": "Each child of compulsory age is evaluated every year by May 31, and the result is reported to the district by August 1.",
+   "value": "yearly evaluation by May 31, results by Aug 1",
+   "status": "required",
+   "source_title": "Iowa law: Private instruction (Iowa Code chapter 299A)",
+   "source_url": "https://www.legis.iowa.gov/docs/code/299A.pdf",
+   "quote": "Each child of compulsory attendance age who is receiving competent private instruction shall either be evaluated annually by May 31",
+   "read": "2026-12-29",
+   "note": ""
+  },
+  {
+   "state": "IA",
+   "option_id": "cpi-parent-reporting",
+   "option_name": "Competent private instruction by a parent, with reporting",
+   "legal_basis": "Iowa Code §§ 299.4, 299A.3, 299A.4",
+   "topic": "assessment",
+   "rule": "The annual evaluation is reported to the school district and the department of education by August 1.",
+   "value": "report by Aug 1",
+   "status": "required",
+   "source_title": "Iowa rules: Private instruction and dual enrollment (IAC 281, chapter 31)",
+   "source_url": "https://www.legis.iowa.gov/docs/iac/chapter/281.31.pdf",
+   "quote": "Report the child’s annual evaluation to the school district of residence of the child and to the department of education by August 1.",
+   "read": "2026-12-29",
+   "note": ""
+  },
+  {
+   "state": "IA",
+   "option_id": "cpi-parent-reporting",
+   "option_name": "Competent private instruction by a parent, with reporting",
+   "legal_basis": "Iowa Code §§ 299.4, 299A.3, 299A.4",
+   "topic": "records",
+   "rule": "No official statement found",
+   "value": "",
+   "status": "not_found",
+   "source_title": "",
+   "source_url": "",
+   "quote": "",
+   "read": "",
+   "note": "Searched the state's law and official pages; no statement either way."
+  },
+  {
+   "state": "IA",
+   "option_id": "cpi-parent-reporting",
+   "option_name": "Competent private instruction by a parent, with reporting",
+   "legal_basis": "Iowa Code §§ 299.4, 299A.3, 299A.4",
+   "topic": "teacher",
+   "rule": "No official statement found",
+   "value": "",
+   "status": "not_found",
+   "source_title": "",
+   "source_url": "",
+   "quote": "",
+   "read": "",
+   "note": "Searched the state's law and official pages; no statement either way."
   },
   {
    "state": "ID",
@@ -2364,13 +2859,13 @@
    "option_name": "Homeschool",
    "legal_basis": "Idaho Code § 33-202",
    "topic": "subjects",
-   "rule": "No official statement found",
-   "value": "",
-   "status": "not_found",
-   "source_title": "",
-   "source_url": "",
-   "quote": "",
-   "read": "",
+   "rule": "The child is instructed in the subjects commonly and usually taught in Idaho public schools.",
+   "value": "subjects commonly taught in public schools",
+   "status": "required",
+   "source_title": "Idaho law: School attendance and home instruction (Idaho Code § 33-202)",
+   "source_url": "https://legislature.idaho.gov/statutesrules/idstat/Title33/T33CH2/SECT33-202/",
+   "quote": "shall cause the child to be instructed in subjects commonly and usually taught in the public schools of the state of Idaho.",
+   "read": "2026-12-29",
    "note": ""
   },
   {
@@ -2386,7 +2881,7 @@
    "source_url": "",
    "quote": "",
    "read": "",
-   "note": ""
+   "note": "Searched the state's law and official pages; no statement either way."
   },
   {
    "state": "ID",
@@ -2416,7 +2911,7 @@
    "source_url": "",
    "quote": "",
    "read": "",
-   "note": ""
+   "note": "Searched the state's law and official pages; no statement either way."
   },
   {
    "state": "ID",
@@ -2521,7 +3016,7 @@
    "source_url": "",
    "quote": "",
    "read": "",
-   "note": ""
+   "note": "Searched the state's law and official pages; no statement either way."
   },
   {
    "state": "IN",
@@ -2559,14 +3054,14 @@
    "option_name": "Homeschool (non-public, non-accredited school)",
    "legal_basis": "IC 20-33-2-12, 20-33-2-20, 20-33-2-28",
    "topic": "days_hours",
-   "rule": "Public school instructional time requirements do not apply to homeschools.",
-   "value": "no hours rule",
-   "status": "none_in_law",
-   "source_title": "Indiana Department of Education: Indiana Homeschool Laws FAQ",
-   "source_url": "https://www.in.gov/doe/files/Homeschool-FAQ-1.pdf",
-   "quote": "Instructional time requirements do not apply to homeschools.",
-   "read": "2026-12-08",
-   "note": "The FAQ says parents \"should\" provide 180 days of instruction a year."
+   "rule": "180 days of instruction a year; public school instructional time (hours) rules do not apply to homeschools.",
+   "value": "180 days",
+   "status": "required",
+   "source_title": "Indiana Department of Education: Homeschool Help Sheet",
+   "source_url": "https://www.in.gov/doe/students/homeschool-information/homeschool-help-sheet",
+   "quote": "Indiana law requires the following of all homeschools and other non-public non-accredited schools: 180 days of instruction",
+   "read": "2026-12-29",
+   "note": ""
   },
   {
    "state": "IN",
@@ -2611,7 +3106,7 @@
    "source_url": "",
    "quote": "",
    "read": "",
-   "note": ""
+   "note": "Searched the state's law and official pages; no statement either way."
   },
   {
    "state": "KS",
@@ -2641,6 +3136,21 @@
    "source_url": "",
    "quote": "",
    "read": "",
+   "note": "Searched the state's law and official pages; no statement either way."
+  },
+  {
+   "state": "KS",
+   "option_id": "nonaccredited-private-school",
+   "option_name": "Non-accredited private school (homeschool)",
+   "legal_basis": "K.S.A. 72-3120(a)(2), 72-4345, 72-4346",
+   "topic": "days_hours",
+   "rule": "Instruction runs for a period substantially equivalent to public school, which is at least 186 days of not less than 6 hours (1,116 hours in grades 1 to 11).",
+   "value": "as long as public school: 186 days or 1,116 hours",
+   "status": "required",
+   "source_title": "Kansas State Department of Education: Homeschooling in Kansas",
+   "source_url": "https://www.ksde.gov/student-success/learning-alternatives/nonaccredited-private-schools",
+   "quote": "Classes must be held for a period of time which is substantially equivalent to the time public schools are in session.",
+   "read": "2026-12-29",
    "note": ""
   },
   {
@@ -2649,13 +3159,13 @@
    "option_name": "Non-accredited private school (homeschool)",
    "legal_basis": "K.S.A. 72-3120(a)(2), 72-4345, 72-4346",
    "topic": "days_hours",
-   "rule": "Instruction runs for a period substantially equivalent to the time public school is in session in the local district.",
-   "value": "substantially equivalent to local public school term",
+   "rule": "Public school time is at least 186 days of not less than 6 hours a day, or 1,116 hours in grades 1 to 11.",
+   "value": "186 days, 1,116 hours",
    "status": "required",
-   "source_title": "K.S.A. 72-3120 Compulsory school attendance; exemptions",
-   "source_url": "https://www.kslegislature.gov/li/b2025_26/statute/072_000_0000_chapter/072_031_0000_article/072_031_0020_section/072_031_0020_k/",
-   "quote": "taught by a competent instructor for a period of time which is substantially equivalent to the period of time public school is maintained in the school district",
-   "read": "2026-12-08",
+   "source_title": "Kansas State Department of Education: Homeschooling in Kansas",
+   "source_url": "https://www.ksde.gov/student-success/learning-alternatives/nonaccredited-private-schools",
+   "quote": "The time required for public schools is at least 186 days of not less than 6 hours per day, or 1116 hours per year for grades 1-11.",
+   "read": "2026-12-29",
    "note": ""
   },
   {
@@ -2671,7 +3181,7 @@
    "source_url": "",
    "quote": "",
    "read": "",
-   "note": ""
+   "note": "Searched the state's law and official pages; no statement either way."
   },
   {
    "state": "KS",
@@ -2686,7 +3196,7 @@
    "source_url": "",
    "quote": "",
    "read": "",
-   "note": ""
+   "note": "Searched the state's law and official pages; no statement either way."
   },
   {
    "state": "KS",
@@ -2702,6 +3212,306 @@
    "quote": "a private, denominational or parochial school taught by a competent instructor",
    "read": "2026-12-08",
    "note": ""
+  },
+  {
+   "state": "KY",
+   "option_id": "homeschool",
+   "option_name": "Homeschool",
+   "legal_basis": "KRS 159.030(1)(b)",
+   "topic": "notice",
+   "rule": "The family tells the local board of education of its intent to homeschool within the first two weeks of each school year, or within two weeks of leaving public school.",
+   "value": "yearly, within 2 weeks of the start of school",
+   "status": "required",
+   "source_title": "Kentucky Department of Education: Homeschool information packet (December 2026)",
+   "source_url": "https://www.education.ky.gov/federal/Documents/Kentucky%20Homeschool%20Information%20Packet.pdf",
+   "quote": "of your intent to homeschool within the first two weeks of the beginning of the school year or within two weeks of withdrawal from the public school.",
+   "read": "2026-12-29",
+   "note": ""
+  },
+  {
+   "state": "KY",
+   "option_id": "homeschool",
+   "option_name": "Homeschool",
+   "legal_basis": "KRS 159.030(1)(b)",
+   "topic": "subjects",
+   "rule": "No official statement found",
+   "value": "",
+   "status": "not_found",
+   "source_title": "",
+   "source_url": "",
+   "quote": "",
+   "read": "",
+   "note": "Searched the state's law and official pages; no statement either way."
+  },
+  {
+   "state": "KY",
+   "option_id": "homeschool",
+   "option_name": "Homeschool",
+   "legal_basis": "KRS 159.030(1)(b)",
+   "topic": "days_hours",
+   "rule": "No minimum school term for homeschools that are not state certified; the department recommends 170 days and 1,062 hours.",
+   "value": "none required (170 days recommended)",
+   "status": "none_in_law",
+   "source_title": "Kentucky Department of Education: Homeschool information packet (December 2026)",
+   "source_url": "https://www.education.ky.gov/federal/Documents/Kentucky%20Homeschool%20Information%20Packet.pdf",
+   "quote": "While there is not a minimum school term required for non-certified homeschools, the KDE recommends that all homeschools meet the day and hour of instruction minimums outlined above.",
+   "read": "2026-12-29",
+   "note": ""
+  },
+  {
+   "state": "KY",
+   "option_id": "homeschool",
+   "option_name": "Homeschool",
+   "legal_basis": "KRS 159.030(1)(b)",
+   "topic": "assessment",
+   "rule": "No official statement found",
+   "value": "",
+   "status": "not_found",
+   "source_title": "",
+   "source_url": "",
+   "quote": "",
+   "read": "",
+   "note": "Searched the state's law and official pages; no statement either way."
+  },
+  {
+   "state": "KY",
+   "option_id": "homeschool",
+   "option_name": "Homeschool",
+   "legal_basis": "KRS 159.030(1)(b)",
+   "topic": "records",
+   "rule": "The homeschool keeps attendance records and scholarship reports listing courses completed and grades.",
+   "value": "attendance and scholarship reports",
+   "status": "required",
+   "source_title": "Kentucky Department of Education: Homeschool information packet (December 2026)",
+   "source_url": "https://www.education.ky.gov/federal/Documents/Kentucky%20Homeschool%20Information%20Packet.pdf",
+   "quote": "Homeschools are required to maintain attendance records to demonstrate a bona fide school is in operation.",
+   "read": "2026-12-29",
+   "note": ""
+  },
+  {
+   "state": "KY",
+   "option_id": "homeschool",
+   "option_name": "Homeschool",
+   "legal_basis": "KRS 159.030(1)(b)",
+   "topic": "records",
+   "rule": "Scholarship reports document the courses the student completed and the grades awarded.",
+   "value": "courses and grades",
+   "status": "required",
+   "source_title": "Kentucky Department of Education: Homeschool information packet (December 2026)",
+   "source_url": "https://www.education.ky.gov/federal/Documents/Kentucky%20Homeschool%20Information%20Packet.pdf",
+   "quote": "In addition to attendance records, homeschools must keep scholarship reports for students in attendance. These reports should document the courses the student completed and the grade he/she was awarded.",
+   "read": "2026-12-29",
+   "note": ""
+  },
+  {
+   "state": "KY",
+   "option_id": "homeschool",
+   "option_name": "Homeschool",
+   "legal_basis": "KRS 159.030(1)(b)",
+   "topic": "teacher",
+   "rule": "No official statement found",
+   "value": "",
+   "status": "not_found",
+   "source_title": "",
+   "source_url": "",
+   "quote": "",
+   "read": "",
+   "note": "Searched the state's law and official pages; no statement either way."
+  },
+  {
+   "state": "LA",
+   "option_id": "home-study",
+   "option_name": "BESE-approved home study program",
+   "legal_basis": "La. R.S. 17:236.1",
+   "topic": "notice",
+   "rule": "The parent applies to the Department of Education within 15 days of starting the program.",
+   "value": "apply within 15 days; renew by Oct 1 yearly",
+   "status": "required",
+   "source_title": "Louisiana law: Home study programs (R.S. 17:236.1)",
+   "source_url": "https://legis.la.gov/legis/Law.aspx?d=80346",
+   "quote": "An initial application must be made within fifteen days after commencement of the program.",
+   "read": "2026-12-29",
+   "note": ""
+  },
+  {
+   "state": "LA",
+   "option_id": "home-study",
+   "option_name": "BESE-approved home study program",
+   "legal_basis": "La. R.S. 17:236.1",
+   "topic": "notice",
+   "rule": "The renewal application is due by October 1 of the school year, or within twelve months of approval, whichever is later.",
+   "value": "renew each year",
+   "status": "required",
+   "source_title": "Louisiana law: Home study programs (R.S. 17:236.1)",
+   "source_url": "https://legis.la.gov/legis/Law.aspx?d=80346",
+   "quote": "A renewal application must be made by the first of October of the school year, or within twelve months of approval of the initial application, whichever is later.",
+   "read": "2026-12-29",
+   "note": ""
+  },
+  {
+   "state": "LA",
+   "option_id": "home-study",
+   "option_name": "BESE-approved home study program",
+   "legal_basis": "La. R.S. 17:236.1",
+   "topic": "subjects",
+   "rule": "The program offers a sustained curriculum of quality at least equal to that of public schools at the same grade level.",
+   "value": "curriculum at least equal to public schools",
+   "status": "required",
+   "source_title": "Louisiana law: Home study programs (R.S. 17:236.1)",
+   "source_url": "https://legis.la.gov/legis/Law.aspx?d=80346",
+   "quote": "a sustained curriculum of quality at least equal to that offered by public schools at the same grade level",
+   "read": "2026-12-29",
+   "note": ""
+  },
+  {
+   "state": "LA",
+   "option_id": "home-study",
+   "option_name": "BESE-approved home study program",
+   "legal_basis": "La. R.S. 17:236.1",
+   "topic": "days_hours",
+   "rule": "The approved home study program runs at least 180 days in the school year.",
+   "value": "180 days",
+   "status": "required",
+   "source_title": "Louisiana Department of Education: Home study guidelines",
+   "source_url": "https://doe.louisiana.gov/docs/default-source/nonpublic-schools/bese-approved-home-study-guidelines-and-instructions.pdf",
+   "quote": "Approved Home Study program for at least 180 days in the school year",
+   "read": "2026-12-29",
+   "note": ""
+  },
+  {
+   "state": "LA",
+   "option_id": "home-study",
+   "option_name": "BESE-approved home study program",
+   "legal_basis": "La. R.S. 17:236.1",
+   "topic": "assessment",
+   "rule": "State testing is not required; a test result is one of three kinds of proof a family can send with its renewal.",
+   "value": "no state testing",
+   "status": "none_in_law",
+   "source_title": "Louisiana Department of Education: Home study guidelines",
+   "source_url": "https://doe.louisiana.gov/docs/default-source/nonpublic-schools/bese-approved-home-study-guidelines-and-instructions.pdf",
+   "quote": "State testing is not required for BESE Approved Home Study programs.",
+   "read": "2026-12-29",
+   "note": ""
+  },
+  {
+   "state": "LA",
+   "option_id": "home-study",
+   "option_name": "BESE-approved home study program",
+   "legal_basis": "La. R.S. 17:236.1",
+   "topic": "records",
+   "rule": "No official statement found",
+   "value": "",
+   "status": "not_found",
+   "source_title": "",
+   "source_url": "",
+   "quote": "",
+   "read": "",
+   "note": "Searched the state's law and official pages; no statement either way."
+  },
+  {
+   "state": "LA",
+   "option_id": "home-study",
+   "option_name": "BESE-approved home study program",
+   "legal_basis": "La. R.S. 17:236.1",
+   "topic": "teacher",
+   "rule": "No official statement found",
+   "value": "",
+   "status": "not_found",
+   "source_title": "",
+   "source_url": "",
+   "quote": "",
+   "read": "",
+   "note": "Searched the state's law and official pages; no statement either way."
+  },
+  {
+   "state": "LA",
+   "option_id": "nonpublic-school",
+   "option_name": "Nonpublic school not seeking state approval",
+   "legal_basis": "La. R.S. 17:232(C)",
+   "topic": "notice",
+   "rule": "The school reports each child's attendance to the Department of Education within thirty days of the start of the school term.",
+   "value": "enrollment reported within 30 days of the school term",
+   "status": "required",
+   "source_title": "Louisiana law: School attendance (R.S. 17:221)",
+   "source_url": "https://legis.la.gov/legis/Law.aspx?d=80276",
+   "quote": "shall report the attendance of the child to the state Department of Education within thirty days of the start of the school term as provided in R.S. 17:232(C).",
+   "read": "2026-12-29",
+   "note": ""
+  },
+  {
+   "state": "LA",
+   "option_id": "nonpublic-school",
+   "option_name": "Nonpublic school not seeking state approval",
+   "legal_basis": "La. R.S. 17:232(C)",
+   "topic": "subjects",
+   "rule": "No official statement found",
+   "value": "",
+   "status": "not_found",
+   "source_title": "",
+   "source_url": "",
+   "quote": "",
+   "read": "",
+   "note": "Searched the state's law and official pages; no statement either way."
+  },
+  {
+   "state": "LA",
+   "option_id": "nonpublic-school",
+   "option_name": "Nonpublic school not seeking state approval",
+   "legal_basis": "La. R.S. 17:232(C)",
+   "topic": "days_hours",
+   "rule": "The school runs a minimum session of at least 180 days.",
+   "value": "180 days",
+   "status": "required",
+   "source_title": "Louisiana Department of Education: Nonpublic schools not seeking approval, guidelines",
+   "source_url": "https://doe.louisiana.gov/docs/default-source/nonpublic-schools/nonpublic-schools-not-seeking-state-approval-guidelines-and-instructions.pdf",
+   "quote": "Schools must op erate a minimum session of not less than one hundred eighty days.",
+   "read": "2026-12-29",
+   "note": ""
+  },
+  {
+   "state": "LA",
+   "option_id": "nonpublic-school",
+   "option_name": "Nonpublic school not seeking state approval",
+   "legal_basis": "La. R.S. 17:232(C)",
+   "topic": "assessment",
+   "rule": "Students are not required to take state testing.",
+   "value": "none",
+   "status": "none_in_law",
+   "source_title": "Louisiana Department of Education: Nonpublic schools not seeking approval",
+   "source_url": "https://doe.louisiana.gov/topic-pages/louisiana-school-choice/nonpublic-schools-not-seeking-state-approval",
+   "quote": "Are not required to take state testing.",
+   "read": "2026-12-29",
+   "note": ""
+  },
+  {
+   "state": "LA",
+   "option_id": "nonpublic-school",
+   "option_name": "Nonpublic school not seeking state approval",
+   "legal_basis": "La. R.S. 17:232(C)",
+   "topic": "records",
+   "rule": "The school keeps student attendance records.",
+   "value": "attendance records",
+   "status": "required",
+   "source_title": "Louisiana Department of Education: Nonpublic schools not seeking approval, guidelines",
+   "source_url": "https://doe.louisiana.gov/docs/default-source/nonpublic-schools/nonpublic-schools-not-seeking-state-approval-guidelines-and-instructions.pdf",
+   "quote": "Schools are to maintain student attendance records",
+   "read": "2026-12-29",
+   "note": ""
+  },
+  {
+   "state": "LA",
+   "option_id": "nonpublic-school",
+   "option_name": "Nonpublic school not seeking state approval",
+   "legal_basis": "La. R.S. 17:232(C)",
+   "topic": "teacher",
+   "rule": "No official statement found",
+   "value": "",
+   "status": "not_found",
+   "source_title": "",
+   "source_url": "",
+   "quote": "",
+   "read": "",
+   "note": "Searched the state's law and official pages; no statement either way."
   },
   {
    "state": "MA",
@@ -2761,7 +3571,7 @@
    "source_url": "",
    "quote": "",
    "read": "",
-   "note": ""
+   "note": "Searched the state's law and official pages; no statement either way."
   },
   {
    "state": "MA",
@@ -2776,7 +3586,7 @@
    "source_url": "",
    "quote": "",
    "read": "",
-   "note": ""
+   "note": "Searched the state's law and official pages; no statement either way."
   },
   {
    "state": "MA",
@@ -2829,14 +3639,14 @@
    "option_name": "Home instruction with portfolio review by the local school system",
    "legal_basis": "COMAR 13A.10.01.01",
    "topic": "days_hours",
-   "rule": "Instruction must take place on a regular basis during the school year for sufficient duration; no number of days or hours is set.",
-   "value": "regular basis, no set count",
-   "status": "required",
-   "source_title": "COMAR 13A.10.01.01 Home Instruction Program",
+   "rule": "No number of days or hours is set: instruction takes place on a regular basis during the school year and lasts long enough to carry out the program.",
+   "value": "no set number (regular basis, sufficient duration)",
+   "status": "none_in_law",
+   "source_title": "Maryland regulation: Home instruction program (COMAR 13A.10.01.01)",
    "source_url": "https://regs.maryland.gov/us/md/exec/comar/13A.10.01.01",
-   "quote": "(c) Take place on a regular basis during the school year and be of sufficient duration to implement the instruction program.",
-   "read": "2026-12-08",
-   "note": "The regulation states no specific day or hour count."
+   "quote": "Take place on a regular basis during the school year and be of sufficient duration to implement the instruction program.",
+   "read": "2026-12-29",
+   "note": ""
   },
   {
    "state": "MD",
@@ -2881,7 +3691,7 @@
    "source_url": "",
    "quote": "",
    "read": "",
-   "note": ""
+   "note": "Searched the state's law and official pages; no statement either way."
   },
   {
    "state": "MD",
@@ -2889,14 +3699,14 @@
    "option_name": "Home instruction supervised by a church-operated school or a State Board-approved nonpublic school (umbrella)",
    "legal_basis": "COMAR 13A.10.01.05",
    "topic": "notice",
-   "rule": "A parent under school supervision still files the initial notice at least 15 days before starting (the regulation names the local superintendent; in practice the county school system's home instruction coordinator); the supervising school handles annual verification.",
-   "value": "form to local school system 15 days before start; school verifies yearly",
+   "rule": "A parent under school supervision still files the initial notice at least 15 days before starting (the regulation names the local superintendent; in practice the county school system's home instruction coordinator); after that the parent verifies each year with the supervising school or the superintendent.",
+   "value": "form to local school system 15 days before start; parent verifies yearly with the school",
    "status": "required",
    "source_title": "COMAR 13A.10.01.05 Home Instruction Under Supervision of Nonpublic School or Institution",
    "source_url": "https://regs.maryland.gov/us/md/exec/comar/13A.10.01.05",
    "quote": "A parent or guardian may provide a home instruction program for his or her child without compliance with the requirements of this regulation, other than the requirements of Regulations .01B(1)(b) and .04 of this chapter",
-   "read": "2026-12-11",
-   "note": "Annual verification by the school: .05C. .01B(1)(b) is the 15-day submission rule. MSDE says to send the form to \"your local school system's home instruction coordinator\" (https://msde.maryland.gov/about/Pages/DEE/NPSA/Home-Instruction.aspx, read 2026-12-11). The supervising school must be registered with MSDE: its FAQ (https://msde.maryland.gov/media/18382, rev. June 9, 2022, q11–12) says a school or church organization \"must contact the Maryland State Department of Education for registration procedures\" and links a list of \"nonpublic entities registered to supervise home instruction\"."
+   "read": "2026-12-27",
+   "note": "Annual verification: .01B(2), by the parent, with the superintendent or the supervising school; .05C is the school's own report to the superintendent. .01B(1)(b) is the 15-day submission rule. MSDE says to send the form to \"your local school system's home instruction coordinator\" (https://msde.maryland.gov/about/Pages/DEE/NPSA/Home-Instruction.aspx, read 2026-12-11). The supervising school must be registered with MSDE: its FAQ (https://msde.maryland.gov/media/18382, rev. June 9, 2022, q11–12) says a school or church organization \"must contact the Maryland State Department of Education for registration procedures\" and links a list of \"nonpublic entities registered to supervise home instruction\"."
   },
   {
    "state": "MD",
@@ -2919,14 +3729,14 @@
    "option_name": "Home instruction supervised by a church-operated school or a State Board-approved nonpublic school (umbrella)",
    "legal_basis": "COMAR 13A.10.01.05",
    "topic": "days_hours",
-   "rule": "Instruction must be regular and thorough during the school year; no number of days or hours is set.",
-   "value": "regular during school year, no set count",
-   "status": "required",
-   "source_title": "COMAR 13A.10.01.05 Home Instruction Under Supervision of Nonpublic School or Institution",
+   "rule": "No number of days or hours is set: instruction must be regular and thorough during the school year.",
+   "value": "no set number (regular during the school year)",
+   "status": "none_in_law",
+   "source_title": "Maryland regulation: Supervision by a nonpublic school or church organization (COMAR 13A.10.01.05)",
    "source_url": "https://regs.maryland.gov/us/md/exec/comar/13A.10.01.05",
-   "quote": "if that program offers regular, thorough instruction during the school year",
+   "quote": "if that program offers regular, thorough instruction during the school year in the studies usually taught in the public schools to children of the same age",
    "read": "2026-12-08",
-   "note": "The regulation states no specific day or hour count."
+   "note": ""
   },
   {
    "state": "MD",
@@ -2941,7 +3751,7 @@
    "source_url": "",
    "quote": "",
    "read": "",
-   "note": ""
+   "note": "Searched the state's law and official pages; no statement either way."
   },
   {
    "state": "MD",
@@ -2956,7 +3766,7 @@
    "source_url": "",
    "quote": "",
    "read": "",
-   "note": ""
+   "note": "Searched the state's law and official pages; no statement either way."
   },
   {
    "state": "MD",
@@ -2971,7 +3781,7 @@
    "source_url": "",
    "quote": "",
    "read": "",
-   "note": ""
+   "note": "Searched the state's law and official pages; no statement either way."
   },
   {
    "state": "ME",
@@ -3076,7 +3886,7 @@
    "source_url": "",
    "quote": "",
    "read": "",
-   "note": ""
+   "note": "Searched the state's law and official pages; no statement either way."
   },
   {
    "state": "MI",
@@ -3121,7 +3931,7 @@
    "source_url": "",
    "quote": "",
    "read": "",
-   "note": ""
+   "note": "Searched the state's law and official pages; no statement either way."
   },
   {
    "state": "MI",
@@ -3129,13 +3939,13 @@
    "option_name": "Home school, exemption (f)",
    "legal_basis": "MCL 380.1561(3)(f)",
    "topic": "assessment",
-   "rule": "No official statement found",
-   "value": "",
-   "status": "not_found",
-   "source_title": "",
-   "source_url": "",
-   "quote": "",
-   "read": "",
+   "rule": "There are no required tests for a home-schooled student.",
+   "value": "none",
+   "status": "none_in_law",
+   "source_title": "Michigan Department of Education: Home schooling in Michigan (August 2017)",
+   "source_url": "https://www.michigan.gov/-/media/Project/Websites/mde/2017/08/01/home_schools.pdf",
+   "quote": "There are no required tests for a home-schooled student.",
+   "read": "2026-12-29",
    "note": ""
   },
   {
@@ -3144,13 +3954,13 @@
    "option_name": "Home school, exemption (f)",
    "legal_basis": "MCL 380.1561(3)(f)",
    "topic": "records",
-   "rule": "No official statement found",
-   "value": "",
-   "status": "not_found",
-   "source_title": "",
-   "source_url": "",
-   "quote": "",
-   "read": "",
+   "rule": "No law requires home schools to keep student records.",
+   "value": "none",
+   "status": "none_in_law",
+   "source_title": "Michigan Department of Education: Nonpublic and home school manual for 2026 to 2027",
+   "source_url": "https://www.michigan.gov/mde/-/media/Project/Websites/mde/Flexible-Learning-Options/homeschool/2026--2027-Nonpublic--Home-School-Information-Manual-v1.pdf",
+   "quote": "There is no law that requires nonpublic schools or home schools to maintain student records.",
+   "read": "2026-12-29",
    "note": ""
   },
   {
@@ -3174,13 +3984,28 @@
    "option_name": "Home school as a nonpublic school, exemption (a) (rarely used)",
    "legal_basis": "MCL 380.1561(3)(a)",
    "topic": "notice",
-   "rule": "No official statement found",
-   "value": "",
-   "status": "not_found",
-   "source_title": "",
-   "source_url": "",
-   "quote": "",
-   "read": "",
+   "rule": "A family using the nonpublic school exemption reports to the Michigan Department of Education each year.",
+   "value": "yearly report to the state by Oct 31",
+   "status": "required",
+   "source_title": "Michigan Department of Education: Nonpublic and home school manual for 2026 to 2027",
+   "source_url": "https://www.michigan.gov/mde/-/media/Project/Websites/mde/Flexible-Learning-Options/homeschool/2026--2027-Nonpublic--Home-School-Information-Manual-v1.pdf",
+   "quote": "If a home school family chooses to operate under exemption (a), it reports to the Michigan Department of Education (MDE).",
+   "read": "2026-12-29",
+   "note": ""
+  },
+  {
+   "state": "MI",
+   "option_id": "nonpublic-school",
+   "option_name": "Home school as a nonpublic school, exemption (a) (rarely used)",
+   "legal_basis": "MCL 380.1561(3)(a)",
+   "topic": "notice",
+   "rule": "The report is due October 31 each year.",
+   "value": "due Oct 31 each year",
+   "status": "required",
+   "source_title": "Michigan Department of Education: Nonpublic and home school manual for 2026 to 2027",
+   "source_url": "https://www.michigan.gov/mde/-/media/Project/Websites/mde/Flexible-Learning-Options/homeschool/2026--2027-Nonpublic--Home-School-Information-Manual-v1.pdf",
+   "quote": "October 15, at the start of the school year, with an October 31, due date annually.",
+   "read": "2026-12-29",
    "note": ""
   },
   {
@@ -3189,13 +4014,13 @@
    "option_name": "Home school as a nonpublic school, exemption (a) (rarely used)",
    "legal_basis": "MCL 380.1561(3)(a)",
    "topic": "subjects",
-   "rule": "No official statement found",
-   "value": "",
-   "status": "not_found",
-   "source_title": "",
-   "source_url": "",
-   "quote": "",
-   "read": "",
+   "rule": "The curriculum includes mathematics, reading, English, science, social studies, the constitutions and civil government.",
+   "value": "math, reading, English, science, social studies, constitutions, government",
+   "status": "required",
+   "source_title": "Michigan Department of Education: Nonpublic and home school manual for 2026 to 2027",
+   "source_url": "https://www.michigan.gov/mde/-/media/Project/Websites/mde/Flexible-Learning-Options/homeschool/2026--2027-Nonpublic--Home-School-Information-Manual-v1.pdf",
+   "quote": "This curricula includes mathematics, reading, English, science, social studies in all grades, and the Constitution of the United States, the Constitution of Michigan, and the history and present form of civil government of the United States, the State of Michigan",
+   "read": "2026-12-29",
    "note": ""
   },
   {
@@ -3204,13 +4029,13 @@
    "option_name": "Home school as a nonpublic school, exemption (a) (rarely used)",
    "legal_basis": "MCL 380.1561(3)(a)",
    "topic": "days_hours",
-   "rule": "No official statement found",
-   "value": "",
-   "status": "not_found",
-   "source_title": "",
-   "source_url": "",
-   "quote": "",
-   "read": "",
+   "rule": "A nonpublic school does not have to be in session for the 180 days public schools run.",
+   "value": "no 180-day rule",
+   "status": "none_in_law",
+   "source_title": "Michigan Department of Education: Nonpublic and home school manual for 2026 to 2027",
+   "source_url": "https://www.michigan.gov/mde/-/media/Project/Websites/mde/Flexible-Learning-Options/homeschool/2026--2027-Nonpublic--Home-School-Information-Manual-v1.pdf",
+   "quote": "ruled that the Nonpublic School Act did not require a nonpublic school to be in session for 180 days required for public schools.",
+   "read": "2026-12-29",
    "note": ""
   },
   {
@@ -3219,13 +4044,13 @@
    "option_name": "Home school as a nonpublic school, exemption (a) (rarely used)",
    "legal_basis": "MCL 380.1561(3)(a)",
    "topic": "assessment",
-   "rule": "No official statement found",
-   "value": "",
-   "status": "not_found",
-   "source_title": "",
-   "source_url": "",
-   "quote": "",
-   "read": "",
+   "rule": "There are no required tests for a home-schooled student.",
+   "value": "none",
+   "status": "none_in_law",
+   "source_title": "Michigan Department of Education: Home schooling in Michigan (August 2017)",
+   "source_url": "https://www.michigan.gov/-/media/Project/Websites/mde/2017/08/01/home_schools.pdf",
+   "quote": "There are no required tests for a home-schooled student.",
+   "read": "2026-12-29",
    "note": ""
   },
   {
@@ -3234,13 +4059,13 @@
    "option_name": "Home school as a nonpublic school, exemption (a) (rarely used)",
    "legal_basis": "MCL 380.1561(3)(a)",
    "topic": "records",
-   "rule": "No official statement found",
-   "value": "",
-   "status": "not_found",
-   "source_title": "",
-   "source_url": "",
-   "quote": "",
-   "read": "",
+   "rule": "No law requires nonpublic schools to keep student records.",
+   "value": "none",
+   "status": "none_in_law",
+   "source_title": "Michigan Department of Education: Nonpublic and home school manual for 2026 to 2027",
+   "source_url": "https://www.michigan.gov/mde/-/media/Project/Websites/mde/Flexible-Learning-Options/homeschool/2026--2027-Nonpublic--Home-School-Information-Manual-v1.pdf",
+   "quote": "There is no law that requires nonpublic schools or home schools to maintain student records.",
+   "read": "2026-12-29",
    "note": ""
   },
   {
@@ -3249,13 +4074,13 @@
    "option_name": "Home school as a nonpublic school, exemption (a) (rarely used)",
    "legal_basis": "MCL 380.1561(3)(a)",
    "topic": "teacher",
-   "rule": "No official statement found",
-   "value": "",
-   "status": "not_found",
-   "source_title": "",
-   "source_url": "",
-   "quote": "",
-   "read": "",
+   "rule": "A parent reporting to the state needs at least a bachelor's degree, unless claiming a religious belief against teacher certification.",
+   "value": "bachelor's degree (religious exception)",
+   "status": "required",
+   "source_title": "Michigan Department of Education: Home schooling in Michigan (August 2017)",
+   "source_url": "https://www.michigan.gov/-/media/Project/Websites/mde/2017/08/01/home_schools.pdf",
+   "quote": "A parent or legal guardian reporting to MDE must have a minimum bachelor’s degree to be approved unless they claim a sincerely held religious belief against teacher certification (People v DeJonge).",
+   "read": "2026-12-29",
    "note": ""
   },
   {
@@ -3316,7 +4141,7 @@
    "source_url": "",
    "quote": "",
    "read": "",
-   "note": ""
+   "note": "Searched the state's law and official pages; no statement either way."
   },
   {
    "state": "MN",
@@ -3362,6 +4187,96 @@
    "quote": "A person who is providing instruction to a child must meet at least one of the following requirements:",
    "read": "2026-12-08",
    "note": "Options: MN teaching license; supervision by a licensed teacher; accredited/recognized school; bachelor's degree; or parent of a child assessed under subd. 11."
+  },
+  {
+   "state": "MN",
+   "option_id": "accredited-home-school",
+   "option_name": "Accredited home school",
+   "legal_basis": "Minn. Stat. §§ 120A.22, subd. 11(d), 120A.24, subd. 3",
+   "topic": "notice",
+   "rule": "Homeschools accredited by a recognized agency still report each child's name, birth date and address by October 1 each year.",
+   "value": "by Oct 1 yearly",
+   "status": "required",
+   "source_title": "Minnesota Department of Education: Accrediting agencies the state recognizes (PDF)",
+   "source_url": "https://education.mn.gov/mdeprod/groups/educ/documents/basic/bwrl/mdg2/~edisp/mde086660.pdf",
+   "quote": "are still required by Minnesota state law to report by October 1 of each year the name, birth date and address of each child",
+   "read": "2026-12-29",
+   "note": ""
+  },
+  {
+   "state": "MN",
+   "option_id": "accredited-home-school",
+   "option_name": "Accredited home school",
+   "legal_basis": "Minn. Stat. §§ 120A.22, subd. 11(d), 120A.24, subd. 3",
+   "topic": "subjects",
+   "rule": "Instruction is provided in at least the subject areas the law lists.",
+   "value": "reading, writing, literature, fine arts, math, science, social studies, health and PE",
+   "status": "required",
+   "source_title": "Minnesota law: Compulsory instruction (Minn. Stat. § 120A.22)",
+   "source_url": "https://www.revisor.mn.gov/statutes/cite/120A.22",
+   "quote": "(1) basic communication skills including reading and writing, literature, and fine arts; (2) mathematics and science; (3) social studies including history, geography, economics, government, and citizenship; and (4) health and physical education.",
+   "read": "2026-12-29",
+   "note": ""
+  },
+  {
+   "state": "MN",
+   "option_id": "accredited-home-school",
+   "option_name": "Accredited home school",
+   "legal_basis": "Minn. Stat. §§ 120A.22, subd. 11(d), 120A.24, subd. 3",
+   "topic": "days_hours",
+   "rule": "No official statement found",
+   "value": "",
+   "status": "not_found",
+   "source_title": "",
+   "source_url": "",
+   "quote": "",
+   "read": "",
+   "note": "Searched the state's law and official pages; no statement either way."
+  },
+  {
+   "state": "MN",
+   "option_id": "accredited-home-school",
+   "option_name": "Accredited home school",
+   "legal_basis": "Minn. Stat. §§ 120A.22, subd. 11(d), 120A.24, subd. 3",
+   "topic": "assessment",
+   "rule": "The yearly test does not apply to a child taught in a school accredited by a recognized agency.",
+   "value": "none while accredited",
+   "status": "none_in_law",
+   "source_title": "Minnesota law: Compulsory instruction (Minn. Stat. § 120A.22)",
+   "source_url": "https://www.revisor.mn.gov/statutes/cite/120A.22",
+   "quote": "A child receiving instruction from a nonpublic school, person, or institution that is accredited by an accrediting agency, recognized according to section 123B.445, or recognized by the commissioner, is exempt from the requirements of this subdivision.",
+   "read": "2026-12-29",
+   "note": ""
+  },
+  {
+   "state": "MN",
+   "option_id": "accredited-home-school",
+   "option_name": "Accredited home school",
+   "legal_basis": "Minn. Stat. §§ 120A.22, subd. 11(d), 120A.24, subd. 3",
+   "topic": "records",
+   "rule": "A recognized accredited school or person is exempt from the documentation requirement.",
+   "value": "none while accredited",
+   "status": "none_in_law",
+   "source_title": "Minnesota law: Homeschool reporting and records (Minn. Stat. § 120A.24)",
+   "source_url": "https://www.revisor.mn.gov/statutes/cite/120A.24",
+   "quote": "A nonpublic school, person, or other institution that is accredited by an accrediting agency, recognized according to section 123B.445, or recognized by the commissioner, is exempt from the requirements in subdivision 2.",
+   "read": "2026-12-29",
+   "note": ""
+  },
+  {
+   "state": "MN",
+   "option_id": "accredited-home-school",
+   "option_name": "Accredited home school",
+   "legal_basis": "Minn. Stat. §§ 120A.22, subd. 11(d), 120A.24, subd. 3",
+   "topic": "teacher",
+   "rule": "No official statement found",
+   "value": "",
+   "status": "not_found",
+   "source_title": "",
+   "source_url": "",
+   "quote": "",
+   "read": "",
+   "note": "Searched the state's law and official pages; no statement either way."
   },
   {
    "state": "MO",
@@ -3421,7 +4336,7 @@
    "source_url": "",
    "quote": "",
    "read": "",
-   "note": ""
+   "note": "Searched the state's law and official pages; no statement either way."
   },
   {
    "state": "MO",
@@ -3451,7 +4366,7 @@
    "source_url": "",
    "quote": "",
    "read": "",
-   "note": ""
+   "note": "Searched the state's law and official pages; no statement either way."
   },
   {
    "state": "MO",
@@ -3466,7 +4381,7 @@
    "source_url": "",
    "quote": "",
    "read": "",
-   "note": ""
+   "note": "Searched the state's law and official pages; no statement either way."
   },
   {
    "state": "MO",
@@ -3511,7 +4426,7 @@
    "source_url": "",
    "quote": "",
    "read": "",
-   "note": ""
+   "note": "Searched the state's law and official pages; no statement either way."
   },
   {
    "state": "MO",
@@ -3541,7 +4456,7 @@
    "source_url": "",
    "quote": "",
    "read": "",
-   "note": ""
+   "note": "Searched the state's law and official pages; no statement either way."
   },
   {
    "state": "MS",
@@ -3549,13 +4464,13 @@
    "option_name": "Home instruction program",
    "legal_basis": "Miss. Code § 37-13-91(3)(c), as amended by SB 2103 (2026)",
    "topic": "notice",
-   "rule": "No official statement found",
-   "value": "",
-   "status": "not_found",
-   "source_title": "",
-   "source_url": "",
-   "quote": "",
-   "read": "",
+   "rule": "The parent returns a certificate of enrollment to the school attendance officer by August 15 each year.",
+   "value": "by Aug 15 yearly",
+   "status": "required",
+   "source_title": "Mississippi law: School attendance and home instruction (Miss. Code § 37-13-91, in section 44 of this July 2026 act)",
+   "source_url": "https://billstatus.ls.state.ms.us/documents/20261E/html/SB/2001-2099/SB2001SG.htm",
+   "quote": "The certificate of enrollment shall be returned to the school attendance officer where the child resides on or before August 15 of each year.",
+   "read": "2026-12-29",
    "note": ""
   },
   {
@@ -3564,13 +4479,13 @@
    "option_name": "Home instruction program",
    "legal_basis": "Miss. Code § 37-13-91(3)(c), as amended by SB 2103 (2026)",
    "topic": "subjects",
-   "rule": "No official statement found",
-   "value": "",
-   "status": "not_found",
-   "source_title": "",
-   "source_url": "",
-   "quote": "",
-   "read": "",
+   "rule": "No state agency has authority over a home instruction program's curriculum, so the state sets no subjects.",
+   "value": "none set by the state",
+   "status": "none_in_law",
+   "source_title": "Mississippi law: School attendance and home instruction (Miss. Code § 37-13-91, in section 44 of this July 2026 act)",
+   "source_url": "https://billstatus.ls.state.ms.us/documents/20261E/html/SB/2001-2099/SB2001SG.htm",
+   "quote": "any right or authority to any state agency or other entity to control, manage, supervise, provide for or affect the operation, management, program, curriculum, admissions policy or discipline of any such school or home instruction program.",
+   "read": "2026-12-29",
    "note": ""
   },
   {
@@ -3601,7 +4516,7 @@
    "source_url": "",
    "quote": "",
    "read": "",
-   "note": ""
+   "note": "Searched the state's law and official pages; no statement either way."
   },
   {
    "state": "MS",
@@ -3616,7 +4531,7 @@
    "source_url": "",
    "quote": "",
    "read": "",
-   "note": ""
+   "note": "Searched the state's law and official pages; no statement either way."
   },
   {
    "state": "MS",
@@ -3631,7 +4546,7 @@
    "source_url": "",
    "quote": "",
    "read": "",
-   "note": ""
+   "note": "Searched the state's law and official pages; no statement either way."
   },
   {
    "state": "MT",
@@ -3691,7 +4606,7 @@
    "source_url": "",
    "quote": "",
    "read": "",
-   "note": ""
+   "note": "Searched the state's law and official pages; no statement either way."
   },
   {
    "state": "MT",
@@ -3721,7 +4636,7 @@
    "source_url": "",
    "quote": "",
    "read": "",
-   "note": ""
+   "note": "Searched the state's law and official pages; no statement either way."
   },
   {
    "state": "NC",
@@ -3751,7 +4666,7 @@
    "source_url": "",
    "quote": "",
    "read": "",
-   "note": ""
+   "note": "Searched the state's law and official pages; no statement either way."
   },
   {
    "state": "NC",
@@ -3976,7 +4891,7 @@
    "source_url": "",
    "quote": "",
    "read": "",
-   "note": ""
+   "note": "Searched the state's law and official pages; no statement either way."
   },
   {
    "state": "NE",
@@ -4021,7 +4936,7 @@
    "source_url": "",
    "quote": "",
    "read": "",
-   "note": ""
+   "note": "Searched the state's law and official pages; no statement either way."
   },
   {
    "state": "NH",
@@ -4036,7 +4951,7 @@
    "source_url": "",
    "quote": "",
    "read": "",
-   "note": ""
+   "note": "Searched the state's law and official pages; no statement either way."
   },
   {
    "state": "NH",
@@ -4081,7 +4996,7 @@
    "source_url": "",
    "quote": "",
    "read": "",
-   "note": ""
+   "note": "Searched the state's law and official pages; no statement either way."
   },
   {
    "state": "NJ",
@@ -4111,7 +5026,7 @@
    "source_url": "",
    "quote": "",
    "read": "",
-   "note": ""
+   "note": "Searched the state's law and official pages; no statement either way."
   },
   {
    "state": "NJ",
@@ -4126,7 +5041,7 @@
    "source_url": "",
    "quote": "",
    "read": "",
-   "note": ""
+   "note": "Searched the state's law and official pages; no statement either way."
   },
   {
    "state": "NJ",
@@ -4156,7 +5071,7 @@
    "source_url": "",
    "quote": "",
    "read": "",
-   "note": ""
+   "note": "Searched the state's law and official pages; no statement either way."
   },
   {
    "state": "NJ",
@@ -4209,13 +5124,13 @@
    "option_name": "Home school",
    "legal_basis": "NMSA 1978 §§ 22-1-2(E), 22-1-2.1",
    "topic": "days_hours",
-   "rule": "No official statement found",
-   "value": "",
-   "status": "not_found",
-   "source_title": "",
-   "source_url": "",
-   "quote": "",
-   "read": "",
+   "rule": "The education department sets at least 1,140 instructional hours a year; the home school law itself names no hours.",
+   "value": "1,140 hours a year",
+   "status": "required",
+   "source_title": "New Mexico Public Education Department: Notification of a Home School (paper form)",
+   "source_url": "https://drive.google.com/file/d/1ioL2GIIKlIqqLhcA15zTPiXVR_wi3whO/view",
+   "quote": "Students shall attend school for a minimum of 1,140 instructional hours per year",
+   "read": "2026-12-29",
    "note": ""
   },
   {
@@ -4224,13 +5139,13 @@
    "option_name": "Home school",
    "legal_basis": "NMSA 1978 §§ 22-1-2(E), 22-1-2.1",
    "topic": "assessment",
-   "rule": "No official statement found",
-   "value": "",
-   "status": "not_found",
-   "source_title": "",
-   "source_url": "",
-   "quote": "",
-   "read": "",
+   "rule": "Home school students do not have to take the yearly standardized tests.",
+   "value": "none",
+   "status": "none_in_law",
+   "source_title": "New Mexico Public Education Department: Legal requirements for home schooling (FAQ)",
+   "source_url": "https://drive.google.com/file/d/1B0XctU4laHKAqeQH4HnxKmEmXdaCag2V/view",
+   "quote": "In New Mexico, home school students are not required to participate in annual standardized testing.",
+   "read": "2026-12-29",
    "note": ""
   },
   {
@@ -4306,7 +5221,7 @@
    "source_url": "",
    "quote": "",
    "read": "",
-   "note": ""
+   "note": "Searched the state's law and official pages; no statement either way."
   },
   {
    "state": "NV",
@@ -4321,7 +5236,7 @@
    "source_url": "",
    "quote": "",
    "read": "",
-   "note": ""
+   "note": "Searched the state's law and official pages; no statement either way."
   },
   {
    "state": "NV",
@@ -4351,7 +5266,7 @@
    "source_url": "",
    "quote": "",
    "read": "",
-   "note": ""
+   "note": "Searched the state's law and official pages; no statement either way."
   },
   {
    "state": "NY",
@@ -4606,7 +5521,7 @@
    "source_url": "",
    "quote": "",
    "read": "",
-   "note": ""
+   "note": "Searched the state's law and official pages; no statement either way."
   },
   {
    "state": "OH",
@@ -4621,7 +5536,7 @@
    "source_url": "",
    "quote": "",
    "read": "",
-   "note": ""
+   "note": "Searched the state's law and official pages; no statement either way."
   },
   {
    "state": "OH",
@@ -4636,7 +5551,7 @@
    "source_url": "",
    "quote": "",
    "read": "",
-   "note": ""
+   "note": "Searched the state's law and official pages; no statement either way."
   },
   {
    "state": "OH",
@@ -4651,7 +5566,7 @@
    "source_url": "",
    "quote": "",
    "read": "",
-   "note": ""
+   "note": "Searched the state's law and official pages; no statement either way."
   },
   {
    "state": "OK",
@@ -4681,7 +5596,7 @@
    "source_url": "",
    "quote": "",
    "read": "",
-   "note": ""
+   "note": "Searched the state's law and official pages; no statement either way."
   },
   {
    "state": "OK",
@@ -4689,13 +5604,13 @@
    "option_name": "Home instruction (other means of education)",
    "legal_basis": "Okla. Const. art. XIII § 4; 70 O.S. § 10-105 as interpreted by the Attorney General",
    "topic": "days_hours",
-   "rule": "No official statement found",
-   "value": "",
-   "status": "not_found",
-   "source_title": "",
-   "source_url": "",
-   "quote": "",
-   "read": "",
+   "rule": "Unless educated another way, a child attends for the full term the district's schools are in session; the state's 180-day recommendation is not required by law.",
+   "value": "the district's full school term; no set number",
+   "status": "required",
+   "source_title": "Oklahoma law: School attendance (70 O.S. § 10-105, in the full Title 70)",
+   "source_url": "https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os70.pdf",
+   "quote": "unless other means of education are provided for the full term the schools of the district are in session",
+   "read": "2026-12-29",
    "note": ""
   },
   {
@@ -4726,7 +5641,7 @@
    "source_url": "",
    "quote": "",
    "read": "",
-   "note": ""
+   "note": "Searched the state's law and official pages; no statement either way."
   },
   {
    "state": "OK",
@@ -4779,13 +5694,13 @@
    "option_name": "Home schooling by parent, guardian or private teacher",
    "legal_basis": "ORS 339.030(1)(e), ORS 339.035; OAR 581-021-0026",
    "topic": "days_hours",
-   "rule": "No official statement found",
-   "value": "",
-   "status": "not_found",
-   "source_title": "",
-   "source_url": "",
-   "quote": "",
-   "read": "",
+   "rule": "No standards for homeschooling: families have complete autonomy in how and what they teach.",
+   "value": "none set",
+   "status": "none_in_law",
+   "source_title": "Oregon Department of Education: Homeschooling questions and answers (PDF)",
+   "source_url": "https://www.oregon.gov/ode/learning-options/HomeSchool/Documents/Homeschooling%20FAQs%20.pdf",
+   "quote": "Because homeschooling families have complete autonomy in how and what they teach, and because there are no standards for homeschooling in Oregon",
+   "read": "2026-12-29",
    "note": ""
   },
   {
@@ -4831,7 +5746,7 @@
    "source_url": "",
    "quote": "",
    "read": "",
-   "note": ""
+   "note": "Searched the state's law and official pages; no statement either way."
   },
   {
    "state": "PA",
@@ -4996,7 +5911,7 @@
    "source_url": "",
    "quote": "",
    "read": "",
-   "note": ""
+   "note": "Searched the state's law and official pages; no statement either way."
   },
   {
    "state": "PA",
@@ -5049,14 +5964,29 @@
    "option_name": "At-home instruction approved by the school committee",
    "legal_basis": "R.I. Gen. Laws § 16-19-2",
    "topic": "days_hours",
-   "rule": "The period of attendance must be substantially equal to what the law requires in public schools.",
-   "value": "substantially equal to public school",
+   "rule": "Attendance must be substantially equal to what public schools require.",
+   "value": "as public school: 180 days or 1,080 hours",
    "status": "required",
-   "source_title": "RIDE, Homeschooling",
+   "source_title": "Rhode Island Department of Education: Homeschooling",
    "source_url": "https://ride.ri.gov/students-families/education-programs/home-schooling",
-   "quote": "The period of attendance for the homeschooled student is “substantially equal to that required by law in public schools”",
-   "read": "2026-12-08",
-   "note": "RIDE summary of R.I. Gen. Laws § 16-19-2; the statute page itself did not load."
+   "quote": "The period of attendance must be substantially equal to that required in public schools.",
+   "read": "2026-12-29",
+   "note": ""
+  },
+  {
+   "state": "RI",
+   "option_id": "at-home-instruction",
+   "option_name": "At-home instruction approved by the school committee",
+   "legal_basis": "R.I. Gen. Laws § 16-19-2",
+   "topic": "days_hours",
+   "rule": "School districts provide at least 1,080 school hours a year, the equivalent of 5½ hours a day for at least 180 days.",
+   "value": "180 days, 1,080 hours",
+   "status": "required",
+   "source_title": "Rhode Island Department of Education: Homeschooling",
+   "source_url": "https://ride.ri.gov/students-families/education-programs/home-schooling",
+   "quote": "required to provide a minimum of one thousand eighty (1,080) school hours during each school year",
+   "read": "2026-12-29",
+   "note": ""
   },
   {
    "state": "RI",
@@ -5064,13 +5994,13 @@
    "option_name": "At-home instruction approved by the school committee",
    "legal_basis": "R.I. Gen. Laws § 16-19-2",
    "topic": "assessment",
-   "rule": "No official statement found",
-   "value": "",
-   "status": "not_found",
-   "source_title": "",
-   "source_url": "",
-   "quote": "",
-   "read": "",
+   "rule": "No state test is required; the parent and school committee agree on how progress is checked, which may include testing.",
+   "value": "none by state law",
+   "status": "none_in_law",
+   "source_title": "Rhode Island Department of Education: Homeschooling",
+   "source_url": "https://ride.ri.gov/students-families/education-programs/home-schooling",
+   "quote": "The parent and school committee should agree on a way of evaluating your child’s progress in all the required at-home instruction subjects. This may include testing in the required subjects at regular intervals",
+   "read": "2026-12-29",
    "note": ""
   },
   {
@@ -5199,13 +6129,13 @@
    "option_name": "SC Association of Independent Home Schools (SCAIHS)",
    "legal_basis": "S.C. Code § 59-65-45",
    "topic": "notice",
-   "rule": "No official statement found",
-   "value": "",
-   "status": "not_found",
-   "source_title": "",
-   "source_url": "",
-   "quote": "",
-   "read": "",
+   "rule": "Nothing is filed with the district: membership in SCAIHS exempts the home school from the district requirements.",
+   "value": "no district filing (join SCAIHS)",
+   "status": "none_in_law",
+   "source_title": "South Carolina law: School attendance and home schooling (S.C. Code Title 59, Chapter 65)",
+   "source_url": "https://www.scstatehouse.gov/code/t59c065.php",
+   "quote": "Bona fide membership and continuing compliance with the academic standards of South Carolina Association of Independent Home Schools exempts the home school from the further requirements of Section 59-65-40.",
+   "read": "2026-12-29",
    "note": ""
   },
   {
@@ -5244,13 +6174,13 @@
    "option_name": "SC Association of Independent Home Schools (SCAIHS)",
    "legal_basis": "S.C. Code § 59-65-45",
    "topic": "assessment",
-   "rule": "No official statement found",
-   "value": "",
-   "status": "not_found",
-   "source_title": "",
-   "source_url": "",
-   "quote": "",
-   "read": "",
+   "rule": "Students outside district approved programs are not eligible to take the state assessments.",
+   "value": "no state tests",
+   "status": "none_in_law",
+   "source_title": "South Carolina Department of Education: Home school questions and answers",
+   "source_url": "https://ed.sc.gov/districts-schools/state-accountability/home-schooling/home-school-faq/",
+   "quote": "Students who are not home-schooled in district approved programs are not eligible to take those assessments.",
+   "read": "2026-12-29",
    "note": ""
   },
   {
@@ -5266,7 +6196,7 @@
    "source_url": "",
    "quote": "",
    "read": "",
-   "note": ""
+   "note": "Searched the state's law and official pages; no statement either way."
   },
   {
    "state": "SC",
@@ -5289,13 +6219,13 @@
    "option_name": "Home school association (50+ members)",
    "legal_basis": "S.C. Code § 59-65-47",
    "topic": "notice",
-   "rule": "No official statement found",
-   "value": "",
-   "status": "not_found",
-   "source_title": "",
-   "source_url": "",
-   "quote": "",
-   "read": "",
+   "rule": "Nothing is filed with the district: membership in an association of at least fifty members exempts the home school from its further requirements.",
+   "value": "no district filing (join an association)",
+   "status": "none_in_law",
+   "source_title": "South Carolina law: School attendance and home schooling (S.C. Code Title 59, Chapter 65)",
+   "source_url": "https://www.scstatehouse.gov/code/t59c065.php",
+   "quote": "Bona fide membership and continuing compliance with the academic standards of the associations exempts the home school from the further requirements",
+   "read": "2026-12-29",
    "note": ""
   },
   {
@@ -5334,13 +6264,13 @@
    "option_name": "Home school association (50+ members)",
    "legal_basis": "S.C. Code § 59-65-47",
    "topic": "assessment",
-   "rule": "No official statement found",
-   "value": "",
-   "status": "not_found",
-   "source_title": "",
-   "source_url": "",
-   "quote": "",
-   "read": "",
+   "rule": "Students outside district approved programs are not eligible to take the state assessments.",
+   "value": "no state tests",
+   "status": "none_in_law",
+   "source_title": "South Carolina Department of Education: Home school questions and answers",
+   "source_url": "https://ed.sc.gov/districts-schools/state-accountability/home-schooling/home-school-faq/",
+   "quote": "Students who are not home-schooled in district approved programs are not eligible to take those assessments.",
+   "read": "2026-12-29",
    "note": ""
   },
   {
@@ -5416,7 +6346,7 @@
    "source_url": "",
    "quote": "",
    "read": "",
-   "note": ""
+   "note": "Searched the state's law and official pages; no statement either way."
   },
   {
    "state": "SD",
@@ -5446,7 +6376,7 @@
    "source_url": "",
    "quote": "",
    "read": "",
-   "note": ""
+   "note": "Searched the state's law and official pages; no statement either way."
   },
   {
    "state": "SD",
@@ -5484,13 +6414,13 @@
    "option_name": "Independent home school",
    "legal_basis": "Tenn. Code Ann. § 49-6-3050",
    "topic": "subjects",
-   "rule": "No official statement found",
-   "value": "",
-   "status": "not_found",
-   "source_title": "",
-   "source_url": "",
-   "quote": "",
-   "read": "",
+   "rule": "The parent submits a proposed curriculum, but the law does not specify what it should be.",
+   "value": "no curriculum specified",
+   "status": "none_in_law",
+   "source_title": "Tennessee Department of Education: Home school questions and answers (PDF)",
+   "source_url": "https://www.tn.gov/content/dam/tn/education/nonpublic/Home_School_FAQ.pdf",
+   "quote": "Tenn. Code Ann. § 49-6-3050 states that the parent or legal guardian shall submit the proposed curriculum to the director of schools; however, it does not specify what that curriculum should be.",
+   "read": "2026-12-29",
    "note": ""
   },
   {
@@ -5581,7 +6511,7 @@
    "source_url": "",
    "quote": "",
    "read": "",
-   "note": ""
+   "note": "Searched the state's law and official pages; no statement either way."
   },
   {
    "state": "TN",
@@ -5589,13 +6519,13 @@
    "option_name": "Church-related umbrella school (most common route)",
    "legal_basis": "Tenn. Code Ann. § 49-6-3050",
    "topic": "days_hours",
-   "rule": "No official statement found",
-   "value": "",
-   "status": "not_found",
-   "source_title": "",
-   "source_url": "",
-   "quote": "",
-   "read": "",
+   "rule": "The State Board's rule asks church-related schools for at least 180 instructional days; the umbrella school sets how a home student meets it.",
+   "value": "180 days",
+   "status": "required",
+   "source_title": "Tenn. Comp. R. & Regs. 0520-07-02-.05(3)(h)",
+   "source_url": "https://publications.tnsosfiles.com/rules/0520/0520-07/0520-07-02.20240616.pdf",
+   "quote": "Each school shall maintain an operating schedule that includes the minimum number of instructional days (180) and minimum number of hours per day (6½) required of public schools.",
+   "read": "2026-12-27",
    "note": ""
   },
   {
@@ -5604,13 +6534,13 @@
    "option_name": "Church-related umbrella school (most common route)",
    "legal_basis": "Tenn. Code Ann. § 49-6-3050",
    "topic": "assessment",
-   "rule": "No official statement found",
-   "value": "",
-   "status": "not_found",
-   "source_title": "",
-   "source_url": "",
-   "quote": "",
-   "read": "",
+   "rule": "State law sets no test of its own here: the parent follows the church-related school's requirements and is exempt from the rest of the home school section.",
+   "value": "set by the church-related school",
+   "status": "none_in_law",
+   "source_title": "Tennessee law: Home school options and the yearly notice (Tenn. Code Ann. § 49-6-3050, 2011 Public Chapter 499)",
+   "source_url": "https://publications.tnsosfiles.com/acts/107/pub/pc0499.pdf",
+   "quote": "Such parent-teacher shall be subject to the requirements established by the church-related school for home school teachers and exempt from the rest of the provisions of this section.",
+   "read": "2026-12-29",
    "note": ""
   },
   {
@@ -5626,7 +6556,7 @@
    "source_url": "",
    "quote": "",
    "read": "",
-   "note": ""
+   "note": "Searched the state's law and official pages; no statement either way."
   },
   {
    "state": "TN",
@@ -5634,13 +6564,13 @@
    "option_name": "Church-related umbrella school (most common route)",
    "legal_basis": "Tenn. Code Ann. § 49-6-3050",
    "topic": "teacher",
-   "rule": "No official statement found",
-   "value": "",
-   "status": "not_found",
-   "source_title": "",
-   "source_url": "",
-   "quote": "",
-   "read": "",
+   "rule": "A parent who registers with a church-related school to teach grades 9 to 12 at home needs at least a high school diploma or GED. For lower grades the umbrella school sets the rule.",
+   "value": "HS diploma or GED for grades 9–12",
+   "status": "required",
+   "source_title": "2011 Tenn. Public Chapter 499, § 49-6-3050(a)(2)(B)",
+   "source_url": "https://publications.tnsosfiles.com/acts/107/pub/pc0499.pdf",
+   "quote": "Parent-teachers who register with an organization, as defined by § 49-50-801, for conducting a home school for students in grades nine through twelve (9-12) shall possess at least a high school diploma or general education development certificate (GED).",
+   "read": "2026-12-27",
    "note": ""
   },
   {
@@ -5686,7 +6616,7 @@
    "source_url": "",
    "quote": "",
    "read": "",
-   "note": ""
+   "note": "Searched the state's law and official pages; no statement either way."
   },
   {
    "state": "TX",
@@ -5701,7 +6631,7 @@
    "source_url": "",
    "quote": "",
    "read": "",
-   "note": ""
+   "note": "Searched the state's law and official pages; no statement either way."
   },
   {
    "state": "TX",
@@ -5716,7 +6646,7 @@
    "source_url": "",
    "quote": "",
    "read": "",
-   "note": ""
+   "note": "Searched the state's law and official pages; no statement either way."
   },
   {
    "state": "TX",
@@ -5731,7 +6661,7 @@
    "source_url": "",
    "quote": "",
    "read": "",
-   "note": ""
+   "note": "Searched the state's law and official pages; no statement either way."
   },
   {
    "state": "UT",
@@ -5866,7 +6796,7 @@
    "source_url": "",
    "quote": "",
    "read": "",
-   "note": ""
+   "note": "Searched the state's law and official pages; no statement either way."
   },
   {
    "state": "VA",
@@ -5889,13 +6819,13 @@
    "option_name": "Home instruction",
    "legal_basis": "Va. Code § 22.1-254.1",
    "topic": "records",
-   "rule": "No official statement found",
-   "value": "",
-   "status": "not_found",
-   "source_title": "",
-   "source_url": "",
-   "quote": "",
-   "read": "",
+   "rule": "The child follows the school immunization rules; the parent submits proof if the division superintendent asks, unless a religious affidavit or a medical certification is filed.",
+   "value": "immunization proof, on request",
+   "status": "required",
+   "source_title": "Code of Virginia § 22.1-271.4",
+   "source_url": "https://law.lis.virginia.gov/vacode/title22.1/chapter14/section22.1-271.4/",
+   "quote": "Upon request by the division superintendent, the parent shall submit to such division superintendent documentary proof of immunization in compliance with § 32.1-46.",
+   "read": "2026-12-27",
    "note": ""
   },
   {
@@ -5941,7 +6871,7 @@
    "source_url": "",
    "quote": "",
    "read": "",
-   "note": ""
+   "note": "Searched the state's law and official pages; no statement either way."
   },
   {
    "state": "VA",
@@ -5956,7 +6886,7 @@
    "source_url": "",
    "quote": "",
    "read": "",
-   "note": ""
+   "note": "Searched the state's law and official pages; no statement either way."
   },
   {
    "state": "VA",
@@ -5971,7 +6901,7 @@
    "source_url": "",
    "quote": "",
    "read": "",
-   "note": ""
+   "note": "Searched the state's law and official pages; no statement either way."
   },
   {
    "state": "VA",
@@ -5979,13 +6909,13 @@
    "option_name": "Religious exemption (used far less than home instruction)",
    "legal_basis": "Va. Code § 22.1-254(B)(1)",
    "topic": "records",
-   "rule": "No official statement found",
-   "value": "",
-   "status": "not_found",
-   "source_title": "",
-   "source_url": "",
-   "quote": "",
-   "read": "",
+   "rule": "The child follows the school immunization rules; the parent submits proof if the division superintendent asks, unless a religious affidavit or a medical certification is filed.",
+   "value": "immunization proof, on request",
+   "status": "required",
+   "source_title": "Code of Virginia § 22.1-271.4",
+   "source_url": "https://law.lis.virginia.gov/vacode/title22.1/chapter14/section22.1-271.4/",
+   "quote": "Upon request by the division superintendent, the parent shall submit to such division superintendent documentary proof of immunization in compliance with § 32.1-46.",
+   "read": "2026-12-27",
    "note": ""
   },
   {
@@ -6001,7 +6931,7 @@
    "source_url": "",
    "quote": "",
    "read": "",
-   "note": ""
+   "note": "Searched the state's law and official pages; no statement either way."
   },
   {
    "state": "VA",
@@ -6009,13 +6939,13 @@
    "option_name": "Tutor or teacher",
    "legal_basis": "Va. Code § 22.1-254(A)",
    "topic": "notice",
-   "rule": "No official statement found",
-   "value": "",
-   "status": "not_found",
-   "source_title": "",
-   "source_url": "",
-   "quote": "",
-   "read": "",
+   "rule": "The tutor or teacher must be approved by the division superintendent.",
+   "value": "superintendent approves the tutor",
+   "status": "required",
+   "source_title": "Virginia law: Compulsory attendance, religious exemption and tutors (Va. Code § 22.1-254)",
+   "source_url": "https://law.lis.virginia.gov/vacode/title22.1/chapter14/section22.1-254/",
+   "quote": "have such child taught by a tutor or teacher of qualifications prescribed by the Board and approved by the division superintendent",
+   "read": "2026-12-08",
    "note": ""
   },
   {
@@ -6031,7 +6961,7 @@
    "source_url": "",
    "quote": "",
    "read": "",
-   "note": ""
+   "note": "Searched the state's law and official pages; no statement either way."
   },
   {
    "state": "VA",
@@ -6039,13 +6969,13 @@
    "option_name": "Tutor or teacher",
    "legal_basis": "Va. Code § 22.1-254(A)",
    "topic": "days_hours",
-   "rule": "No official statement found",
-   "value": "",
-   "status": "not_found",
-   "source_title": "",
-   "source_url": "",
-   "quote": "",
-   "read": "",
+   "rule": "The child is taught for the same number of days and hours per day as the public schools, during the part of the year they are in session.",
+   "value": "the same days and hours as public schools",
+   "status": "required",
+   "source_title": "Virginia law: Compulsory attendance, religious exemption and tutors (Va. Code § 22.1-254)",
+   "source_url": "https://law.lis.virginia.gov/vacode/title22.1/chapter14/section22.1-254/",
+   "quote": "during the period of each year the public schools are in session and for the same number of days and hours per day as the public schools",
+   "read": "2026-12-29",
    "note": ""
   },
   {
@@ -6061,7 +6991,7 @@
    "source_url": "",
    "quote": "",
    "read": "",
-   "note": ""
+   "note": "Searched the state's law and official pages; no statement either way."
   },
   {
    "state": "VA",
@@ -6076,7 +7006,7 @@
    "source_url": "",
    "quote": "",
    "read": "",
-   "note": ""
+   "note": "Searched the state's law and official pages; no statement either way."
   },
   {
    "state": "VA",
@@ -6211,7 +7141,7 @@
    "source_url": "",
    "quote": "",
    "read": "",
-   "note": ""
+   "note": "Searched the state's law and official pages; no statement either way."
   },
   {
    "state": "WA",
@@ -6249,14 +7179,29 @@
    "option_name": "Home-based instruction",
    "legal_basis": "RCW 28A.225.010(4), 28A.200.010",
    "topic": "days_hours",
-   "rule": "Home-based instruction is provided for a number of hours equal to the total annual program hours per grade level set for approved private schools under RCW 28A.195.010 and 28A.195.040.",
-   "value": "private-school annual program hours",
+   "rule": "Instruction is provided for the same total yearly hours set for approved private schools.",
+   "value": "1,000 hours a year (450 in kindergarten)",
    "status": "required",
-   "source_title": "RCW 28A.225.010 Attendance mandatory: exceptions",
+   "source_title": "Washington law: School ages and home-based instruction (RCW 28A.225.010)",
    "source_url": "https://app.leg.wa.gov/RCW/default.aspx?cite=28A.225.010",
    "quote": "provided for a number of hours equivalent to the total annual program hours per grade level established for approved private schools under RCW 28A.195.010 and 28A.195.040",
-   "read": "2026-12-08",
-   "note": "RCW 28A.195.010(1) sets private schools at 180 days or equivalent hours, with a school-wide annual average of 1,000 hours for grades 1-12 and at least 450 for kindergarten. RCW 28A.225.010(5) says these requirements are liberally construed."
+   "read": "2026-12-29",
+   "note": ""
+  },
+  {
+   "state": "WA",
+   "option_id": "home-based",
+   "option_name": "Home-based instruction",
+   "legal_basis": "RCW 28A.225.010(4), 28A.200.010",
+   "topic": "days_hours",
+   "rule": "As currently set, an annual average total of 1,000 hours.",
+   "value": "1,000 hours",
+   "status": "required",
+   "source_title": "Washington Office of Superintendent of Public Instruction: Laws regulating home-based instruction, questions and answers (PDF)",
+   "source_url": "https://ospi.k12.wa.us/sites/default/files/2023-08/pinkbook.pdf",
+   "quote": "As currently established, an annual average total of 1,000 hours.",
+   "read": "2026-12-29",
+   "note": ""
   },
   {
    "state": "WA",
@@ -6309,13 +7254,13 @@
    "option_name": "Approved private school extension program",
    "legal_basis": "RCW 28A.195.010(4)",
    "topic": "notice",
-   "rule": "No official statement found",
-   "value": "",
-   "status": "not_found",
-   "source_title": "",
-   "source_url": "",
-   "quote": "",
-   "read": "",
+   "rule": "A child in an approved private school's extension program needs no district declaration of intent.",
+   "value": "no district declaration (enroll in the school)",
+   "status": "none_in_law",
+   "source_title": "Washington Office of Superintendent of Public Instruction: Laws regulating home-based instruction, questions and answers (PDF)",
+   "source_url": "https://ospi.k12.wa.us/sites/default/files/2023-08/pinkbook.pdf",
+   "quote": "the parents are not subject to the requirements for home-based instruction specified in Chapter 28A.200 RCW.",
+   "read": "2026-12-29",
    "note": ""
   },
   {
@@ -6324,13 +7269,13 @@
    "option_name": "Approved private school extension program",
    "legal_basis": "RCW 28A.195.010(4)",
    "topic": "subjects",
-   "rule": "No official statement found",
-   "value": "",
-   "status": "not_found",
-   "source_title": "",
-   "source_url": "",
-   "quote": "",
-   "read": "",
+   "rule": "The private school curriculum includes the basic skills the law lists.",
+   "value": "11 basic skills",
+   "status": "required",
+   "source_title": "Washington law: Private school hours, subjects and extension programs (RCW 28A.195.010)",
+   "source_url": "https://app.leg.wa.gov/RCW/default.aspx?cite=28A.195.010",
+   "quote": "basic skills of occupational education, science, mathematics, language, social studies, history, health, reading, writing, spelling",
+   "read": "2026-12-29",
    "note": ""
   },
   {
@@ -6339,13 +7284,28 @@
    "option_name": "Approved private school extension program",
    "legal_basis": "RCW 28A.195.010(4)",
    "topic": "days_hours",
-   "rule": "No official statement found",
-   "value": "",
-   "status": "not_found",
-   "source_title": "",
-   "source_url": "",
-   "quote": "",
-   "read": "",
+   "rule": "One thousand hours a year for grades 1 to 12, 450 for kindergarten.",
+   "value": "1,000 hours (450 in kindergarten)",
+   "status": "required",
+   "source_title": "Washington State Board of Education: Private school standards (WAC 180-90-160)",
+   "source_url": "https://app.leg.wa.gov/WAC/default.aspx?cite=180-90-160",
+   "quote": "One thousand hours for students in grades one through 12.",
+   "read": "2026-12-29",
+   "note": ""
+  },
+  {
+   "state": "WA",
+   "option_id": "extension-program",
+   "option_name": "Approved private school extension program",
+   "legal_basis": "RCW 28A.195.010(4)",
+   "topic": "days_hours",
+   "rule": "Four hundred fifty hours for students in kindergarten.",
+   "value": "450 hours in kindergarten",
+   "status": "required",
+   "source_title": "Washington State Board of Education: Private school standards (WAC 180-90-160)",
+   "source_url": "https://app.leg.wa.gov/WAC/default.aspx?cite=180-90-160",
+   "quote": "Four hundred fifty hours for students in kindergarten.",
+   "read": "2026-12-29",
    "note": ""
   },
   {
@@ -6376,7 +7336,7 @@
    "source_url": "",
    "quote": "",
    "read": "",
-   "note": ""
+   "note": "Searched the state's law and official pages; no statement either way."
   },
   {
    "state": "WA",
@@ -6459,13 +7419,13 @@
    "option_name": "Home-based private educational program",
    "legal_basis": "Wis. Stat. §§ 118.15(4), 118.165(1), 115.001(3g), 115.30(3)",
    "topic": "records",
-   "rule": "No official statement found",
-   "value": "",
-   "status": "not_found",
-   "source_title": "",
-   "source_url": "",
-   "quote": "",
-   "read": "",
+   "rule": "The parent keeps copies of the PI-1206 homeschool reports.",
+   "value": "copies of PI-1206 reports",
+   "status": "required",
+   "source_title": "Wisconsin Department of Public Instruction: Homeschooling questions and answers (March 2026)",
+   "source_url": "https://dpi.wi.gov/media/27643/download?inline",
+   "quote": "It is the responsibility of the parent to maintain copies of PI-1206 reports.",
+   "read": "2026-12-29",
    "note": ""
   },
   {
@@ -6594,13 +7554,13 @@
    "option_name": "Home instruction approved by county board (not described on WVDE's homeschool page)",
    "legal_basis": "W. Va. Code § 18-8-1(c)(1)",
    "topic": "notice",
-   "rule": "No official statement found",
-   "value": "",
-   "status": "not_found",
-   "source_title": "",
-   "source_url": "",
-   "quote": "",
-   "read": "",
+   "rule": "The parent requests home instruction, and the county board approves or denies it.",
+   "value": "county board approval of a request",
+   "status": "required",
+   "source_title": "West Virginia law: Home instruction (W. Va. Code § 18-8-1)",
+   "source_url": "https://code.wvlegislature.gov/18-8-1/",
+   "quote": "If the request for home instruction is denied by the county board, good and reasonable justification for the denial shall be furnished in writing to the applicant by the county board.",
+   "read": "2026-12-29",
    "note": ""
   },
   {
@@ -6616,6 +7576,21 @@
    "source_url": "",
    "quote": "",
    "read": "",
+   "note": "Searched the state's law and official pages; no statement either way."
+  },
+  {
+   "state": "WV",
+   "option_id": "board-approved",
+   "option_name": "Home instruction approved by county board (not described on WVDE's homeschool page)",
+   "legal_basis": "W. Va. Code § 18-8-1(c)(1)",
+   "topic": "days_hours",
+   "rule": "Instruction lasts a time equal to the public school instructional term.",
+   "value": "180 days (public school term)",
+   "status": "required",
+   "source_title": "West Virginia law: Home instruction (W. Va. Code § 18-8-1)",
+   "source_url": "https://code.wvlegislature.gov/18-8-1/",
+   "quote": "The instruction shall be in the home of the child or children or at some other place approved by the county board and for a time equal to the instructional term set forth in §18-5-45 of this code.",
+   "read": "2026-12-29",
    "note": ""
   },
   {
@@ -6624,14 +7599,14 @@
    "option_name": "Home instruction approved by county board (not described on WVDE's homeschool page)",
    "legal_basis": "W. Va. Code § 18-8-1(c)(1)",
    "topic": "days_hours",
-   "rule": "Board-approved home instruction lasts for a time equal to the instructional term set in W. Va. Code § 18-5-45.",
-   "value": "public school instructional term (§ 18-5-45)",
+   "rule": "The school calendar provides for 180 separate instructional days.",
+   "value": "180 instructional days",
    "status": "required",
-   "source_title": "W. Va. Legislature, Enrolled Committee Substitute for SB 268 (2022), reenacting W. Va. Code § 18-8-1",
-   "source_url": "https://www.wvlegislature.gov/Bill_Text_HTML/2022_SESSIONS/RS/bills/SB268%20SUB1%20ENR.pdf",
-   "quote": "for a time equal to the instructional term set forth in §18-5-45 of this code",
-   "read": "2026-12-08",
-   "note": "§ 18-5-45 not read; number of days not confirmed. 2022 enrolled act text. Source is the enacted bill text, not the compiled code: later amendments can't be ruled out. WVDE's homeschool page does not describe this option; it describes the notice of intent option."
+   "source_title": "West Virginia law: School calendar, 180 days (W. Va. Code § 18-5-45, until June 30, 2027)",
+   "source_url": "https://code.wvlegislature.gov/signed_bills/2017/2017-RS-HB2711-SUB%20ENR_signed.pdf",
+   "quote": "The school calendar shall provide for one hundred eighty separate instructional days",
+   "read": "2026-12-29",
+   "note": ""
   },
   {
    "state": "WV",
@@ -6646,7 +7621,7 @@
    "source_url": "",
    "quote": "",
    "read": "",
-   "note": ""
+   "note": "Searched the state's law and official pages; no statement either way."
   },
   {
    "state": "WV",
@@ -6714,13 +7689,13 @@
    "option_name": "Home-based educational program",
    "legal_basis": "W.S. 21-4-101(a)(v)-(vi), 21-4-102(b)",
    "topic": "days_hours",
-   "rule": "No official statement found",
-   "value": "",
-   "status": "not_found",
-   "source_title": "",
-   "source_url": "",
-   "quote": "",
-   "read": "",
+   "rule": "A child attends each year during the entire time the district's public schools are in session.",
+   "value": "while the district's public schools are in session; no set number",
+   "status": "required",
+   "source_title": "Wyoming law: home-based programs and school attendance (W.S. 21-4-101 and 21-4-102)",
+   "source_url": "https://wyoleg.gov/statutes/compress/title21.pdf",
+   "quote": "required to attend, a public or private school each year, during the entire time that the public schools shall be in session in the district in which the pupil resides",
+   "read": "2026-12-29",
    "note": ""
   },
   {
@@ -6736,7 +7711,7 @@
    "source_url": "",
    "quote": "",
    "read": "",
-   "note": ""
+   "note": "Searched the state's law and official pages; no statement either way."
   },
   {
    "state": "WY",
@@ -6751,7 +7726,7 @@
    "source_url": "",
    "quote": "",
    "read": "",
-   "note": ""
+   "note": "Searched the state's law and official pages; no statement either way."
   },
   {
    "state": "WY",
@@ -6766,7 +7741,7 @@
    "source_url": "",
    "quote": "",
    "read": "",
-   "note": ""
+   "note": "Searched the state's law and official pages; no statement either way."
   }
  ]
 }

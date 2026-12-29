@@ -1,6 +1,6 @@
 # US homeschool laws by state
 
-An open dataset of homeschool rules for 47 US states and DC. It is organised by legal option and topic, and every rule is backed by an official source and an exact quote.
+An open dataset of homeschool rules for all 50 US states and DC. It is organised by legal option and topic, and every rule is backed by an official source and an exact quote.
 
 Browse it on the web: **[yearbound.org/homeschool-laws-dataset](https://yearbound.org/homeschool-laws-dataset)**
 
@@ -17,17 +17,15 @@ There is one row per state, homeschool option and topic. The topics are:
 | `records` | Records you must keep |
 | `teacher` | Parent or teacher qualifications |
 
-This release has 451 rows across 48 jurisdictions:
+This release has 516 rows across 51 jurisdictions:
 
 | Status | Rows | Meaning |
 |---|---|---|
-| `required` | 203 | An official source states a requirement |
+| `required` | 264 | An official source states a requirement |
 | `none_in_law` | 56 | An official source says it is not required |
 | `not_found` | 192 | No official statement found |
 
 A `not_found` row means we could not find an official source that answers that topic for that option, so we left it blank rather than guess. It does not mean the state has no rule.
-
-**Not yet included:** Colorado, Kentucky and Louisiana. Their official sites could not be read when this release was built. We'll add them once we can check them against the source.
 
 ## Files
 
@@ -41,7 +39,7 @@ Columns: `state, option_id, option_name, legal_basis, topic, rule, value, status
 - **Official sources only.** Every row comes from the state's own code, an enacted bill, the state education department's site, or a school district's or county's own homeschool page. Secondary summaries are never used as a source.
 - **Law and practice.** Where the law names one office but filings are handled elsewhere in practice (for example a district's home education office), the `note` gives both. A practice detail we could only find in an unofficial source is marked unconfirmed in the `note`, with "check with your district".
 - **Exact wording.** Each row quotes the source word for word (40 words or fewer) and records the date it was read (`read`).
-- **Two reviews.** For 43 jurisdictions, a second reviewer checked every row against its source. For Alabama, California, Michigan and Rhode Island, the quotes were checked word for word in a regular browser, because those sites block automated readers.
+- **Reviews.** The first release was checked by a second reviewer for 43 jurisdictions. In December 2026 all 51 were compared with a second, law-by-law review, and every new or changed quote was found on its official source on 2026-12-29.
 - **Flagged limits.** Where the source is an enacted bill rather than the compiled code, or an archived copy, the `note` field says so.
 
 ## License and credit
