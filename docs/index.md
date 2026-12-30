@@ -9,6 +9,8 @@ Homeschool rules for all 50 US states and DC as plain JSON. Free, no key, no sig
 
 Base URL: `https://year-bound.github.io/homeschool-laws/v1`
 
+The same files are also on our own domain, `https://yearbound.org/api/homeschool-laws/v1` ([OpenAPI](https://yearbound.org/api/homeschool-laws/openapi.json)). Both need no key and send `Access-Control-Allow-Origin: *`.
+
 | Call | What you get |
 |---|---|
 | [`/states.json`](v1/states.json) | The 51 jurisdictions, with a link to each |

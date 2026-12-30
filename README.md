@@ -38,7 +38,7 @@ Columns: `state, option_id, option_name, legal_basis, topic, rule, value, status
 
 ## Free JSON API
 
-The same data as static JSON, with no key: `https://year-bound.github.io/homeschool-laws/v1/states/TX.json`. See the [API docs](https://year-bound.github.io/homeschool-laws/). Rebuild it with `python3 scripts/build_api.py` after changing `data/`.
+The same data as static JSON, with no key: `https://year-bound.github.io/homeschool-laws/v1/states/TX.json`. See the [API docs](https://year-bound.github.io/homeschool-laws/). Also on our own domain: `https://yearbound.org/api/homeschool-laws/v1/states/TX.json` (CORS open). Rebuild it with `python3 scripts/build_api.py` after changing `data/`.
 
 AI assistants can use the free [MCP server](https://yearbound.org/mcp-server) at `https://yearbound.org/mcp`.
 
