@@ -4,9 +4,11 @@ An open dataset of homeschool rules for all 50 US states and DC. It is organised
 
 Browse it on the web: **[yearbound.org/homeschool-laws-dataset](https://yearbound.org/homeschool-laws-dataset)**
 
+Also on [Zenodo](https://doi.org/10.5281/zenodo.25775846) (DOI `10.5281/zenodo.25775846`) and [Kaggle](https://www.kaggle.com/datasets/yearbound/us-homeschool-laws-by-state-50-states-and-dc).
+
 ## What's in it
 
-There is one row per state, homeschool option and topic. The topics are:
+Rows are organised by state, homeschool option and topic (a few topics have more than one row). The topics are:
 
 | Topic | What it answers |
 |---|---|
@@ -50,7 +52,7 @@ Columns: `state, option_id, option_name, legal_basis, topic, rule, value, status
 
 Suggested citation:
 
-> Yearbound. (2026). US homeschool laws by state: open dataset (updated 2026-12-29). https://yearbound.org/homeschool-laws-dataset. CC BY 4.0.
+> Yearbound. (2026). US homeschool laws by state: open dataset (updated 2026-12-29). https://yearbound.org/homeschool-laws-dataset. https://doi.org/10.5281/zenodo.25775846. CC BY 4.0.
 
 ## Changes
 
