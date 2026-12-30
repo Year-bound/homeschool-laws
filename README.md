@@ -1,5 +1,7 @@
 # US homeschool laws by state
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-year-bound-homeschool-laws-6e77aa33/badge.svg)](https://www.tensorblock.co/mcp/servers/github-year-bound-homeschool-laws-6e77aa33)
+
 An open dataset of homeschool rules for all 50 US states and DC. It is organised by legal option and topic, and every rule is backed by an official source and an exact quote.
 
 Browse it on the web: **[yearbound.org/homeschool-laws-dataset](https://yearbound.org/homeschool-laws-dataset)**
