@@ -1,0 +1,83 @@
+{
+ "license": "CC BY 4.0",
+ "source": "Yearbound (https://yearbound.org/homeschool-laws-dataset)",
+ "updated": "2026-12-29",
+ "disclaimer": "Compiled from official sources. Not legal advice; check the linked source before you act.",
+ "state": "WY",
+ "name": "Wyoming",
+ "options": [
+  {
+   "id": "home-based",
+   "name": "Home-based educational program",
+   "legal_basis": "W.S. 21-4-101(a)(v)-(vi), 21-4-102(b)",
+   "rules": [
+    {
+     "topic": "notice",
+     "rule": "Since July 1, 2025 (HB 46), a home-based program no longer has to submit its curriculum to the local school district. This covers curriculum filing only; it is not a statement that no notice to the district is ever needed (see W.S. 21-4-102(c)).",
+     "value": "no curriculum filing since Jul 1 2025",
+     "status": "none_in_law",
+     "source_title": "Wyoming Department of Education, Homeschooling",
+     "source_url": "https://edu.wyoming.gov/parents/homeschooling/",
+     "quote": "Per HB 46, effective July 1, 2025, the homeschooling entity is no longer required to submit this curriculum to the local school district.",
+     "read": "2026-12-08",
+     "note": "W.S. 21-4-102(c): a parent of a child under 18 who has not otherwise notified the district of enrolling the child in a home-based program must meet in person with a district counselor or administrator to give written consent to withdrawal. Education savings account (ESA) students are a separate category, not home-based students (W.S. 21-2-904(f)). An ESA child meets the attendance law if the family \"provides notice of participation in the ESA program to the child's school district\" (W.S. 21-4-102(d), read 2026-12-11); WDE's Homeschooling page says the same."
+    },
+    {
+     "topic": "subjects",
+     "rule": "The program must provide a sequentially progressive curriculum of fundamental instruction in reading, writing, mathematics, civics, history, literature and science.",
+     "value": "reading, writing, math, civics, history, literature, science",
+     "status": "required",
+     "source_title": "Wyoming Statutes Title 21 (wyoleg.gov), W.S. 21-4-101, 21-4-102",
+     "source_url": "https://wyoleg.gov/statutes/compress/title21.pdf",
+     "quote": "\"Basic academic educational program\" is one that provides a sequentially progressive curriculum of fundamental instruction in reading, writing, mathematics, civics, history, literature and science.",
+     "read": "2026-12-08",
+     "note": "W.S. 21-4-102(b) requires home-based programs to meet this definition."
+    },
+    {
+     "topic": "days_hours",
+     "rule": "A child attends each year during the entire time the district's public schools are in session.",
+     "value": "while the district's public schools are in session; no set number",
+     "status": "required",
+     "source_title": "Wyoming law: home-based programs and school attendance (W.S. 21-4-101 and 21-4-102)",
+     "source_url": "https://wyoleg.gov/statutes/compress/title21.pdf",
+     "quote": "required to attend, a public or private school each year, during the entire time that the public schools shall be in session in the district in which the pupil resides",
+     "read": "2026-12-29",
+     "note": ""
+    },
+    {
+     "topic": "assessment",
+     "rule": "No official statement found",
+     "value": "",
+     "status": "not_found",
+     "source_title": "",
+     "source_url": "",
+     "quote": "",
+     "read": "",
+     "note": "Searched the state's law and official pages; no statement either way."
+    },
+    {
+     "topic": "records",
+     "rule": "No official statement found",
+     "value": "",
+     "status": "not_found",
+     "source_title": "",
+     "source_url": "",
+     "quote": "",
+     "read": "",
+     "note": "Searched the state's law and official pages; no statement either way."
+    },
+    {
+     "topic": "teacher",
+     "rule": "No official statement found",
+     "value": "",
+     "status": "not_found",
+     "source_title": "",
+     "source_url": "",
+     "quote": "",
+     "read": "",
+     "note": "Searched the state's law and official pages; no statement either way."
+    }
+   ]
+  }
+ ]
+}

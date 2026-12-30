@@ -1,0 +1,302 @@
+{
+ "license": "CC BY 4.0",
+ "source": "Yearbound (https://yearbound.org/homeschool-laws-dataset)",
+ "updated": "2026-12-29",
+ "disclaimer": "Compiled from official sources. Not legal advice; check the linked source before you act.",
+ "state": "FL",
+ "name": "Florida",
+ "options": [
+  {
+   "id": "home-education",
+   "name": "Home education program",
+   "legal_basis": "Fla. Stat. § 1002.41",
+   "rules": [
+    {
+     "topic": "notice",
+     "rule": "The parent files a signed written notice of intent with the county school district within 30 days of starting home education; the law names the district school superintendent's office, and in practice each district's home education office handles it.",
+     "value": "within 30 days of start, to the district (home education office); termination within 30 days of end",
+     "status": "required",
+     "source_title": "Fla. Stat. § 1002.41 Home education programs (2026)",
+     "source_url": "https://www.flsenate.gov/Laws/Statutes/2026/1002.41",
+     "quote": "The notice must be filed in the district school superintendent’s office within 30 days of the establishment of the home education program.",
+     "read": "2026-12-11",
+     "note": "Law says the district school superintendent's office; in practice every district has a home education office or contact that handles notices (FLDOE's FAQ, q19, refers parents to \"the local district home education office\"). FLDOE FAQ q2a: districts should verify receipt; keep a copy and proof the district received it. Moving to another Florida county is a transfer, not a termination (FAQ q2g)."
+    },
+    {
+     "topic": "subjects",
+     "rule": "No official statement found",
+     "value": "",
+     "status": "not_found",
+     "source_title": "",
+     "source_url": "",
+     "quote": "",
+     "read": "",
+     "note": "Searched the state's law and official pages; no statement either way."
+    },
+    {
+     "topic": "days_hours",
+     "rule": "Home education programs have no required school days or hours.",
+     "value": "none",
+     "status": "none_in_law",
+     "source_title": "Fla. Stat. § 1002.41 Home education programs (2026)",
+     "source_url": "https://www.flsenate.gov/Laws/Statutes/2026/1002.41",
+     "quote": "A home education program shall be excluded from meeting the requirements of a school day.",
+     "read": "2026-12-08",
+     "note": ""
+    },
+    {
+     "topic": "assessment",
+     "rule": "The parent picks one of the law's five evaluation methods and files a copy of the evaluation with the district every year; FLDOE reads \"annually\" as due by the anniversary of the notice of intent.",
+     "value": "annual evaluation, due by the notice-of-intent anniversary",
+     "status": "required",
+     "source_title": "FLDOE Parent Home Education Frequently Asked Questions (revised December 2026), question 20",
+     "source_url": "https://www.fldoe.org/core/fileparse.php/4866/urlt/ParentHomeEdFAQ.pdf",
+     "quote": "“Annually” is defined in Florida Statute as one year from the date of the Letter of Intent, therefore the parent may submit as close to that start date as possible.",
+     "read": "2026-12-11",
+     "note": "Law (Fla. Stat. § 1002.41(1)(f)) says only that the parent \"shall file a copy of the evaluation annually with the district school superintendent’s office in the county in which the student resides\"; in practice it goes to the district's home education office, and each child's date is their own. Methods: review by a teacher holding \"a valid regular Florida certificate to teach academic subjects at the elementary or secondary level\", a nationally normed test, a state assessment, a licensed psychologist or school psychologist (s. 490.003(7) or (8)), or another tool agreed with the superintendent."
+    },
+    {
+     "topic": "records",
+     "rule": "The parent keeps a portfolio: a log made as instruction happens that names reading materials by title, and samples of any writings, worksheets, workbooks, or creative materials used or developed by the student; kept 2 years and shown to the superintendent on 15 days' written notice if asked.",
+     "value": "portfolio (log + samples of any writings, worksheets, workbooks, or creative materials), keep 2 years",
+     "status": "required",
+     "source_title": "Fla. Stat. § 1002.41 Home education programs (2026)",
+     "source_url": "https://www.flsenate.gov/Laws/Statutes/2026/1002.41",
+     "quote": "A log of educational activities that is made contemporaneously with the instruction and that designates by title any reading materials used. 2. Samples of any writings, worksheets, workbooks, or creative materials used or developed by the student.",
+     "read": "2026-12-11",
+     "note": "The statute's list covers materials the student used, not only finished work. The parent determines the content, preserves it for 2 years, and makes it available for inspection if requested, upon 15 days’ written notice (s. 1002.41(1)(e)); the superintendent isn't required to inspect it."
+    },
+    {
+     "topic": "teacher",
+     "rule": "The parent does not need a Florida teaching certificate.",
+     "value": "none",
+     "status": "none_in_law",
+     "source_title": "Fla. Stat. § 1002.41 Home education programs (2026)",
+     "source_url": "https://www.flsenate.gov/Laws/Statutes/2026/1002.41",
+     "quote": "The parent is not required to hold a valid regular Florida teaching certificate.",
+     "read": "2026-12-11",
+     "note": "Evaluators are not the parent: a portfolio-review evaluator must hold \"a valid regular Florida certificate to teach academic subjects at the elementary or secondary level\" (s. 1002.41(1)(f)1); a psychologist evaluator is licensed under s. 490.003(7) or (8)."
+    }
+   ]
+  },
+  {
+   "id": "private-school",
+   "name": "Private school located in Florida (incl. umbrella schools)",
+   "legal_basis": "Fla. Stat. § 1002.42",
+   "rules": [
+    {
+     "topic": "notice",
+     "rule": "No official statement found",
+     "value": "",
+     "status": "not_found",
+     "source_title": "",
+     "source_url": "",
+     "quote": "",
+     "read": "",
+     "note": "Searched the state's law and official pages; no statement either way."
+    },
+    {
+     "topic": "subjects",
+     "rule": "No official statement found",
+     "value": "",
+     "status": "not_found",
+     "source_title": "",
+     "source_url": "",
+     "quote": "",
+     "read": "",
+     "note": "Searched the state's law and official pages; no statement either way."
+    },
+    {
+     "topic": "days_hours",
+     "rule": "No official statement found",
+     "value": "",
+     "status": "not_found",
+     "source_title": "",
+     "source_url": "",
+     "quote": "",
+     "read": "",
+     "note": "Searched the state's law and official pages; no statement either way."
+    },
+    {
+     "topic": "assessment",
+     "rule": "No official statement found",
+     "value": "",
+     "status": "not_found",
+     "source_title": "",
+     "source_url": "",
+     "quote": "",
+     "read": "",
+     "note": "Searched the state's law and official pages; no statement either way."
+    },
+    {
+     "topic": "records",
+     "rule": "No official statement found",
+     "value": "",
+     "status": "not_found",
+     "source_title": "",
+     "source_url": "",
+     "quote": "",
+     "read": "",
+     "note": "Searched the state's law and official pages; no statement either way."
+    },
+    {
+     "topic": "teacher",
+     "rule": "No official statement found",
+     "value": "",
+     "status": "not_found",
+     "source_title": "",
+     "source_url": "",
+     "quote": "",
+     "read": "",
+     "note": "Searched the state's law and official pages; no statement either way."
+    }
+   ]
+  },
+  {
+   "id": "personalized-education",
+   "name": "Personalized education program (PEP)",
+   "legal_basis": "Fla. Stat. §§ 1002.01(2), 1002.395",
+   "rules": [
+    {
+     "topic": "notice",
+     "rule": "The parent applies to an eligible nonprofit scholarship-funding organization and must notify it by May 31 that the scholarship is accepted, renewed, or declined.",
+     "value": "SFO notice by May 31 yearly",
+     "status": "required",
+     "source_title": "Fla. Stat. § 1002.395 Florida Tax Credit Scholarship Program (2026)",
+     "source_url": "https://www.flsenate.gov/Laws/Statutes/2026/1002.395",
+     "quote": "Beginning with new and renewal applications for the 2025-2026 school year and thereafter, a parent must notify the organization by May 31 that the scholarship is being accepted, renewed, or declined.",
+     "read": "2026-12-08",
+     "note": ""
+    },
+    {
+     "topic": "subjects",
+     "rule": "No official statement found",
+     "value": "",
+     "status": "not_found",
+     "source_title": "",
+     "source_url": "",
+     "quote": "",
+     "read": "",
+     "note": "Searched the state's law and official pages; no statement either way."
+    },
+    {
+     "topic": "days_hours",
+     "rule": "No official statement found",
+     "value": "",
+     "status": "not_found",
+     "source_title": "",
+     "source_url": "",
+     "quote": "",
+     "read": "",
+     "note": "Searched the state's law and official pages; no statement either way."
+    },
+    {
+     "topic": "assessment",
+     "rule": "The student takes a nationally norm-referenced test identified by the Department of Education or a statewide assessment, and results go to the scholarship-funding organization before renewal.",
+     "value": "annual norm-referenced test or state assessment; results to SFO",
+     "status": "required",
+     "source_title": "Fla. Stat. § 1002.395 Florida Tax Credit Scholarship Program (2026)",
+     "source_url": "https://www.flsenate.gov/Laws/Statutes/2026/1002.395",
+     "quote": "Requiring his or her student to take a nationally norm-referenced test identified by the Department of Education, or a statewide assessment under s. 1008.22 , and provide assessment results to the organization before the student’s program renewal.",
+     "read": "2026-12-08",
+     "note": ""
+    },
+    {
+     "topic": "records",
+     "rule": "No official statement found",
+     "value": "",
+     "status": "not_found",
+     "source_title": "",
+     "source_url": "",
+     "quote": "",
+     "read": "",
+     "note": "Searched the state's law and official pages; no statement either way."
+    },
+    {
+     "topic": "teacher",
+     "rule": "No official statement found",
+     "value": "",
+     "status": "not_found",
+     "source_title": "",
+     "source_url": "",
+     "quote": "",
+     "read": "",
+     "note": "Searched the state's law and official pages; no statement either way."
+    }
+   ]
+  },
+  {
+   "id": "private-tutor",
+   "name": "Private tutoring program (rarely used; not the same as hiring a tutor under home education)",
+   "legal_basis": "Fla. Stat. § 1002.43",
+   "rules": [
+    {
+     "topic": "notice",
+     "rule": "No official statement found",
+     "value": "",
+     "status": "not_found",
+     "source_title": "",
+     "source_url": "",
+     "quote": "",
+     "read": "",
+     "note": "Searched the state's law and official pages; no statement either way."
+    },
+    {
+     "topic": "subjects",
+     "rule": "No official statement found",
+     "value": "",
+     "status": "not_found",
+     "source_title": "",
+     "source_url": "",
+     "quote": "",
+     "read": "",
+     "note": "Searched the state's law and official pages; no statement either way."
+    },
+    {
+     "topic": "days_hours",
+     "rule": "The tutor requires students to be in actual attendance for the minimum term in s. 1011.60(2): 180 actual teaching days or the hourly equivalent.",
+     "value": "180 days",
+     "status": "required",
+     "source_title": "Fla. Stat. § 1011.60 Minimum requirements of the Florida Education Finance Program (2026)",
+     "source_url": "https://www.flsenate.gov/Laws/Statutes/2026/1011.60",
+     "quote": "Operate all schools for a term of 180 actual teaching days or the equivalent on an hourly basis as specified by rules of the State Board of Education each school year.",
+     "read": "2026-12-08",
+     "note": "Applied to tutoring by § 1002.43(1)(c): students must be in actual attendance for the minimum length of time prescribed by s. 1011.60(2). Rarely used by homeschool families; almost all Florida homeschoolers use the home education program, where hiring a tutor doesn't bring these rules."
+    },
+    {
+     "topic": "assessment",
+     "rule": "No official statement found",
+     "value": "",
+     "status": "not_found",
+     "source_title": "",
+     "source_url": "",
+     "quote": "",
+     "read": "",
+     "note": "Searched the state's law and official pages; no statement either way."
+    },
+    {
+     "topic": "records",
+     "rule": "The private tutor keeps and prepares records as required by s. 1003.23(2).",
+     "value": "attendance records per s. 1003.23(2)",
+     "status": "required",
+     "source_title": "Fla. Stat. § 1002.43 Private tutoring programs (2026)",
+     "source_url": "https://www.flsenate.gov/Laws/Statutes/2026/1002.43",
+     "quote": "Private tutors shall keep and prepare records in accordance with the provisions of s. 1003.23 (2).",
+     "read": "2026-12-08",
+     "note": "Duty falls on the tutor; s. 1003.23 itself was not read for this row. Rarely used by homeschool families; almost all Florida homeschoolers use the home education program, where hiring a tutor doesn't bring these rules."
+    },
+    {
+     "topic": "teacher",
+     "rule": "The tutor must hold a valid Florida certificate to teach the subjects or grades taught.",
+     "value": "Florida teaching certificate",
+     "status": "required",
+     "source_title": "Fla. Stat. § 1002.43 Private tutoring programs (2026)",
+     "source_url": "https://www.flsenate.gov/Laws/Statutes/2026/1002.43",
+     "quote": "Holds a valid Florida certificate to teach the subjects or grades in which instruction is given.",
+     "read": "2026-12-08",
+     "note": "Rarely used by homeschool families; almost all Florida homeschoolers use the home education program, where hiring a tutor doesn't bring these rules."
+    }
+   ]
+  }
+ ]
+}

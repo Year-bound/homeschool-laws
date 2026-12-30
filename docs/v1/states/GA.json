@@ -1,0 +1,94 @@
+{
+ "license": "CC BY 4.0",
+ "source": "Yearbound (https://yearbound.org/homeschool-laws-dataset)",
+ "updated": "2026-12-29",
+ "disclaimer": "Compiled from official sources. Not legal advice; check the linked source before you act.",
+ "state": "GA",
+ "name": "Georgia",
+ "options": [
+  {
+   "id": "home-study",
+   "name": "Home study program",
+   "legal_basis": "O.C.G.A. § 20-2-690(c)",
+   "rules": [
+    {
+     "topic": "notice",
+     "rule": "The parent submits a declaration of intent to use a home study program to the Georgia Department of Education within 30 days after starting the program and by September 1 every year after.",
+     "value": "within 30 days of start; by Sep 1 yearly",
+     "status": "required",
+     "source_title": "Georgia HB 530 (2019, as passed), amending O.C.G.A. § 20-2-690(c)(1)",
+     "source_url": "https://gov.georgia.gov/document/signed-legislation/hb-530pdf/download",
+     "quote": "The parent, parents, or guardian must submit within 30 days after the establishment of a home study program and by September 1 annually thereafter a declaration of intent to utilize a home study program to the Department of Education",
+     "read": "2026-12-11",
+     "note": "Source is the signed 2019 bill text amending § 20-2-690(c)(1); written or electronic filing allowed. The current codified text (hosted by LexisNexis) was not opened. Source is the enacted bill text, not the compiled code: later amendments can't be ruled out. Withdrawing from public school: 2025 HB 268 (as passed, https://gov.georgia.gov/document/2025-signed-legislation/hb-268/download, read 2026-12-11) rewrote O.C.G.A. § 20-2-785. If a student withdrawn \"without a declaration filed pursuant to subsection (c) of Code Section 20-2-690\" misses 30 consecutive days, \"the school shall refer the matter to the Division of Family and Children Services\" and the RESA student affairs officer; \"presentation of a copy of such filed declaration shall satisfy the assessment requirements of this paragraph\". The old rule was 45 days; some school pages still say 45."
+    },
+    {
+     "topic": "subjects",
+     "rule": "The program includes at least reading, language arts, mathematics, social studies and science.",
+     "value": "reading, language arts, math, social studies, science",
+     "status": "required",
+     "source_title": "Georgia law: Home study programs (O.C.G.A. § 20-2-690, 2026 edition, PDF)",
+     "source_url": "https://www.legis.ga.gov/api/document/docs/default-source/joint-features-document-library/t20-ch1-2b-%28v17%29-2026-pdf.pdf#page=732",
+     "quote": "The home study program shall provide a basic academic educational program which includes, but is not limited to, reading, language arts, mathematics, social studies, and science;",
+     "read": "2026-12-29",
+     "note": ""
+    },
+    {
+     "topic": "days_hours",
+     "rule": "Instruction each 12 months equivalent to 180 school days, each day at least four and a half school hours.",
+     "value": "180 days of 4.5 hours",
+     "status": "required",
+     "source_title": "Georgia law: Home study programs (O.C.G.A. § 20-2-690, 2026 edition, PDF)",
+     "source_url": "https://www.legis.ga.gov/api/document/docs/default-source/joint-features-document-library/t20-ch1-2b-%28v17%29-2026-pdf.pdf#page=732",
+     "quote": "must provide instruction each 12 months to home study students equivalent to 180 school days of education with each school day consisting of at least four and one-half school hours",
+     "read": "2026-12-29",
+     "note": ""
+    },
+    {
+     "topic": "assessment",
+     "rule": "A nationally standardized test at least every three years, beginning at the end of the third grade; scores are kept, not submitted.",
+     "value": "at least every 3 years from end of grade 3",
+     "status": "required",
+     "source_title": "Georgia law: Home study programs (O.C.G.A. § 20-2-690, 2026 edition, PDF)",
+     "source_url": "https://www.legis.ga.gov/api/document/docs/default-source/joint-features-document-library/t20-ch1-2b-%28v17%29-2026-pdf.pdf#page=732",
+     "quote": "at least every three years beginning at the end of the third grade and records of such tests and scores shall be retained but shall not be required to be submitted to public educational authorities;",
+     "read": "2026-12-29",
+     "note": ""
+    },
+    {
+     "topic": "records",
+     "rule": "The instructor writes a yearly progress assessment report; progress reports are kept for at least three years.",
+     "value": "yearly progress report and test scores",
+     "status": "required",
+     "source_title": "Georgia law: Home study programs (O.C.G.A. § 20-2-690, 2026 edition, PDF)",
+     "source_url": "https://www.legis.ga.gov/api/document/docs/default-source/joint-features-document-library/t20-ch1-2b-%28v17%29-2026-pdf.pdf#page=732",
+     "quote": "The home study program instructor shall write an annual progress assessment report",
+     "read": "2026-12-29",
+     "note": ""
+    },
+    {
+     "topic": "records",
+     "rule": "Progress reports are kept for at least three years.",
+     "value": "keep progress reports 3 years",
+     "status": "required",
+     "source_title": "Georgia Department of Education: Information about home study programs (August 2025, PDF)",
+     "source_url": "https://lor2.gadoe.org/gadoe/file/e89d40ff-e5e7-475a-99a1-e38a6f3afd2e/1/Home%20School%20Overview%20August%202025%20update.pdf",
+     "quote": "Progress reports must be retained by the parent/guardian of children in the home study program for a period of at least three years.",
+     "read": "2026-12-29",
+     "note": ""
+    },
+    {
+     "topic": "teacher",
+     "rule": "The teaching parent or guardian needs at least a high school diploma or a state approved equivalency diploma.",
+     "value": "high school diploma or equivalency",
+     "status": "required",
+     "source_title": "Georgia law: Home study programs (O.C.G.A. § 20-2-690, 2026 edition, PDF)",
+     "source_url": "https://www.legis.ga.gov/api/document/docs/default-source/joint-features-document-library/t20-ch1-2b-%28v17%29-2026-pdf.pdf#page=732",
+     "quote": "provided the teaching parent or guardian possesses at least a high school diploma or a state approved high school equivalency (HSE) diploma",
+     "read": "2026-12-29",
+     "note": ""
+    }
+   ]
+  }
+ ]
+}

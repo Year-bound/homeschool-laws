@@ -1,0 +1,83 @@
+{
+ "license": "CC BY 4.0",
+ "source": "Yearbound (https://yearbound.org/homeschool-laws-dataset)",
+ "updated": "2026-12-29",
+ "disclaimer": "Compiled from official sources. Not legal advice; check the linked source before you act.",
+ "state": "OR",
+ "name": "Oregon",
+ "options": [
+  {
+   "id": "home-school",
+   "name": "Home schooling by parent, guardian or private teacher",
+   "legal_basis": "ORS 339.030(1)(e), ORS 339.035; OAR 581-021-0026",
+   "rules": [
+    {
+     "topic": "notice",
+     "rule": "The family notifies the local Education Service District (ESD) of intent to homeschool, electronically or by mail, within 10 days of withdrawing the child from school or of the start of the school year.",
+     "value": "ESD notice within 10 days",
+     "status": "required",
+     "source_title": "ODE, Home Schooling in Oregon: Information for Families",
+     "source_url": "https://www.oregon.gov/ode/learning-options/HomeSchool/Pages/infoforfamilies.aspx",
+     "quote": "Notify local Education Service District (ESD) of intent to homeschool (either electronically or through paper mail) within 10 days of withdrawing child from school or from the start of the school year",
+     "read": "2026-12-11",
+     "note": "Rules first apply to children who reach age 6 by September 1. In practice most large ESDs take the notice through an online registration portal, and the confirmation is the acknowledgment; some also take a letter by email or mail (Northwest Regional ESD and Multnomah ESD homeschool pages, read 2026-12-11 from Internet Archive copies of 2026-03-16 and 2026-06-12). ODE's page links each ESD's notification page; check with your ESD. ODE's Homeschooling FAQs (May 2024) also ask families to tell their ESD if they move to a new school district, even within the same ESD."
+    },
+    {
+     "topic": "subjects",
+     "rule": "There is no approved curriculum; families choose their own and are not required to follow Oregon academic standards.",
+     "value": "none",
+     "status": "none_in_law",
+     "source_title": "ODE, Home Schooling in Oregon: Information for Families",
+     "source_url": "https://www.oregon.gov/ode/learning-options/HomeSchool/Pages/infoforfamilies.aspx",
+     "quote": "Homeschool families may choose their own curriculum, and may use the Oregon's Academic Content Standards to guide their instruction; however, there is no requirement to adhere to Oregon academic standards.",
+     "read": "2026-12-08",
+     "note": ""
+    },
+    {
+     "topic": "days_hours",
+     "rule": "No standards for homeschooling: families have complete autonomy in how and what they teach.",
+     "value": "none set",
+     "status": "none_in_law",
+     "source_title": "Oregon Department of Education: Homeschooling questions and answers (PDF)",
+     "source_url": "https://www.oregon.gov/ode/learning-options/HomeSchool/Documents/Homeschooling%20FAQs%20.pdf",
+     "quote": "Because homeschooling families have complete autonomy in how and what they teach, and because there are no standards for homeschooling in Oregon",
+     "read": "2026-12-29",
+     "note": ""
+    },
+    {
+     "topic": "assessment",
+     "rule": "Homeschooled students must be tested at the end of grades 3, 5, 8, and 10, with testing completed by August 15.",
+     "value": "grades 3, 5, 8, 10; by Aug 15",
+     "status": "required",
+     "source_title": "ODE, Information About Testing",
+     "source_url": "https://www.oregon.gov/ode/learning-options/HomeSchool/Pages/infoabouttesting.aspx",
+     "quote": "Homeschooled students are required to test at the end of grades 3, 5, 8, and 10, unless participating in interscholastic activities, in which case testing is required annually. All testing must be completed by the August 15 deadline.",
+     "read": "2026-12-08",
+     "note": "Students with an IEP or PDP indicating methods other than testing are an exception. Families new to homeschooling have an 18-month grace period (ODE)."
+    },
+    {
+     "topic": "records",
+     "rule": "Families keep test scores for their records and submit them to the local ESD when requested.",
+     "value": "keep test scores; submit on ESD request",
+     "status": "required",
+     "source_title": "ODE, Frequently Asked Questions about Homeschooling in Oregon (updated May 2024)",
+     "source_url": "https://www.oregon.gov/ode/learning-options/HomeSchool/Documents/Homeschooling%20FAQs%20.pdf",
+     "quote": "Please retain for your records, and submit to your local ESD when they are requested.",
+     "read": "2026-12-08",
+     "note": "This answers what to do with test scores; no broader record-keeping rule found."
+    },
+    {
+     "topic": "teacher",
+     "rule": "No official statement found",
+     "value": "",
+     "status": "not_found",
+     "source_title": "",
+     "source_url": "",
+     "quote": "",
+     "read": "",
+     "note": "Searched the state's law and official pages; no statement either way."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,83 @@
+{
+ "license": "CC BY 4.0",
+ "source": "Yearbound (https://yearbound.org/homeschool-laws-dataset)",
+ "updated": "2026-12-29",
+ "disclaimer": "Compiled from official sources. Not legal advice; check the linked source before you act.",
+ "state": "NM",
+ "name": "New Mexico",
+ "options": [
+  {
+   "id": "home-school",
+   "name": "Home school",
+   "legal_basis": "NMSA 1978 §§ 22-1-2(E), 22-1-2.1",
+   "rules": [
+    {
+     "topic": "notice",
+     "rule": "The parent registers the home school with PED within 30 days of establishing it and on or before August 1 of each later year; in practice registration is online, and PED's paper form is only for families who can't register online.",
+     "value": "online with PED, within 30 days of start; by Aug 1 yearly",
+     "status": "required",
+     "source_title": "NM PED, Home Schooling page (quoting § 22-1-2.1)",
+     "source_url": "https://web.ped.nm.gov/bureaus/options-for-parents-and-families/home-schooling/",
+     "quote": "submit a home school registration form made available by the department and posted on the department’s web site to notify the department within thirty days of the establishment of the home school",
+     "read": "2026-12-11",
+     "note": "Read on the live PED page 2026-12-11. The same sentence continues: and on or before August 1 of each subsequent year of operation. PED's page links online registration (\"Notify Here\", homeschool.ped.state.nm.us). PED's paper Notification of a Home School form (rev. 09/15/2026) says \"Use this form only if you are unable to register online\"; PED's 2026-27 guidance says paper forms are typed in by hand, so the child's 5-digit ID is delayed."
+    },
+    {
+     "topic": "subjects",
+     "rule": "A home school's program includes reading, language arts, mathematics, social studies and science.",
+     "value": "reading, language arts, mathematics, social studies, science",
+     "status": "required",
+     "source_title": "NM PED, Home Schooling page (quoting § 22-1-2(E))",
+     "source_url": "https://web.ped.nm.gov/bureaus/options-for-parents-and-families/home-schooling/",
+     "quote": "a home study program of instruction that provides a basic academic educational program, including reading, language arts, mathematics, social studies and science",
+     "read": "2026-12-08",
+     "note": "Official site blocked this network (403/refused) on 2026-12-08; text read from the Internet Archive snapshot of this exact official URL dated 2026-10-08."
+    },
+    {
+     "topic": "days_hours",
+     "rule": "The education department sets at least 1,140 instructional hours a year; the home school law itself names no hours.",
+     "value": "1,140 hours a year",
+     "status": "required",
+     "source_title": "New Mexico Public Education Department: Notification of a Home School (paper form)",
+     "source_url": "https://drive.google.com/file/d/1ioL2GIIKlIqqLhcA15zTPiXVR_wi3whO/view",
+     "quote": "Students shall attend school for a minimum of 1,140 instructional hours per year",
+     "read": "2026-12-29",
+     "note": ""
+    },
+    {
+     "topic": "assessment",
+     "rule": "Home school students do not have to take the yearly standardized tests.",
+     "value": "none",
+     "status": "none_in_law",
+     "source_title": "New Mexico Public Education Department: Legal requirements for home schooling (FAQ)",
+     "source_url": "https://drive.google.com/file/d/1B0XctU4laHKAqeQH4HnxKmEmXdaCag2V/view",
+     "quote": "In New Mexico, home school students are not required to participate in annual standardized testing.",
+     "read": "2026-12-29",
+     "note": ""
+    },
+    {
+     "topic": "records",
+     "rule": "The parent keeps records of student disease immunization or a waiver of that requirement.",
+     "value": "immunization records or waiver",
+     "status": "required",
+     "source_title": "NM PED, Home Schooling page (quoting § 22-1-2.1)",
+     "source_url": "https://web.ped.nm.gov/bureaus/options-for-parents-and-families/home-schooling/",
+     "quote": "maintain records of student disease immunization or a waiver of that requirement",
+     "read": "2026-12-08",
+     "note": "Official site blocked this network (403/refused) on 2026-12-08; text read from the Internet Archive snapshot of this exact official URL dated 2026-10-08. PED says other record keeping (hours, materials, portfolios) is encouraged but 'not a legal requirement'."
+    },
+    {
+     "topic": "teacher",
+     "rule": "Instruction is provided by a person with at least a high school diploma or its equivalent.",
+     "value": "high school diploma or equivalent",
+     "status": "required",
+     "source_title": "NM PED, Home Schooling page (quoting § 22-1-2.1)",
+     "source_url": "https://web.ped.nm.gov/bureaus/options-for-parents-and-families/home-schooling/",
+     "quote": "provide instruction by a person possessing at least a high school diploma or its equivalent",
+     "read": "2026-12-08",
+     "note": "Official site blocked this network (403/refused) on 2026-12-08; text read from the Internet Archive snapshot of this exact official URL dated 2026-10-08."
+    }
+   ]
+  }
+ ]
+}

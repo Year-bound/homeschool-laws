@@ -1,0 +1,178 @@
+{
+ "license": "CC BY 4.0",
+ "source": "Yearbound (https://yearbound.org/homeschool-laws-dataset)",
+ "updated": "2026-12-29",
+ "disclaimer": "Compiled from official sources. Not legal advice; check the linked source before you act.",
+ "state": "WA",
+ "name": "Washington",
+ "options": [
+  {
+   "id": "home-based",
+   "name": "Home-based instruction",
+   "legal_basis": "RCW 28A.225.010(4), 28A.200.010",
+   "rules": [
+    {
+     "topic": "notice",
+     "rule": "The parent files the declaration of intent with the superintendent of the resident school district by September 15 or within two weeks of the start of any public school quarter, trimester or semester; in practice each district names a home-based instruction contact who handles it.",
+     "value": "declaration by Sept 15, to the district (home-based instruction contact)",
+     "status": "required",
+     "source_title": "RCW 28A.200.010 Home-based instruction: duties of parents",
+     "source_url": "https://app.leg.wa.gov/RCW/default.aspx?cite=28A.200.010",
+     "quote": "file the statement by September 15th of the school year or within two weeks of the beginning of any public school quarter, trimester, or semester with the superintendent of the public school district within which the parent resides",
+     "read": "2026-12-11",
+     "note": "RCW 28A.200.010(1)(a) also says to \"File annually a signed declaration of intent\"; it may instead go to a nonresident district that accepts the transfer. In practice: OSPI keeps a \"Home-based Instruction School District Contact Information\" list (https://ospi.k12.wa.us/sites/default/files/2024-09/guidance-hbi-contact-information.pdf) and a sample declaration form (https://ospi.k12.wa.us/sites/default/files/2023-08/2.pdf); some districts take it online (Seattle Public Schools' online declaration form), others by email or mail. A district form may ask for more than the law does; check with your district."
+    },
+    {
+     "topic": "subjects",
+     "rule": "Home-based instruction includes the basic skills of occupational education, science, mathematics, language, social studies, history, health, reading, writing, spelling, and appreciation of art and music.",
+     "value": "occupational ed, science, math, language, social studies, history, health, reading, writing, spelling, art and music appreciation",
+     "status": "required",
+     "source_title": "RCW 28A.225.010 Attendance mandatory: exceptions",
+     "source_url": "https://app.leg.wa.gov/RCW/default.aspx?cite=28A.225.010",
+     "quote": "including a curriculum and instruction in the basic skills of occupational education, science, mathematics, language, social studies, history, health, reading, writing, spelling, and the development of an appreciation of art and music",
+     "read": "2026-12-08",
+     "note": ""
+    },
+    {
+     "topic": "days_hours",
+     "rule": "Instruction is provided for the same total yearly hours set for approved private schools.",
+     "value": "1,000 hours a year (450 in kindergarten)",
+     "status": "required",
+     "source_title": "Washington law: School ages and home-based instruction (RCW 28A.225.010)",
+     "source_url": "https://app.leg.wa.gov/RCW/default.aspx?cite=28A.225.010",
+     "quote": "provided for a number of hours equivalent to the total annual program hours per grade level established for approved private schools under RCW 28A.195.010 and 28A.195.040",
+     "read": "2026-12-29",
+     "note": ""
+    },
+    {
+     "topic": "days_hours",
+     "rule": "As currently set, an annual average total of 1,000 hours.",
+     "value": "1,000 hours",
+     "status": "required",
+     "source_title": "Washington Office of Superintendent of Public Instruction: Laws regulating home-based instruction, questions and answers (PDF)",
+     "source_url": "https://ospi.k12.wa.us/sites/default/files/2023-08/pinkbook.pdf",
+     "quote": "As currently established, an annual average total of 1,000 hours.",
+     "read": "2026-12-29",
+     "note": ""
+    },
+    {
+     "topic": "assessment",
+     "rule": "The parent ensures that each year the child either takes a State Board of Education approved standardized achievement test given by a qualified individual or gets a written annual assessment of academic progress from a certificated person working in education.",
+     "value": "annual test or assessment",
+     "status": "required",
+     "source_title": "RCW 28A.200.010 Home-based instruction: duties of parents",
+     "source_url": "https://app.leg.wa.gov/RCW/default.aspx?cite=28A.200.010",
+     "quote": "Ensure that a standardized achievement test approved by the state board of education is administered annually to the child by a qualified individual or that an annual assessment of the student's academic progress is written by a certificated person",
+     "read": "2026-12-08",
+     "note": ""
+    },
+    {
+     "topic": "records",
+     "rule": "The annual test or written assessment becomes part of the child's permanent records.",
+     "value": "test/assessment in permanent record",
+     "status": "required",
+     "source_title": "RCW 28A.200.010 Home-based instruction: duties of parents",
+     "source_url": "https://app.leg.wa.gov/RCW/default.aspx?cite=28A.200.010",
+     "quote": "The standardized test administered or the annual academic progress assessment written shall be made a part of the child's permanent records.",
+     "read": "2026-12-08",
+     "note": ""
+    },
+    {
+     "topic": "teacher",
+     "rule": "One way to qualify: the parent has earned 45 college-level quarter credit hours (or the semester equivalent) or has completed a course in home-based instruction at a postsecondary institution or vocational-technical institute.",
+     "value": "45 quarter credits or home-based instruction course (one of three routes)",
+     "status": "required",
+     "source_title": "RCW 28A.225.010 Attendance mandatory: exceptions",
+     "source_url": "https://app.leg.wa.gov/RCW/default.aspx?cite=28A.225.010",
+     "quote": "who has either earned forty-five college-level quarter credit hours or its equivalent in semester hours or has completed a course in home-based instruction at a postsecondary institution or a vocational-technical institute; or",
+     "read": "2026-12-08",
+     "note": "RCW 28A.225.010(4)(a) and (c) give the other two routes: supervision by a certificated person, or a parent deemed sufficiently qualified by the local superintendent."
+    }
+   ]
+  },
+  {
+   "id": "extension-program",
+   "name": "Approved private school extension program",
+   "legal_basis": "RCW 28A.195.010(4)",
+   "rules": [
+    {
+     "topic": "notice",
+     "rule": "A child in an approved private school's extension program needs no district declaration of intent.",
+     "value": "no district declaration (enroll in the school)",
+     "status": "none_in_law",
+     "source_title": "Washington Office of Superintendent of Public Instruction: Laws regulating home-based instruction, questions and answers (PDF)",
+     "source_url": "https://ospi.k12.wa.us/sites/default/files/2023-08/pinkbook.pdf",
+     "quote": "the parents are not subject to the requirements for home-based instruction specified in Chapter 28A.200 RCW.",
+     "read": "2026-12-29",
+     "note": ""
+    },
+    {
+     "topic": "subjects",
+     "rule": "The private school curriculum includes the basic skills the law lists.",
+     "value": "11 basic skills",
+     "status": "required",
+     "source_title": "Washington law: Private school hours, subjects and extension programs (RCW 28A.195.010)",
+     "source_url": "https://app.leg.wa.gov/RCW/default.aspx?cite=28A.195.010",
+     "quote": "basic skills of occupational education, science, mathematics, language, social studies, history, health, reading, writing, spelling",
+     "read": "2026-12-29",
+     "note": ""
+    },
+    {
+     "topic": "days_hours",
+     "rule": "One thousand hours a year for grades 1 to 12, 450 for kindergarten.",
+     "value": "1,000 hours (450 in kindergarten)",
+     "status": "required",
+     "source_title": "Washington State Board of Education: Private school standards (WAC 180-90-160)",
+     "source_url": "https://app.leg.wa.gov/WAC/default.aspx?cite=180-90-160",
+     "quote": "One thousand hours for students in grades one through 12.",
+     "read": "2026-12-29",
+     "note": ""
+    },
+    {
+     "topic": "days_hours",
+     "rule": "Four hundred fifty hours for students in kindergarten.",
+     "value": "450 hours in kindergarten",
+     "status": "required",
+     "source_title": "Washington State Board of Education: Private school standards (WAC 180-90-160)",
+     "source_url": "https://app.leg.wa.gov/WAC/default.aspx?cite=180-90-160",
+     "quote": "Four hundred fifty hours for students in kindergarten.",
+     "read": "2026-12-29",
+     "note": ""
+    },
+    {
+     "topic": "assessment",
+     "rule": "Each student's progress is evaluated by the certificated supervisor.",
+     "value": "evaluation by certificated supervisor",
+     "status": "required",
+     "source_title": "RCW 28A.195.010 Private schools: minimum requirements, extension programs",
+     "source_url": "https://app.leg.wa.gov/RCW/default.aspx?cite=28A.195.010",
+     "quote": "Each student's progress be evaluated by the certificated person",
+     "read": "2026-12-08",
+     "note": ""
+    },
+    {
+     "topic": "records",
+     "rule": "No official statement found",
+     "value": "",
+     "status": "not_found",
+     "source_title": "",
+     "source_url": "",
+     "quote": "",
+     "read": "",
+     "note": "Searched the state's law and official pages; no statement either way."
+    },
+    {
+     "topic": "teacher",
+     "rule": "The parent must be supervised by an approved private school employee certificated under chapter 28A.410 RCW.",
+     "value": "supervision by certificated private school employee",
+     "status": "required",
+     "source_title": "RCW 28A.195.010 Private schools: minimum requirements, extension programs",
+     "source_url": "https://app.leg.wa.gov/RCW/default.aspx?cite=28A.195.010",
+     "quote": "The parent, guardian, or custodian be under the supervision of an employee of the approved private school who is certificated under chapter 28A.410 RCW",
+     "read": "2026-12-08",
+     "note": ""
+    }
+   ]
+  }
+ ]
+}

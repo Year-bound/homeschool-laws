@@ -1,0 +1,94 @@
+{
+ "license": "CC BY 4.0",
+ "source": "Yearbound (https://yearbound.org/homeschool-laws-dataset)",
+ "updated": "2026-12-29",
+ "disclaimer": "Compiled from official sources. Not legal advice; check the linked source before you act.",
+ "state": "ME",
+ "name": "Maine",
+ "options": [
+  {
+   "id": "home-instruction",
+   "name": "Home instruction program",
+   "legal_basis": "20-A M.R.S. § 5001-A(3)(A)(1)(c-1), (3)(A)(4)",
+   "rules": [
+    {
+     "topic": "notice",
+     "rule": "The parent gives written notice of intent to provide home instruction to the local school officials and the commissioner at the same time, within 10 calendar days of the beginning of home instruction; in practice one filing with the superintendent's office covers both.",
+     "value": "within 10 calendar days of start; one filing (portal or paper to superintendent's office) covers both",
+     "status": "required",
+     "source_title": "20-A M.R.S. § 5001-A Compulsory attendance",
+     "source_url": "https://legislature.maine.gov/statutes/20-A/title20-Asec5001-A.html",
+     "quote": "shall provide a written notice of intent to provide home instruction simultaneously to the school officials of the administrative unit in which the student resides and to the commissioner within 10 calendar days of the beginning of home instruction.",
+     "read": "2026-12-11",
+     "note": "Law names both recipients. In practice Maine DOE says \"One submission serves as notification to both the Maine Department of Education and the resident superintendent, as required by law.\" Portal filings are \"received directly by the resident superintendent's office\"; paper goes \"to the resident superintendent's office only\" (DOE Home Instruction Requirements page, read 2026-12-11). DOE says to file within 10 days of withdrawal from school, or by September 1 if beginning in the fall."
+    },
+    {
+     "topic": "notice",
+     "rule": "In each later year, the parent files a letter of intent to continue with the local school officials and the commissioner on or before September 1, with a copy of an annual assessment enclosed.",
+     "value": "by Sep 1 yearly (later years)",
+     "status": "required",
+     "source_title": "20-A M.R.S. § 5001-A Compulsory attendance",
+     "source_url": "https://legislature.maine.gov/statutes/20-A/title20-Asec5001-A.html",
+     "quote": "On or before September 1st of each subsequent year of home instruction, the student's parent or guardian shall file a letter with the school officials of the administrative unit in which the student resides and the commissioner",
+     "read": "2026-12-11",
+     "note": "In practice Maine DOE says to \"File a new Notice of Intent with prior year assessment results attached by September 1\", through the Home Instruction Portal or on paper to the resident superintendent's office; one submission covers both recipients (DOE Home Instruction Requirements page, read 2026-12-11)."
+    },
+    {
+     "topic": "subjects",
+     "rule": "The notice includes an assurance of instruction in English and language arts, math, science, social studies, physical education, health education, library skills, fine arts, and Maine studies in at least one grade from 6 to 12.",
+     "value": "ELA, math, science, social studies, PE, health, library skills, fine arts, Maine studies",
+     "status": "required",
+     "source_title": "20-A M.R.S. § 5001-A Compulsory attendance",
+     "source_url": "https://legislature.maine.gov/statutes/20-A/title20-Asec5001-A.html",
+     "quote": "English and language arts, math, science, social studies, physical education, health education, library skills, fine arts and, in at least one grade from grade 6 to 12, Maine studies.",
+     "read": "2026-12-08",
+     "note": "Statute also requires the student to demonstrate computer proficiency at one grade level from 7 to 12."
+    },
+    {
+     "topic": "days_hours",
+     "rule": "The notice includes an assurance that the program will provide at least 175 days of instruction annually.",
+     "value": "175 days",
+     "status": "required",
+     "source_title": "20-A M.R.S. § 5001-A Compulsory attendance",
+     "source_url": "https://legislature.maine.gov/statutes/20-A/title20-Asec5001-A.html",
+     "quote": "A statement of assurance that indicates the home instruction program will provide at least 175 days annually of instruction",
+     "read": "2026-12-08",
+     "note": ""
+    },
+    {
+     "topic": "assessment",
+     "rule": "Each later year, the parent encloses a copy of one of the statute's listed forms of annual assessment of academic progress when filing the yearly continuation letter.",
+     "value": "annual assessment, filed yearly",
+     "status": "required",
+     "source_title": "20-A M.R.S. § 5001-A Compulsory attendance",
+     "source_url": "https://legislature.maine.gov/statutes/20-A/title20-Asec5001-A.html",
+     "quote": "enclose a copy of one of the following forms of annual assessment of the student's academic progress",
+     "read": "2026-12-08",
+     "note": "Five forms: standardized test, local test, review by a Maine-certified teacher, portfolio review by a support group with a certified teacher or administrator, or local advisory board review."
+    },
+    {
+     "topic": "records",
+     "rule": "The parent keeps copies of the information filed until the home instruction program ends and makes them available to the commissioner on request.",
+     "value": "copies of filings, until program ends",
+     "status": "required",
+     "source_title": "20-A M.R.S. § 5001-A Compulsory attendance",
+     "source_url": "https://legislature.maine.gov/statutes/20-A/title20-Asec5001-A.html",
+     "quote": "Copies of the information filed under this subparagraph must be maintained by the student's parent or guardian until the home instruction program concludes. The records must be made available to the commissioner upon request.",
+     "read": "2026-12-08",
+     "note": ""
+    },
+    {
+     "topic": "teacher",
+     "rule": "No official statement found",
+     "value": "",
+     "status": "not_found",
+     "source_title": "",
+     "source_url": "",
+     "quote": "",
+     "read": "",
+     "note": "Searched the state's law and official pages; no statement either way."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,83 @@
+{
+ "license": "CC BY 4.0",
+ "source": "Yearbound (https://yearbound.org/homeschool-laws-dataset)",
+ "updated": "2026-12-29",
+ "disclaimer": "Compiled from official sources. Not legal advice; check the linked source before you act.",
+ "state": "ND",
+ "name": "North Dakota",
+ "options": [
+  {
+   "id": "home-education",
+   "name": "Home education",
+   "legal_basis": "NDCC ch. 15.1-23",
+   "rules": [
+    {
+     "topic": "notice",
+     "rule": "The parent files a statement of intent with the superintendent of the school district of residence (or county superintendent) at least 5 days before starting or within 14 days of moving in, and once each year after.",
+     "value": "5 days before start / 14 days after move-in; yearly",
+     "status": "required",
+     "source_title": "NDCC ch. 15.1-23 Home Education (ND Legislative Branch PDF)",
+     "source_url": "https://ndlegis.gov/cencode/t15-1c23.pdf",
+     "quote": "At least five days before beginning home education or within fourteen days of establishing a child's residence in a school district, and once each year thereafter, a parent intending to supervise or supervising home education shall file a statement",
+     "read": "2026-12-11",
+     "note": "Filed with the district superintendent, or the county superintendent if the district employs none; includes proof of identity and the child's immunization record (15.1-23-02). Under NDCC 23-07-17.1 (https://ndlegis.gov/cencode/t23c07.pdf), which names children \"supervised through home-based instruction\", the parent may instead submit \"a certificate from a licensed physician\" that immunization would endanger the child's life or health, or a certificate signed by the parent \"whose religious, philosophical, or moral beliefs are opposed to such immunization\"; form SFN 16909 points to that section. In practice, larger districts take the statement through a home education office or an online form (Bismarck Public Schools' Home Education page; West Fargo Public Schools' Home Education page, which sets its own dates, such as September 10). Those dates are district practice, not law; check with your district."
+    },
+    {
+     "topic": "subjects",
+     "rule": "The parent includes instruction in the subjects the law requires to be taught to public school students; for elementary and middle school, NDCC 15.1-21-01 lists them.",
+     "value": "public-school required subjects; grades K-8: English language arts, mathematics, social studies, science (including agriculture), physical education, health, computer science (including cybersecurity)",
+     "status": "required",
+     "source_title": "NDCC ch. 15.1-23 Home Education (ND Legislative Branch PDF)",
+     "source_url": "https://ndlegis.gov/cencode/t15-1c23.pdf",
+     "quote": "A parent supervising home education shall include instruction in those subjects required by law to be taught to public school students.",
+     "read": "2026-12-11",
+     "note": "NDCC 15.1-21-01 (https://ndlegis.gov/cencode/t15-1c21.pdf, read 2026-12-11) lists: \"English language arts, including reading, composition, creative writing, English grammar, and spelling\"; \"Mathematics\"; \"Social studies\" (including the United States Constitution, United States history, geography, government, and North Dakota studies in the fourth and eighth grades); \"Science, including agriculture\"; \"Physical education\"; \"Health\"; and \"Computer science, including cybersecurity.\" High school units are in 15.1-21-02."
+    },
+    {
+     "topic": "days_hours",
+     "rule": "Instruction lasts at least 4 hours a day for at least 175 days a year.",
+     "value": "4 hours/day, 175 days/year",
+     "status": "required",
+     "source_title": "NDCC ch. 15.1-23 Home Education (ND Legislative Branch PDF)",
+     "source_url": "https://ndlegis.gov/cencode/t15-1c23.pdf",
+     "quote": "The instruction must have a duration of at least four hours each day for a minimum of one hundred seventy-five days each year.",
+     "read": "2026-12-08",
+     "note": ""
+    },
+    {
+     "topic": "assessment",
+     "rule": "In grades 4, 6, 8 and 10 the child takes the district standardized achievement test, or a nationally normed standardized achievement test.",
+     "value": "grades 4, 6, 8, 10",
+     "status": "required",
+     "source_title": "NDCC ch. 15.1-23 Home Education (ND Legislative Branch PDF)",
+     "source_url": "https://ndlegis.gov/cencode/t15-1c23.pdf",
+     "quote": "While in grades four, six, eight, and ten, each child receiving home education shall take: (1) A standardized achievement test used by the school district in which the child resides; or (2) A nationally normed standardized achievement test",
+     "read": "2026-12-11",
+     "note": "Results are filed with the district superintendent (15.1-23-11). Exempt if the parent files a philosophical, moral or religious objection, or is ESPB-licensed/approved, holds a bachelor's degree, or passed a national teacher exam (15.1-23-09(2)). Below 30th percentile triggers assessment and possible remediation plan. Cost (15.1-23-10): the district pays for its own test and for giving it. For a nationally normed test the district doesn't use, the parent pays for the test; the parent also pays to administer it if the parent picks the administrator, but the district pays to administer it if, at the parent's request, the district gives the test."
+    },
+    {
+     "topic": "records",
+     "rule": "The parent keeps an annual record of courses taken and the child's academic progress assessments, including any standardized test results.",
+     "value": "annual record of courses and assessments",
+     "status": "required",
+     "source_title": "NDCC ch. 15.1-23 Home Education (ND Legislative Branch PDF)",
+     "source_url": "https://ndlegis.gov/cencode/t15-1c23.pdf",
+     "quote": "A parent supervising home education shall maintain an annual record of courses taken by the child and the child's academic progress assessments, including any standardized achievement test results.",
+     "read": "2026-12-08",
+     "note": ""
+    },
+    {
+     "topic": "teacher",
+     "rule": "The parent may supervise home education if the parent holds a high school diploma or GED, or meets the monitoring requirements of 15.1-23-06.",
+     "value": "high school diploma or GED, else monitored",
+     "status": "required",
+     "source_title": "NDCC ch. 15.1-23 Home Education (ND Legislative Branch PDF)",
+     "source_url": "https://ndlegis.gov/cencode/t15-1c23.pdf",
+     "quote": "A parent may supervise home education if the parent: 1. Holds a high school diploma or a general educational development diploma; or 2. Meets the requirements of section 15.1-23-06.",
+     "read": "2026-12-08",
+     "note": "A parent without a diploma/GED is monitored by a licensed or approved teacher for the first two years (15.1-23-06, -07)."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,94 @@
+{
+ "license": "CC BY 4.0",
+ "source": "Yearbound (https://yearbound.org/homeschool-laws-dataset)",
+ "updated": "2026-12-29",
+ "disclaimer": "Compiled from official sources. Not legal advice; check the linked source before you act.",
+ "state": "KY",
+ "name": "Kentucky",
+ "options": [
+  {
+   "id": "homeschool",
+   "name": "Homeschool",
+   "legal_basis": "KRS 159.030(1)(b)",
+   "rules": [
+    {
+     "topic": "notice",
+     "rule": "The family tells the local board of education of its intent to homeschool within the first two weeks of each school year, or within two weeks of leaving public school.",
+     "value": "yearly, within 2 weeks of the start of school",
+     "status": "required",
+     "source_title": "Kentucky Department of Education: Homeschool information packet (December 2026)",
+     "source_url": "https://www.education.ky.gov/federal/Documents/Kentucky%20Homeschool%20Information%20Packet.pdf",
+     "quote": "of your intent to homeschool within the first two weeks of the beginning of the school year or within two weeks of withdrawal from the public school.",
+     "read": "2026-12-29",
+     "note": ""
+    },
+    {
+     "topic": "subjects",
+     "rule": "No official statement found",
+     "value": "",
+     "status": "not_found",
+     "source_title": "",
+     "source_url": "",
+     "quote": "",
+     "read": "",
+     "note": "Searched the state's law and official pages; no statement either way."
+    },
+    {
+     "topic": "days_hours",
+     "rule": "No minimum school term for homeschools that are not state certified; the department recommends 170 days and 1,062 hours.",
+     "value": "none required (170 days recommended)",
+     "status": "none_in_law",
+     "source_title": "Kentucky Department of Education: Homeschool information packet (December 2026)",
+     "source_url": "https://www.education.ky.gov/federal/Documents/Kentucky%20Homeschool%20Information%20Packet.pdf",
+     "quote": "While there is not a minimum school term required for non-certified homeschools, the KDE recommends that all homeschools meet the day and hour of instruction minimums outlined above.",
+     "read": "2026-12-29",
+     "note": ""
+    },
+    {
+     "topic": "assessment",
+     "rule": "No official statement found",
+     "value": "",
+     "status": "not_found",
+     "source_title": "",
+     "source_url": "",
+     "quote": "",
+     "read": "",
+     "note": "Searched the state's law and official pages; no statement either way."
+    },
+    {
+     "topic": "records",
+     "rule": "The homeschool keeps attendance records and scholarship reports listing courses completed and grades.",
+     "value": "attendance and scholarship reports",
+     "status": "required",
+     "source_title": "Kentucky Department of Education: Homeschool information packet (December 2026)",
+     "source_url": "https://www.education.ky.gov/federal/Documents/Kentucky%20Homeschool%20Information%20Packet.pdf",
+     "quote": "Homeschools are required to maintain attendance records to demonstrate a bona fide school is in operation.",
+     "read": "2026-12-29",
+     "note": ""
+    },
+    {
+     "topic": "records",
+     "rule": "Scholarship reports document the courses the student completed and the grades awarded.",
+     "value": "courses and grades",
+     "status": "required",
+     "source_title": "Kentucky Department of Education: Homeschool information packet (December 2026)",
+     "source_url": "https://www.education.ky.gov/federal/Documents/Kentucky%20Homeschool%20Information%20Packet.pdf",
+     "quote": "In addition to attendance records, homeschools must keep scholarship reports for students in attendance. These reports should document the courses the student completed and the grade he/she was awarded.",
+     "read": "2026-12-29",
+     "note": ""
+    },
+    {
+     "topic": "teacher",
+     "rule": "No official statement found",
+     "value": "",
+     "status": "not_found",
+     "source_title": "",
+     "source_url": "",
+     "quote": "",
+     "read": "",
+     "note": "Searched the state's law and official pages; no statement either way."
+    }
+   ]
+  }
+ ]
+}

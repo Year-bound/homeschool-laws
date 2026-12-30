@@ -1,0 +1,240 @@
+{
+ "license": "CC BY 4.0",
+ "source": "Yearbound (https://yearbound.org/homeschool-laws-dataset)",
+ "updated": "2026-12-29",
+ "disclaimer": "Compiled from official sources. Not legal advice; check the linked source before you act.",
+ "state": "CO",
+ "name": "Colorado",
+ "options": [
+  {
+   "id": "home-based",
+   "name": "Home-based educational program",
+   "legal_basis": "C.R.S. § 22-33-104.5",
+   "rules": [
+    {
+     "topic": "notice",
+     "rule": "The parent sends the school district written notice of the home-based program 14 days before it begins, and every year after.",
+     "value": "14 days before starting, then every year",
+     "status": "required",
+     "source_title": "Colorado law: School attendance and exemptions (C.R.S. § 22-33-104, in the 2026 Title 22 PDF)",
+     "source_url": "https://olls.info/crs/crs2026-title-22.pdf",
+     "quote": "shall provide written notification of the establishment of said program to a school district within the state fourteen days prior to the establishment of said program",
+     "read": "2026-12-29",
+     "note": ""
+    },
+    {
+     "topic": "subjects",
+     "rule": "The program includes reading, writing and speaking, mathematics, history, civics, literature, science and the Constitution of the United States.",
+     "value": "reading, writing, speaking, math, history, civics, literature, science, Constitution",
+     "status": "required",
+     "source_title": "Colorado law: School attendance and exemptions (C.R.S. § 22-33-104, in the 2026 Title 22 PDF)",
+     "source_url": "https://olls.info/crs/crs2026-title-22.pdf",
+     "quote": "shall include, but need not be limited to, communication skills of reading, writing, and speaking, mathematics, history, civics, literature, science, and regular courses of instruction in the constitution of the United States",
+     "read": "2026-12-29",
+     "note": ""
+    },
+    {
+     "topic": "days_hours",
+     "rule": "At least 172 days of instruction a year, averaging four instructional contact hours a day.",
+     "value": "172 days, 4 h average",
+     "status": "required",
+     "source_title": "Colorado law: School attendance and exemptions (C.R.S. § 22-33-104, in the 2026 Title 22 PDF)",
+     "source_url": "https://olls.info/crs/crs2026-title-22.pdf",
+     "quote": "A nonpublic home-based educational program shall include no less than one hundred seventy-two days of instruction, averaging four instructional contact hours per day.",
+     "read": "2026-12-29",
+     "note": ""
+    },
+    {
+     "topic": "assessment",
+     "rule": "In grades 3, 5, 7, 9 and 11 the child takes a nationally standardized achievement test or is evaluated by a qualified person.",
+     "value": "grades 3, 5, 7, 9, 11",
+     "status": "required",
+     "source_title": "Colorado law: School attendance and exemptions (C.R.S. § 22-33-104, in the 2026 Title 22 PDF)",
+     "source_url": "https://olls.info/crs/crs2026-title-22.pdf",
+     "quote": "Each child participating in a nonpublic home-based educational program shall be evaluated when such child reaches grades three, five, seven, nine, and eleven.",
+     "read": "2026-12-29",
+     "note": ""
+    },
+    {
+     "topic": "assessment",
+     "rule": "The family chooses a nationally standardized achievement test or an evaluation by a qualified person.",
+     "value": "test or evaluation",
+     "status": "required",
+     "source_title": "Colorado law: School attendance and exemptions (C.R.S. § 22-33-104, in the 2026 Title 22 PDF)",
+     "source_url": "https://olls.info/crs/crs2026-title-22.pdf",
+     "quote": "Each child shall be given a nationally standardized achievement test to evaluate the child's academic progress, or a qualified person shall evaluate the child's academic progress.",
+     "read": "2026-12-29",
+     "note": ""
+    },
+    {
+     "topic": "records",
+     "rule": "The parent keeps attendance data, test and evaluation results and immunization records.",
+     "value": "attendance, test results, immunization",
+     "status": "required",
+     "source_title": "Colorado law: School attendance and exemptions (C.R.S. § 22-33-104, in the 2026 Title 22 PDF)",
+     "source_url": "https://olls.info/crs/crs2026-title-22.pdf",
+     "quote": "The records shall include, but need not be limited to, attendance data, test and evaluation results, and immunization records",
+     "read": "2026-12-29",
+     "note": ""
+    },
+    {
+     "topic": "teacher",
+     "rule": "Instruction is given by the child's parent or an adult relative the parent designates.",
+     "value": "parent or designated adult relative",
+     "status": "required",
+     "source_title": "Colorado law: School attendance and exemptions (C.R.S. § 22-33-104, in the 2026 Title 22 PDF)",
+     "source_url": "https://olls.info/crs/crs2026-title-22.pdf",
+     "quote": "which is provided by the child's parent or by an adult relative of the child designated by the parent, and which is not under the supervision and control of a school district",
+     "read": "2026-12-29",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "independent-school",
+   "name": "Independent or parochial school enrollment",
+   "legal_basis": "C.R.S. § 22-33-104(2)(b)",
+   "rules": [
+    {
+     "topic": "notice",
+     "rule": "No district notice: the law asks only for enrollment in the independent or parochial school.",
+     "value": "none to the district (enroll in the school)",
+     "status": "none_in_law",
+     "source_title": "Colorado law: School attendance and exemptions (C.R.S. § 22-33-104, in the 2026 Title 22 PDF)",
+     "source_url": "https://olls.info/crs/crs2026-title-22.pdf",
+     "quote": "Exemption of subsection (2) requires only enrollment, not attendance, at independent or parochial school.",
+     "read": "2026-12-29",
+     "note": ""
+    },
+    {
+     "topic": "subjects",
+     "rule": "The school's program includes reading, writing and speaking, mathematics, history, civics, literature and science.",
+     "value": "reading, writing, speaking, math, history, civics, literature, science, Constitution",
+     "status": "required",
+     "source_title": "Colorado law: School attendance and exemptions (C.R.S. § 22-33-104, in the 2026 Title 22 PDF)",
+     "source_url": "https://olls.info/crs/crs2026-title-22.pdf",
+     "quote": "Such program shall include, but not be limited to, communication skills of reading, writing, and speaking, mathematics, history, civics, literature, and science.",
+     "read": "2026-12-29",
+     "note": ""
+    },
+    {
+     "topic": "days_hours",
+     "rule": "The child is enrolled for at least 172 days a year in an independent or parochial school.",
+     "value": "172 days",
+     "status": "required",
+     "source_title": "Colorado law: School attendance and exemptions (C.R.S. § 22-33-104, in the 2026 Title 22 PDF)",
+     "source_url": "https://olls.info/crs/crs2026-title-22.pdf",
+     "quote": "Who is enrolled for a minimum of one hundred seventy-two days in an independent or parochial school which provides a basic academic education.",
+     "read": "2026-12-29",
+     "note": ""
+    },
+    {
+     "topic": "assessment",
+     "rule": "No official statement found",
+     "value": "",
+     "status": "not_found",
+     "source_title": "",
+     "source_url": "",
+     "quote": "",
+     "read": "",
+     "note": "Searched the state's law and official pages; no statement either way."
+    },
+    {
+     "topic": "records",
+     "rule": "No official statement found",
+     "value": "",
+     "status": "not_found",
+     "source_title": "",
+     "source_url": "",
+     "quote": "",
+     "read": "",
+     "note": "Searched the state's law and official pages; no statement either way."
+    },
+    {
+     "topic": "teacher",
+     "rule": "No official statement found",
+     "value": "",
+     "status": "not_found",
+     "source_title": "",
+     "source_url": "",
+     "quote": "",
+     "read": "",
+     "note": "Searched the state's law and official pages; no statement either way."
+    }
+   ]
+  },
+  {
+   "id": "licensed-teacher",
+   "name": "Teaching by a licensed teacher",
+   "legal_basis": "C.R.S. § 22-33-104(2)(i)(I)",
+   "rules": [
+    {
+     "topic": "notice",
+     "rule": "No official statement found",
+     "value": "",
+     "status": "not_found",
+     "source_title": "",
+     "source_url": "",
+     "quote": "",
+     "read": "",
+     "note": "Searched the state's law and official pages; no statement either way."
+    },
+    {
+     "topic": "subjects",
+     "rule": "No official statement found",
+     "value": "",
+     "status": "not_found",
+     "source_title": "",
+     "source_url": "",
+     "quote": "",
+     "read": "",
+     "note": "Searched the state's law and official pages; no statement either way."
+    },
+    {
+     "topic": "days_hours",
+     "rule": "No official statement found",
+     "value": "",
+     "status": "not_found",
+     "source_title": "",
+     "source_url": "",
+     "quote": "",
+     "read": "",
+     "note": "Searched the state's law and official pages; no statement either way."
+    },
+    {
+     "topic": "assessment",
+     "rule": "No official statement found",
+     "value": "",
+     "status": "not_found",
+     "source_title": "",
+     "source_url": "",
+     "quote": "",
+     "read": "",
+     "note": "Searched the state's law and official pages; no statement either way."
+    },
+    {
+     "topic": "records",
+     "rule": "No official statement found",
+     "value": "",
+     "status": "not_found",
+     "source_title": "",
+     "source_url": "",
+     "quote": "",
+     "read": "",
+     "note": "Searched the state's law and official pages; no statement either way."
+    },
+    {
+     "topic": "teacher",
+     "rule": "The child is taught at home by a teacher who holds a Colorado teaching license.",
+     "value": "Colorado teacher license",
+     "status": "required",
+     "source_title": "Colorado law: School attendance and exemptions (C.R.S. § 22-33-104, in the 2026 Title 22 PDF)",
+     "source_url": "https://olls.info/crs/crs2026-title-22.pdf",
+     "quote": "Who is being instructed at home: (I) By a teacher licensed pursuant to article 60.5 or 61 of this title; or",
+     "read": "2026-12-29",
+     "note": ""
+    }
+   ]
+  }
+ ]
+}

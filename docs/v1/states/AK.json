@@ -1,0 +1,302 @@
+{
+ "license": "CC BY 4.0",
+ "source": "Yearbound (https://yearbound.org/homeschool-laws-dataset)",
+ "updated": "2026-12-29",
+ "disclaimer": "Compiled from official sources. Not legal advice; check the linked source before you act.",
+ "state": "AK",
+ "name": "Alaska",
+ "options": [
+  {
+   "id": "home-school",
+   "name": "Home school by parent or guardian",
+   "legal_basis": "AS 14.30.010(b)(12)",
+   "rules": [
+    {
+     "topic": "notice",
+     "rule": "A parent homeschool files nothing with the state or district.",
+     "value": "none",
+     "status": "none_in_law",
+     "source_title": "Alaska DEED, Guide for Establishing an Exempt, Religious or Other Private School (form 05-01-019)",
+     "source_url": "https://education.alaska.gov/forms/05-01-019.docx",
+     "quote": "Home schooling in Alaska no longer requires paper work.",
+     "read": "2026-12-11",
+     "note": "AS 14.30.010(b)(12) exempts a child \"being educated in the child's home by a parent or legal guardian\" and sets no filing. If the child is enrolled in a public school, tell the school the child is leaving. (Guide read from the Internet Archive copy of 2026-03-24; the live site refused our connection.)"
+    },
+    {
+     "topic": "subjects",
+     "rule": "No official statement found",
+     "value": "",
+     "status": "not_found",
+     "source_title": "",
+     "source_url": "",
+     "quote": "",
+     "read": "",
+     "note": "Searched the state's law and official pages; no statement either way."
+    },
+    {
+     "topic": "days_hours",
+     "rule": "No official statement found",
+     "value": "",
+     "status": "not_found",
+     "source_title": "",
+     "source_url": "",
+     "quote": "",
+     "read": "",
+     "note": "Searched the state's law and official pages; no statement either way."
+    },
+    {
+     "topic": "assessment",
+     "rule": "No official statement found",
+     "value": "",
+     "status": "not_found",
+     "source_title": "",
+     "source_url": "",
+     "quote": "",
+     "read": "",
+     "note": "Searched the state's law and official pages; no statement either way."
+    },
+    {
+     "topic": "records",
+     "rule": "No official statement found",
+     "value": "",
+     "status": "not_found",
+     "source_title": "",
+     "source_url": "",
+     "quote": "",
+     "read": "",
+     "note": "Searched the state's law and official pages; no statement either way."
+    },
+    {
+     "topic": "teacher",
+     "rule": "No official statement found",
+     "value": "",
+     "status": "not_found",
+     "source_title": "",
+     "source_url": "",
+     "quote": "",
+     "read": "",
+     "note": "Searched the state's law and official pages; no statement either way."
+    }
+   ]
+  },
+  {
+   "id": "exempt-private-school",
+   "name": "Exempt religious or other private school",
+   "legal_basis": "AS 14.30.010(b)(1)(C); AS 14.45.100-14.45.130",
+   "rules": [
+    {
+     "topic": "notice",
+     "rule": "The parent files an annual notice of enrollment for the child with the local public school superintendent on a form provided by the department.",
+     "value": "annual notice of enrollment to local superintendent",
+     "status": "required",
+     "source_title": "AS 14.45.110 Requirements of exempt schools",
+     "source_url": "https://www.akleg.gov/basis/statutes.asp#14.45.110",
+     "quote": "shall file an annual notice of enrollment in the school for the child with the local public school superintendent for the area in which the child resides on a form provided by the department.",
+     "read": "2026-12-08",
+     "note": "Statute sets no filing date. The form is signed by the parent and the school's chief administrative officer (AS 14.45.110(a)). DEED's Guide for Establishing an Exempt, Religious or Other Private School (https://education.alaska.gov/forms/05-01-019.docx) says the school's own packet goes to DEED (\"The deadline for submission of a complete packet to DEED is October 15.\"), while the parent's enrollment form is \"to be filed only with the local school district superintendent.\" The November 15 date in that guide is for immunization records sent to the state health department, not a DEED deadline. The same guide says: \"If all of the students in your school are members of your immediate family, then you are home schooling.\" (Guide read from the Internet Archive copy of 2026-03-24; the live site refused our connection.) Most families learning at home use the parent homeschool or a public correspondence program; DEED's correspondence school report (January 2025, https://www.akleg.gov/basis/get_documents.asp?docid=2644) counts 22,959 correspondence students."
+    },
+    {
+     "topic": "subjects",
+     "rule": "No official statement found",
+     "value": "",
+     "status": "not_found",
+     "source_title": "",
+     "source_url": "",
+     "quote": "",
+     "read": "",
+     "note": "Searched the state's law and official pages; no statement either way."
+    },
+    {
+     "topic": "days_hours",
+     "rule": "The school operates on a regular schedule for at least 180 days of the year, excluding reasonable holidays and vacations.",
+     "value": "180 days",
+     "status": "required",
+     "source_title": "AS 14.45.110 Requirements of exempt schools",
+     "source_url": "https://www.akleg.gov/basis/statutes.asp#14.45.110",
+     "quote": "shall operate on a regular schedule, excluding reasonable holidays and vacations, during at least 180 days of the year",
+     "read": "2026-12-08",
+     "note": ""
+    },
+    {
+     "topic": "assessment",
+     "rule": "The school gives a nationally standardized test, chosen by its chief administrative officer, to all students in grades 4, 6 and 8 at least once each school year.",
+     "value": "standardized test, grades 4, 6, 8",
+     "status": "required",
+     "source_title": "AS 14.45.120 Standardized testing requirements",
+     "source_url": "https://www.akleg.gov/basis/statutes.asp#14.45.120",
+     "quote": "shall administer a nationally standardized test selected by the chief administrative officer of the school to all students enrolled in grades four, six, and eight at least once each school year.",
+     "read": "2026-12-08",
+     "note": "Test must measure English grammar, reading, spelling and mathematics; the school keeps results and makes composite results available to the department yearly (AS 14.45.120(b)-(c))."
+    },
+    {
+     "topic": "records",
+     "rule": "The school keeps monthly attendance records for each enrolled student.",
+     "value": "monthly attendance records",
+     "status": "required",
+     "source_title": "AS 14.45.110 Requirements of exempt schools",
+     "source_url": "https://www.akleg.gov/basis/statutes.asp#14.45.110",
+     "quote": "shall maintain monthly attendance records for each student enrolled in the school",
+     "read": "2026-12-08",
+     "note": "AS 14.45.130(a) also requires permanent records of immunizations, physical examinations, standardized testing, academic achievement, courses taken and Alaska performance scholarship eligibility."
+    },
+    {
+     "topic": "teacher",
+     "rule": "No official statement found",
+     "value": "",
+     "status": "not_found",
+     "source_title": "",
+     "source_url": "",
+     "quote": "",
+     "read": "",
+     "note": "Searched the state's law and official pages; no statement either way."
+    }
+   ]
+  },
+  {
+   "id": "correspondence",
+   "name": "State-approved correspondence program",
+   "legal_basis": "AS 14.30.010(b)(10)(B)",
+   "rules": [
+    {
+     "topic": "notice",
+     "rule": "No official statement found",
+     "value": "",
+     "status": "not_found",
+     "source_title": "",
+     "source_url": "",
+     "quote": "",
+     "read": "",
+     "note": "Searched the state's law and official pages; no statement either way."
+    },
+    {
+     "topic": "subjects",
+     "rule": "No official statement found",
+     "value": "",
+     "status": "not_found",
+     "source_title": "",
+     "source_url": "",
+     "quote": "",
+     "read": "",
+     "note": "Searched the state's law and official pages; no statement either way."
+    },
+    {
+     "topic": "days_hours",
+     "rule": "No official statement found",
+     "value": "",
+     "status": "not_found",
+     "source_title": "",
+     "source_url": "",
+     "quote": "",
+     "read": "",
+     "note": "Searched the state's law and official pages; no statement either way."
+    },
+    {
+     "topic": "assessment",
+     "rule": "No official statement found",
+     "value": "",
+     "status": "not_found",
+     "source_title": "",
+     "source_url": "",
+     "quote": "",
+     "read": "",
+     "note": "Searched the state's law and official pages; no statement either way."
+    },
+    {
+     "topic": "records",
+     "rule": "No official statement found",
+     "value": "",
+     "status": "not_found",
+     "source_title": "",
+     "source_url": "",
+     "quote": "",
+     "read": "",
+     "note": "Searched the state's law and official pages; no statement either way."
+    },
+    {
+     "topic": "teacher",
+     "rule": "No official statement found",
+     "value": "",
+     "status": "not_found",
+     "source_title": "",
+     "source_url": "",
+     "quote": "",
+     "read": "",
+     "note": "Searched the state's law and official pages; no statement either way."
+    }
+   ]
+  },
+  {
+   "id": "certificated-teacher",
+   "name": "Private school with certificated teachers or certificated tutor",
+   "legal_basis": "AS 14.30.010(b)(1)(A)-(B)",
+   "rules": [
+    {
+     "topic": "notice",
+     "rule": "No official statement found",
+     "value": "",
+     "status": "not_found",
+     "source_title": "",
+     "source_url": "",
+     "quote": "",
+     "read": "",
+     "note": "Searched the state's law and official pages; no statement either way."
+    },
+    {
+     "topic": "subjects",
+     "rule": "No official statement found",
+     "value": "",
+     "status": "not_found",
+     "source_title": "",
+     "source_url": "",
+     "quote": "",
+     "read": "",
+     "note": "Searched the state's law and official pages; no statement either way."
+    },
+    {
+     "topic": "days_hours",
+     "rule": "No official statement found",
+     "value": "",
+     "status": "not_found",
+     "source_title": "",
+     "source_url": "",
+     "quote": "",
+     "read": "",
+     "note": "Searched the state's law and official pages; no statement either way."
+    },
+    {
+     "topic": "assessment",
+     "rule": "No official statement found",
+     "value": "",
+     "status": "not_found",
+     "source_title": "",
+     "source_url": "",
+     "quote": "",
+     "read": "",
+     "note": "Searched the state's law and official pages; no statement either way."
+    },
+    {
+     "topic": "records",
+     "rule": "No official statement found",
+     "value": "",
+     "status": "not_found",
+     "source_title": "",
+     "source_url": "",
+     "quote": "",
+     "read": "",
+     "note": "Searched the state's law and official pages; no statement either way."
+    },
+    {
+     "topic": "teacher",
+     "rule": "The child attends a private school whose teachers are certificated under AS 14.20.020, or is tutored by personnel certificated under AS 14.20.020.",
+     "value": "Alaska teacher certificate",
+     "status": "required",
+     "source_title": "AS 14.30.010 When attendance compulsory",
+     "source_url": "https://www.akleg.gov/basis/statutes.asp#14.30.010",
+     "quote": "attendance at a private school in which the teachers are certificated according to AS 14.20.020 ; (B) tutoring by personnel certificated according to AS 14.20.020",
+     "read": "2026-12-08",
+     "note": "The statute also requires an academic education comparable to that offered by the public schools in the area."
+    }
+   ]
+  }
+ ]
+}

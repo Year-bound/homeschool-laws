@@ -1,0 +1,83 @@
+{
+ "license": "CC BY 4.0",
+ "source": "Yearbound (https://yearbound.org/homeschool-laws-dataset)",
+ "updated": "2026-12-29",
+ "disclaimer": "Compiled from official sources. Not legal advice; check the linked source before you act.",
+ "state": "AR",
+ "name": "Arkansas",
+ "options": [
+  {
+   "id": "home-school",
+   "name": "Home school",
+   "legal_basis": "Ark. Code §§ 6-15-501 to -509; 6 CAR Part 33",
+   "rules": [
+    {
+     "topic": "notice",
+     "rule": "The parent files a notice of intent with the superintendent of the resident school district by August 15 each year, or five school days before withdrawing a student during the school year; DESE's online portal is the preferred way to file.",
+     "value": "by Aug 15 yearly, to district superintendent (online portal preferred, or paper); 5 school days before mid-year withdrawal",
+     "status": "required",
+     "source_title": "6 CAR Part 33, Rules Governing Home Schools (DESE, 03/25/2026)",
+     "source_url": "https://dese.ade.arkansas.gov/Files/Home_Schools_6CARpt.33_Legal.pdf",
+     "quote": "must be submitted by August 15 or, subject to the provisions of 6 CAR § 33-103(c) – (f), five (5) school days prior to withdrawing the student during the school year.",
+     "read": "2026-12-11",
+     "note": "Filed with the superintendent of the resident school district (6 CAR § 33-104(a)); notice is given at the beginning of each school year (§ 33-103(a)(2)). In practice: DESE's NOI page says \"Parents may complete the NOI form online or on paper, as outlined below:\"; the 2026-27 NOI form calls the online system (noihs.ade.arkansas.gov, with a parent account) the \"preferred method\", and the notice goes to the district. For help with a paper form, the form says to contact the superintendent's office and \"ask to speak with the home school coordinator.\" Five-day wait: the superintendent or school board can waive it. DESE memo COM-25-076 (June 3, 2025, https://adecm.ade.arkansas.gov/ViewApprovedMemo.aspx?Id=5745): \"When submitting an NOI, parents will now be allowed to check a box and request the five-day wait period to be waived.\" and \"The child must be in attendance during the five (5) school day waiting period (ACA 6-15-201).\" The same memo lists reasons a student is ineligible for home school, including \"If a registered sex offender resides in the home.\" (Ark. Code § 6-15-508, cited by DESE; code text not read) and \"Open FINS/Truancy cases.\""
+    },
+    {
+     "topic": "subjects",
+     "rule": "No required subjects: parents are not regulated on books or curriculum.",
+     "value": "parents choose the curriculum",
+     "status": "none_in_law",
+     "source_title": "Arkansas Department of Education: Fact sheet on homeschooling (April 2024)",
+     "source_url": "https://dese.ade.arkansas.gov/Files/AR_Home_School_Fact_Sheet_2024_4_18_OSCPE.pdf",
+     "quote": "Parents/legal guardians are not regulated with regards to choice of books, curriculum, online, or correspondence programs.",
+     "read": "2026-12-29",
+     "note": ""
+    },
+    {
+     "topic": "days_hours",
+     "rule": "No set days or hours: parents set their own schedule of instruction.",
+     "value": "parents set the schedule",
+     "status": "none_in_law",
+     "source_title": "Arkansas Department of Education: Fact sheet on homeschooling (April 2024)",
+     "source_url": "https://dese.ade.arkansas.gov/Files/AR_Home_School_Fact_Sheet_2024_4_18_OSCPE.pdf",
+     "quote": "Parents/guardians also set their own schedule of instruction for their child(ren).",
+     "read": "2026-12-29",
+     "note": ""
+    },
+    {
+     "topic": "assessment",
+     "rule": "Homeschooled students who are not in the Education Freedom Account program are not required to take standardized tests.",
+     "value": "none (non-EFA)",
+     "status": "none_in_law",
+     "source_title": "DESE Home School Liaison FAQ (May 2026)",
+     "source_url": "https://dese.ade.arkansas.gov/Files/Frequently_Asked_Questions_-_Home_School_Liaison_May_2026_OSCPE.pdf",
+     "quote": "Homeschooled students who DO NOT participate in the EFA program are not required to take standardized tests.",
+     "read": "2026-12-08",
+     "note": "EFA participants are excluded from this statement; their testing rules were not researched. PDF text extraction drops 'ti'/'fi' ligatures; quote matched after restoring them."
+    },
+    {
+     "topic": "records",
+     "rule": "No official statement found",
+     "value": "",
+     "status": "not_found",
+     "source_title": "",
+     "source_url": "",
+     "quote": "",
+     "read": "",
+     "note": "Searched the state's law and official pages; no statement either way."
+    },
+    {
+     "topic": "teacher",
+     "rule": "No official statement found",
+     "value": "",
+     "status": "not_found",
+     "source_title": "",
+     "source_url": "",
+     "quote": "",
+     "read": "",
+     "note": "Searched the state's law and official pages; no statement either way."
+    }
+   ]
+  }
+ ]
+}

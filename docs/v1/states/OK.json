@@ -1,0 +1,83 @@
+{
+ "license": "CC BY 4.0",
+ "source": "Yearbound (https://yearbound.org/homeschool-laws-dataset)",
+ "updated": "2026-12-29",
+ "disclaimer": "Compiled from official sources. Not legal advice; check the linked source before you act.",
+ "state": "OK",
+ "name": "Oklahoma",
+ "options": [
+  {
+   "id": "home-instruction",
+   "name": "Home instruction (other means of education)",
+   "legal_basis": "Okla. Const. art. XIII § 4; 70 O.S. § 10-105 as interpreted by the Attorney General",
+   "rules": [
+    {
+     "topic": "notice",
+     "rule": "Oklahoma law does not require parents to register with or seek approval from state or local officials.",
+     "value": "none",
+     "status": "none_in_law",
+     "source_title": "OSDE, Home School (compliance services; last modified Sep 11, 2025)",
+     "source_url": "https://oklahoma.gov/education/services/school-governance/osde-compliance-services/school-choice/home-school.html",
+     "quote": "Homeschools are not regulated and Oklahoma law does not require parents to register with or seek approval from state or local officials",
+     "read": "2026-12-08",
+     "note": "OSDE recommends, but does not require, telling the local principal."
+    },
+    {
+     "topic": "subjects",
+     "rule": "No official statement found",
+     "value": "",
+     "status": "not_found",
+     "source_title": "",
+     "source_url": "",
+     "quote": "",
+     "read": "",
+     "note": "Searched the state's law and official pages; no statement either way."
+    },
+    {
+     "topic": "days_hours",
+     "rule": "Unless educated another way, a child attends for the full term the district's schools are in session; the state's 180-day recommendation is not required by law.",
+     "value": "the district's full school term; no set number",
+     "status": "required",
+     "source_title": "Oklahoma law: School attendance (70 O.S. § 10-105, in the full Title 70)",
+     "source_url": "https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os70.pdf",
+     "quote": "unless other means of education are provided for the full term the schools of the district are in session",
+     "read": "2026-12-29",
+     "note": ""
+    },
+    {
+     "topic": "assessment",
+     "rule": "Oklahoma law does not require state testing of homeschooled students.",
+     "value": "none",
+     "status": "none_in_law",
+     "source_title": "OSDE, Home School (compliance services; last modified Sep 11, 2025)",
+     "source_url": "https://oklahoma.gov/education/services/school-governance/osde-compliance-services/school-choice/home-school.html",
+     "quote": "Oklahoma law does not require parents to register with or seek approval from state or local officials, conduct state testing with their students",
+     "read": "2026-12-08",
+     "note": "On re-entry to public school, OSDE says the student will take a standardized achievement test given by the receiving school."
+    },
+    {
+     "topic": "records",
+     "rule": "No official statement found",
+     "value": "",
+     "status": "not_found",
+     "source_title": "",
+     "source_url": "",
+     "quote": "",
+     "read": "",
+     "note": "Searched the state's law and official pages; no statement either way."
+    },
+    {
+     "topic": "teacher",
+     "rule": "Home instruction does not require a certified teacher, but per the Attorney General it must be given in good faith and be equivalent to the education the state provides.",
+     "value": "no certification; good-faith, equivalent instruction",
+     "status": "none_in_law",
+     "source_title": "OSDE, Home School (compliance services; last modified Sep 11, 2025)",
+     "source_url": "https://oklahoma.gov/education/services/school-governance/osde-compliance-services/school-choice/home-school.html",
+     "quote": "while home instruction does not require a certified teacher, the instruction provided must be supplied in good faith and must be equivalent to the education provided by the state.",
+     "read": "2026-12-08",
+     "note": ""
+    }
+   ]
+  }
+ ]
+}

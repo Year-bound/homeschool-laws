@@ -1,0 +1,83 @@
+{
+ "license": "CC BY 4.0",
+ "source": "Yearbound (https://yearbound.org/homeschool-laws-dataset)",
+ "updated": "2026-12-29",
+ "disclaimer": "Compiled from official sources. Not legal advice; check the linked source before you act.",
+ "state": "IN",
+ "name": "Indiana",
+ "options": [
+  {
+   "id": "home-school",
+   "name": "Homeschool (non-public, non-accredited school)",
+   "legal_basis": "IC 20-33-2-12, 20-33-2-20, 20-33-2-28",
+   "rules": [
+    {
+     "topic": "notice",
+     "rule": "Families do not have to register their homeschool with the state.",
+     "value": "none",
+     "status": "none_in_law",
+     "source_title": "Indiana Department of Education: Indiana Homeschool Laws FAQ",
+     "source_url": "https://www.in.gov/doe/files/Homeschool-FAQ-1.pdf",
+     "quote": "Registration as a homeschool family is not required in the state of Indiana.",
+     "read": "2026-12-11",
+     "note": "High school students withdrawing to homeschool: the school asks the parent to sign the State Board's \"Withdrawal to Non-Accredited Non-public School Located in Indiana\" form under IC 20-33-2-28.6; it is not a registration. IDOE FAQ: the IDOE verification email is attached only if available, and \"the form will still be considered complete with just the parent or guardian signature.\" IDOE's Homeschool Help Sheet says no homeschool number is needed before withdrawing."
+    },
+    {
+     "topic": "subjects",
+     "rule": "Parents choose the curriculum.",
+     "value": "parent chooses",
+     "status": "none_in_law",
+     "source_title": "Indiana Department of Education: Indiana Homeschool Laws FAQ",
+     "source_url": "https://www.in.gov/doe/files/Homeschool-FAQ-1.pdf",
+     "quote": "Parents and guardians are free to select any curriculum they choose to provide a program of education to their student(s).",
+     "read": "2026-12-08",
+     "note": "IC 20-33-2-28 requires instruction equivalent to that given in public schools; the law does not define it."
+    },
+    {
+     "topic": "days_hours",
+     "rule": "180 days of instruction a year; public school instructional time (hours) rules do not apply to homeschools.",
+     "value": "180 days",
+     "status": "required",
+     "source_title": "Indiana Department of Education: Homeschool Help Sheet",
+     "source_url": "https://www.in.gov/doe/students/homeschool-information/homeschool-help-sheet",
+     "quote": "Indiana law requires the following of all homeschools and other non-public non-accredited schools: 180 days of instruction",
+     "read": "2026-12-29",
+     "note": ""
+    },
+    {
+     "topic": "assessment",
+     "rule": "Homeschool students do not have to take statewide tests such as IREAD or ILEARN.",
+     "value": "none",
+     "status": "none_in_law",
+     "source_title": "Indiana Department of Education: Indiana Homeschool Laws FAQ",
+     "source_url": "https://www.in.gov/doe/files/Homeschool-FAQ-1.pdf",
+     "quote": "Do homeschool students have to participate in statewide testing, including IREAD or ILEARN? No.",
+     "read": "2026-12-08",
+     "note": ""
+    },
+    {
+     "topic": "records",
+     "rule": "The homeschool keeps an accurate daily attendance record, used only to verify enrollment and attendance when the secretary of education or the superintendent of the school corporation where the nonpublic school is located asks.",
+     "value": "daily attendance record, shown on request",
+     "status": "required",
+     "source_title": "Indiana Code 20-33-2-20 (2026)",
+     "source_url": "https://iga.in.gov/laws/2026/ic/titles/20#20-33-2-20",
+     "quote": "superintendent of the school corporation in which the nonpublic school is located",
+     "read": "2026-12-11",
+     "note": "Quote and wording recorded from the statute in today's guide check (iga.in.gov is a script-only site and did not render for this sync). IDOE's FAQ puts it as \"Attendance records must be provided upon the request of the Secretary of Education or the public school superintendent where the student resides.\" IDOE's Help Sheet names the local superintendent and the State Attendance Officer. No special form is required."
+    },
+    {
+     "topic": "teacher",
+     "rule": "No official statement found",
+     "value": "",
+     "status": "not_found",
+     "source_title": "",
+     "source_url": "",
+     "quote": "",
+     "read": "",
+     "note": "Searched the state's law and official pages; no statement either way."
+    }
+   ]
+  }
+ ]
+}

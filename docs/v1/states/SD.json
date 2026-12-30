@@ -1,0 +1,83 @@
+{
+ "license": "CC BY 4.0",
+ "source": "Yearbound (https://yearbound.org/homeschool-laws-dataset)",
+ "updated": "2026-12-29",
+ "disclaimer": "Compiled from official sources. Not legal advice; check the linked source before you act.",
+ "state": "SD",
+ "name": "South Dakota",
+ "options": [
+  {
+   "id": "alternative-instruction",
+   "name": "Alternative instruction",
+   "legal_basis": "SDCL 13-27-3",
+   "rules": [
+    {
+     "topic": "notice",
+     "rule": "An Alternative Instruction Notification is filed within 30 days of first starting alternative instruction, or within 30 days of enrolling in a school or moving to another district.",
+     "value": "AIN within 30 days of start or transition; not yearly",
+     "status": "required",
+     "source_title": "SD DOE, Alternative Instruction FAQ (revised 9/10/26)",
+     "source_url": "https://doe.sd.gov/oatq/documents/SD-AltInst-FAQ.pdf",
+     "quote": "A notification for alternative instruction must be filed within 30 days from the first time the child begins alternative instruction or within 30 days of the following transitions:",
+     "read": "2026-12-08",
+     "note": "Transitions listed: child enrolls in a public or nonpublic school; child moves to a different district. Filed with the DOE or local district (SDCL 13-27-3). Not required every year (FAQ 1.5)."
+    },
+    {
+     "topic": "subjects",
+     "rule": "Alternative instruction is provided in the basic skills of language arts and mathematics.",
+     "value": "language arts, mathematics",
+     "status": "required",
+     "source_title": "SDCL 13-27-3 Alternative instruction--Notification--Requirements",
+     "source_url": "https://sdlegislature.gov/api/Statutes/13-27-3.html?all=true",
+     "quote": "the child is being provided with alternative instruction in the basic skills of language arts and mathematics.",
+     "read": "2026-12-08",
+     "note": "Also: 'All instructions shall be given so as to lead to a mastery of the English language.'"
+    },
+    {
+     "topic": "days_hours",
+     "rule": "No official statement found",
+     "value": "",
+     "status": "not_found",
+     "source_title": "",
+     "source_url": "",
+     "quote": "",
+     "read": "",
+     "note": "Searched the state's law and official pages; no statement either way."
+    },
+    {
+     "topic": "assessment",
+     "rule": "Alternative instruction students no longer have to take and submit nationally standardized achievement tests in grades 4, 8, or 11.",
+     "value": "none",
+     "status": "none_in_law",
+     "source_title": "SD DOE, Alternative Instruction FAQ (revised 9/10/26)",
+     "source_url": "https://doe.sd.gov/oatq/documents/SD-AltInst-FAQ.pdf",
+     "quote": "Alternative instruction students are no longer required to take and submit the results of nationally standardized achievement tests in fourth, eighth, or eleventh grades.",
+     "read": "2026-12-08",
+     "note": ""
+    },
+    {
+     "topic": "records",
+     "rule": "No official statement found",
+     "value": "",
+     "status": "not_found",
+     "source_title": "",
+     "source_url": "",
+     "quote": "",
+     "read": "",
+     "note": "Searched the state's law and official pages; no statement either way."
+    },
+    {
+     "topic": "teacher",
+     "rule": "The person providing instruction is not required to be certified.",
+     "value": "none; max 22 children",
+     "status": "none_in_law",
+     "source_title": "SDCL 13-27-3 Alternative instruction--Notification--Requirements",
+     "source_url": "https://sdlegislature.gov/api/Statutes/13-27-3.html?all=true",
+     "quote": "The person providing instruction is not required to be certified.",
+     "read": "2026-12-08",
+     "note": "Same statute: 'No person may instruct more than twenty-two children.'"
+    }
+   ]
+  }
+ ]
+}

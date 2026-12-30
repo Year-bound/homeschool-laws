@@ -1,0 +1,156 @@
+{
+ "license": "CC BY 4.0",
+ "source": "Yearbound (https://yearbound.org/homeschool-laws-dataset)",
+ "updated": "2026-12-29",
+ "disclaimer": "Compiled from official sources. Not legal advice; check the linked source before you act.",
+ "state": "CA",
+ "name": "California",
+ "options": [
+  {
+   "id": "private-school",
+   "name": "Home-based private school (Private School Affidavit)",
+   "legal_basis": "Cal. Educ. Code §§ 48222, 33190",
+   "rules": [
+    {
+     "topic": "notice",
+     "rule": "The law says a home-based private school files an affidavit with the Superintendent of Public Instruction between October 1 and 15 each year.",
+     "value": "Oct 1–15 yearly (law)",
+     "status": "required",
+     "source_title": "Cal. Educ. Code § 33190",
+     "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=EDC&sectionNum=33190",
+     "quote": "shall between the first and 15th day of October of each year, commencing on October 1, 1967, file with the Superintendent of Public Instruction an affidavit or statement, under penalty of perjury",
+     "read": "2026-12-08",
+     "note": "In practice the affidavit is filed online in the California Department of Education's Private School Affidavit system, with an email confirmation. CDE's Private School Affidavit FAQ (https://www.cde.ca.gov/sp/ps/psafaq.asp) is reported to accept filings from August 1 to June 30, so a school starting mid-year files when it starts and one that files August 1–September 30 doesn't refile in October. Unconfirmed: CDE blocks automated reading, and these points were seen only as CDE's text in search results on 2026-12-11; check CDE's page."
+    },
+    {
+     "topic": "subjects",
+     "rule": "Instruction is in English and covers the branches of study required in California public schools.",
+     "value": "public-school branches of study, in English",
+     "status": "required",
+     "source_title": "Cal. Educ. Code § 48222",
+     "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=EDC&sectionNum=48222",
+     "quote": "be taught in the English language and shall offer instruction in the several branches of study required to be taught in the public schools of the state",
+     "read": "2026-12-08",
+     "note": "The public-school course of study is set out in §§ 51210 and 51220."
+    },
+    {
+     "topic": "days_hours",
+     "rule": "No official statement found",
+     "value": "",
+     "status": "not_found",
+     "source_title": "",
+     "source_url": "",
+     "quote": "",
+     "read": "",
+     "note": "Searched the state's law and official pages; no statement either way."
+    },
+    {
+     "topic": "assessment",
+     "rule": "No official statement found",
+     "value": "",
+     "status": "not_found",
+     "source_title": "",
+     "source_url": "",
+     "quote": "",
+     "read": "",
+     "note": "Searched the state's law and official pages; no statement either way."
+    },
+    {
+     "topic": "records",
+     "rule": "The school keeps an attendance register showing every absence of a half day or more.",
+     "value": "attendance register",
+     "status": "required",
+     "source_title": "Cal. Educ. Code § 48222",
+     "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=EDC&sectionNum=48222",
+     "quote": "The attendance of the pupils shall be kept by private school authorities in a register",
+     "read": "2026-12-08",
+     "note": ""
+    },
+    {
+     "topic": "teacher",
+     "rule": "Instruction is given by persons capable of teaching; no credential is named.",
+     "value": "capable of teaching",
+     "status": "required",
+     "source_title": "Cal. Educ. Code § 48222",
+     "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=EDC&sectionNum=48222",
+     "quote": "instructed in a private full-time day school by persons capable of teaching",
+     "read": "2026-12-08",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "private-tutor",
+   "name": "Credentialed private tutor",
+   "legal_basis": "Cal. Educ. Code § 48224",
+   "rules": [
+    {
+     "topic": "notice",
+     "rule": "No official statement found",
+     "value": "",
+     "status": "not_found",
+     "source_title": "",
+     "source_url": "",
+     "quote": "",
+     "read": "",
+     "note": "Searched the state's law and official pages; no statement either way."
+    },
+    {
+     "topic": "subjects",
+     "rule": "Tutoring covers the public-school branches of study, in English.",
+     "value": "public-school branches of study, in English",
+     "status": "required",
+     "source_title": "Cal. Educ. Code § 48224",
+     "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=EDC&sectionNum=48224",
+     "quote": "in the several branches of study required to be taught in the public schools of this state and in the English language",
+     "read": "2026-12-08",
+     "note": ""
+    },
+    {
+     "topic": "days_hours",
+     "rule": "A private tutor teaches at least 3 hours a day for 175 days a year, between 8 a.m. and 4 p.m.",
+     "value": "3 h/day, 175 days",
+     "status": "required",
+     "source_title": "Cal. Educ. Code § 48224",
+     "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=EDC&sectionNum=48224",
+     "quote": "instructed in study and recitation for at least three hours a day for 175 days each calendar year",
+     "read": "2026-12-08",
+     "note": ""
+    },
+    {
+     "topic": "assessment",
+     "rule": "No official statement found",
+     "value": "",
+     "status": "not_found",
+     "source_title": "",
+     "source_url": "",
+     "quote": "",
+     "read": "",
+     "note": "Searched the state's law and official pages; no statement either way."
+    },
+    {
+     "topic": "records",
+     "rule": "No official statement found",
+     "value": "",
+     "status": "not_found",
+     "source_title": "",
+     "source_url": "",
+     "quote": "",
+     "read": "",
+     "note": "Searched the state's law and official pages; no statement either way."
+    },
+    {
+     "topic": "teacher",
+     "rule": "The tutor holds a valid California teaching credential for the grade taught.",
+     "value": "valid state credential",
+     "status": "required",
+     "source_title": "Cal. Educ. Code § 48224",
+     "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=EDC&sectionNum=48224",
+     "quote": "The tutor or other person shall hold a valid state credential for the grade taught.",
+     "read": "2026-12-08",
+     "note": ""
+    }
+   ]
+  }
+ ]
+}

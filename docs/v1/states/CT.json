@@ -1,0 +1,83 @@
+{
+ "license": "CC BY 4.0",
+ "source": "Yearbound (https://yearbound.org/homeschool-laws-dataset)",
+ "updated": "2026-12-29",
+ "disclaimer": "Compiled from official sources. Not legal advice; check the linked source before you act.",
+ "state": "CT",
+ "name": "Connecticut",
+ "options": [
+  {
+   "id": "home-instruction",
+   "name": "Home instruction (equivalent instruction; \"parent-managed learning\" from July 1, 2027)",
+   "legal_basis": "Conn. Gen. Stat. § 10-184; Public Act 26-37",
+   "rules": [
+    {
+     "topic": "notice",
+     "rule": "Starting with the 2028-29 school year, by October 1 each year, the parent of a child being instructed through parent-managed learning who will be five on or before September 1, or for whom an intent to educate form or a withdrawal form was completed for the prior school year, or for whom an option form for the prior school year was signed, completes an intent to educate form; a family that moves into a district completes one within 14 days.",
+     "value": "intent to educate form by Oct 1 yearly (from 2028-29; listed children only); within 14 days of moving in",
+     "status": "required",
+     "source_title": "Conn. Public Act 26-37 (HB 5468), An Act Concerning the Provision of Parent-Managed Learning",
+     "source_url": "https://www.cga.ct.gov/2026/ACT/PA/PDF/2026PA-00037-R00HB-05468-PA.PDF",
+     "quote": "shall annually cause to be completed an intent to educate form to indicate whether such child will be enrolled in a public school, attending a nonpublic school or instructed through parent-managed learning for the school year.",
+     "read": "2026-12-11",
+     "note": "Future-dated: PA 26-37 § 1 takes effect July 1, 2027; the form applies \"for the school year commencing July 1, 2028, and each school year thereafter\" (§ 1(c)(1)); movers: § 1(c)(3). The form goes to the school district office for the town of residence and \"may be completed and submitted electronically to the school district office.\" From the 2027-28 year, withdrawing a child from public school for parent-managed learning takes an in-person withdrawal form and a DCF records check of adults in the home; the withdrawal \"shall not be effective until the superintendent of schools, or the superintendent's designee, notifies such parent or guardian\", which must happen within five business days of starting the check (§ 1(e)(2)). Current law (to June 30, 2027) has no notice duty; the SDE page only asks parents to notify the district. In practice many districts have their own notice form: SDE's intent to homeschool sample form says \"OBTAIN DISTRICT FORM FROM LOCAL SUPERINTENDENT'S OFFICE\", and that sample asks for instruction days and a portfolio review date the law doesn't require. As of December 11, 2026, SDE has not posted the PA 26-37 forms (due by July 1, 2027). Source is the enacted bill text, not the compiled code: later amendments can't be ruled out."
+    },
+    {
+     "topic": "subjects",
+     "rule": "The parent must instruct the child in reading, writing, spelling, English grammar, geography, arithmetic, United States history, and citizenship, including a study of town, state and federal government.",
+     "value": "reading, writing, spelling, English grammar, geography, arithmetic, US history, citizenship",
+     "status": "required",
+     "source_title": "Conn. Gen. Stat. ch. 168, § 10-184 Duties of parents (current)",
+     "source_url": "https://www.cga.ct.gov/current/pub/chap_168.htm",
+     "quote": "instruct them or cause them to be instructed in reading, writing, spelling, English grammar, geography, arithmetic and United States history and in citizenship, including a study of the town, state and federal governments.",
+     "read": "2026-12-08",
+     "note": "PA 26-37 keeps the same subject list in the amended § 10-184(b), effective July 1, 2027."
+    },
+    {
+     "topic": "days_hours",
+     "rule": "No set number of days or hours; the parent must be able to show the child is receiving equivalent instruction.",
+     "value": "no set number; equivalent instruction",
+     "status": "none_in_law",
+     "source_title": "Connecticut Office of Legislative Research: What the homeschool law asks for (2025 report, PDF)",
+     "source_url": "https://www.cga.ct.gov/2025/rpt/pdf/2025-R-0078.pdf",
+     "quote": "Not explicit, but the parent must show that the child is receiving “equivalent instruction” elsewhere to be exempt from compulsory attendance",
+     "read": "2026-12-29",
+     "note": ""
+    },
+    {
+     "topic": "assessment",
+     "rule": "No testing is required; state guidelines recommend naming an assessment method in the notice of intent.",
+     "value": "none",
+     "status": "none_in_law",
+     "source_title": "Connecticut Office of Legislative Research: What the homeschool law asks for (2025 report, PDF)",
+     "source_url": "https://www.cga.ct.gov/2025/rpt/pdf/2025-R-0078.pdf",
+     "quote": "None, but SDE guidelines recommend the assessment method be stated in the recommended notice of intent to homeschool",
+     "read": "2026-12-29",
+     "note": ""
+    },
+    {
+     "topic": "records",
+     "rule": "No official statement found",
+     "value": "",
+     "status": "not_found",
+     "source_title": "",
+     "source_url": "",
+     "quote": "",
+     "read": "",
+     "note": "Searched the state's law and official pages; no statement either way."
+    },
+    {
+     "topic": "teacher",
+     "rule": "No official statement found",
+     "value": "",
+     "status": "not_found",
+     "source_title": "",
+     "source_url": "",
+     "quote": "",
+     "read": "",
+     "note": "Searched the state's law and official pages; no statement either way."
+    }
+   ]
+  }
+ ]
+}

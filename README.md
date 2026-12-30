@@ -36,6 +36,12 @@ A `not_found` row means we could not find an official source that answers that t
 
 Columns: `state, option_id, option_name, legal_basis, topic, rule, value, status, source_title, source_url, quote, read, note`
 
+## Free JSON API
+
+The same data as static JSON, with no key: `https://year-bound.github.io/homeschool-laws/v1/states/TX.json`. See the [API docs](https://year-bound.github.io/homeschool-laws/). Rebuild it with `python3 scripts/build_api.py` after changing `data/`.
+
+AI assistants can use the free [MCP server](https://yearbound.org/mcp-server) at `https://yearbound.org/mcp`.
+
 ## How it was built
 
 - **Official sources only.** Every row comes from the state's own code, an enacted bill, the state education department's site, or a school district's or county's own homeschool page. Secondary summaries are never used as a source.

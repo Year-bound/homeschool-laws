@@ -1,0 +1,156 @@
+{
+ "license": "CC BY 4.0",
+ "source": "Yearbound (https://yearbound.org/homeschool-laws-dataset)",
+ "updated": "2026-12-29",
+ "disclaimer": "Compiled from official sources. Not legal advice; check the linked source before you act.",
+ "state": "AZ",
+ "name": "Arizona",
+ "options": [
+  {
+   "id": "homeschool",
+   "name": "Homeschool",
+   "legal_basis": "A.R.S. § 15-802",
+   "rules": [
+    {
+     "topic": "notice",
+     "rule": "The parent files an affidavit of intent with the county school superintendent within 30 days of the child beginning homeschool; county forms ask for it notarized, which is county practice, not in the statute.",
+     "value": "within 30 days of start, to county school superintendent (county forms: notarized)",
+     "status": "required",
+     "source_title": "A.R.S. § 15-802 School instruction; exceptions",
+     "source_url": "https://www.azleg.gov/ars/15/00802.htm",
+     "quote": "An affidavit of intent shall be filed within thirty days from the time the child begins to attend a private school or homeschool",
+     "read": "2026-12-11",
+     "note": "Filed with the county school superintendent (§ 15-802(B)(2)); not required again unless instruction stops and resumes (§ 15-802(C)). The county superintendent must also be notified within 30 days of termination (§ 15-802(C)); Maricopa takes its withdrawal form by mail or email. Notarization: § 15-802 says only \"affidavit\", but county offices ask for a notarized form. Maricopa County School Superintendent: \"Print and complete the affidavit, which must be notarized.\" (free notary by appointment); Maricopa files online through its Homeschool Connect app, by mail, or in person by appointment. Pima County's form (Sept 2023): \"Send the notarized original document to the Pima County School Superintendent's Office\". Other counties: check with your county office. Proof of identity and age is also due within 30 days under § 15-828(B): a certified copy (not a photocopy) of the birth certificate, other reliable proof (baptismal certificate, an application for a social security number, or original school registration records, with an affidavit), or an agency letter; the office copies it and returns the original (§ 15-828(C))."
+    },
+    {
+     "topic": "subjects",
+     "rule": "The child must be taught at least reading, grammar, mathematics, social studies and science.",
+     "value": "reading, grammar, mathematics, social studies, science",
+     "status": "required",
+     "source_title": "A.R.S. § 15-802 School instruction; exceptions",
+     "source_url": "https://www.azleg.gov/ars/15/00802.htm",
+     "quote": "shall be provided instruction in at least the subjects of reading, grammar, mathematics, social studies and science.",
+     "read": "2026-12-08",
+     "note": ""
+    },
+    {
+     "topic": "days_hours",
+     "rule": "No official statement found",
+     "value": "",
+     "status": "not_found",
+     "source_title": "",
+     "source_url": "",
+     "quote": "",
+     "read": "",
+     "note": "Searched the state's law and official pages; no statement either way."
+    },
+    {
+     "topic": "assessment",
+     "rule": "State testing is not required for children while they receive homeschool instruction.",
+     "value": "none",
+     "status": "none_in_law",
+     "source_title": "A.R.S. § 15-745 Homeschooled children; testing; prohibition",
+     "source_url": "https://www.azleg.gov/ars/15/00745.htm",
+     "quote": "This article shall not be construed to require the testing of children who are instructed in a homeschool program while they are receiving homeschool instruction.",
+     "read": "2026-12-08",
+     "note": "A child entering public school after homeschool is tested for grade placement (§ 15-745(B))."
+    },
+    {
+     "topic": "records",
+     "rule": "No official statement found",
+     "value": "",
+     "status": "not_found",
+     "source_title": "",
+     "source_url": "",
+     "quote": "",
+     "read": "",
+     "note": "Searched the state's law and official pages; no statement either way."
+    },
+    {
+     "topic": "teacher",
+     "rule": "No official statement found",
+     "value": "",
+     "status": "not_found",
+     "source_title": "",
+     "source_url": "",
+     "quote": "",
+     "read": "",
+     "note": "Searched the state's law and official pages; no statement either way."
+    }
+   ]
+  },
+  {
+   "id": "private-school",
+   "name": "Private school",
+   "legal_basis": "A.R.S. § 15-802",
+   "rules": [
+    {
+     "topic": "notice",
+     "rule": "The parent files an affidavit of intent within 30 days of the child beginning to attend a private school.",
+     "value": "within 30 days of start",
+     "status": "required",
+     "source_title": "A.R.S. § 15-802 School instruction; exceptions",
+     "source_url": "https://www.azleg.gov/ars/15/00802.htm",
+     "quote": "An affidavit of intent shall be filed within thirty days from the time the child begins to attend a private school or homeschool",
+     "read": "2026-12-08",
+     "note": ""
+    },
+    {
+     "topic": "subjects",
+     "rule": "The child must be taught at least reading, grammar, mathematics, social studies and science.",
+     "value": "reading, grammar, mathematics, social studies, science",
+     "status": "required",
+     "source_title": "A.R.S. § 15-802 School instruction; exceptions",
+     "source_url": "https://www.azleg.gov/ars/15/00802.htm",
+     "quote": "shall be provided instruction in at least the subjects of reading, grammar, mathematics, social studies and science.",
+     "read": "2026-12-08",
+     "note": ""
+    },
+    {
+     "topic": "days_hours",
+     "rule": "A private school provides academic instruction for at least the same number of days and hours each year as a public school.",
+     "value": "same as public school",
+     "status": "required",
+     "source_title": "A.R.S. § 15-802 School instruction; exceptions",
+     "source_url": "https://www.azleg.gov/ars/15/00802.htm",
+     "quote": "where academic instruction is provided for at least the same number of days and hours each year as a public school.",
+     "read": "2026-12-08",
+     "note": "Definition of private school in § 15-802(G)(3); the public school number was not looked up."
+    },
+    {
+     "topic": "assessment",
+     "rule": "No official statement found",
+     "value": "",
+     "status": "not_found",
+     "source_title": "",
+     "source_url": "",
+     "quote": "",
+     "read": "",
+     "note": "Searched the state's law and official pages; no statement either way."
+    },
+    {
+     "topic": "records",
+     "rule": "No official statement found",
+     "value": "",
+     "status": "not_found",
+     "source_title": "",
+     "source_url": "",
+     "quote": "",
+     "read": "",
+     "note": "Searched the state's law and official pages; no statement either way."
+    },
+    {
+     "topic": "teacher",
+     "rule": "No official statement found",
+     "value": "",
+     "status": "not_found",
+     "source_title": "",
+     "source_url": "",
+     "quote": "",
+     "read": "",
+     "note": "Searched the state's law and official pages; no statement either way."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,314 @@
+{
+ "license": "CC BY 4.0",
+ "source": "Yearbound (https://yearbound.org/homeschool-laws-dataset)",
+ "updated": "2026-12-29",
+ "disclaimer": "Compiled from official sources. Not legal advice; check the linked source before you act.",
+ "states": [
+  {
+   "state": "AK",
+   "name": "Alaska",
+   "options": 4,
+   "url": "https://year-bound.github.io/homeschool-laws/v1/states/AK.json"
+  },
+  {
+   "state": "AL",
+   "name": "Alabama",
+   "options": 3,
+   "url": "https://year-bound.github.io/homeschool-laws/v1/states/AL.json"
+  },
+  {
+   "state": "AR",
+   "name": "Arkansas",
+   "options": 1,
+   "url": "https://year-bound.github.io/homeschool-laws/v1/states/AR.json"
+  },
+  {
+   "state": "AZ",
+   "name": "Arizona",
+   "options": 2,
+   "url": "https://year-bound.github.io/homeschool-laws/v1/states/AZ.json"
+  },
+  {
+   "state": "CA",
+   "name": "California",
+   "options": 2,
+   "url": "https://year-bound.github.io/homeschool-laws/v1/states/CA.json"
+  },
+  {
+   "state": "CO",
+   "name": "Colorado",
+   "options": 3,
+   "url": "https://year-bound.github.io/homeschool-laws/v1/states/CO.json"
+  },
+  {
+   "state": "CT",
+   "name": "Connecticut",
+   "options": 1,
+   "url": "https://year-bound.github.io/homeschool-laws/v1/states/CT.json"
+  },
+  {
+   "state": "DC",
+   "name": "District of Columbia",
+   "options": 1,
+   "url": "https://year-bound.github.io/homeschool-laws/v1/states/DC.json"
+  },
+  {
+   "state": "DE",
+   "name": "Delaware",
+   "options": 3,
+   "url": "https://year-bound.github.io/homeschool-laws/v1/states/DE.json"
+  },
+  {
+   "state": "FL",
+   "name": "Florida",
+   "options": 4,
+   "url": "https://year-bound.github.io/homeschool-laws/v1/states/FL.json"
+  },
+  {
+   "state": "GA",
+   "name": "Georgia",
+   "options": 1,
+   "url": "https://year-bound.github.io/homeschool-laws/v1/states/GA.json"
+  },
+  {
+   "state": "HI",
+   "name": "Hawaii",
+   "options": 2,
+   "url": "https://year-bound.github.io/homeschool-laws/v1/states/HI.json"
+  },
+  {
+   "state": "IA",
+   "name": "Iowa",
+   "options": 4,
+   "url": "https://year-bound.github.io/homeschool-laws/v1/states/IA.json"
+  },
+  {
+   "state": "ID",
+   "name": "Idaho",
+   "options": 1,
+   "url": "https://year-bound.github.io/homeschool-laws/v1/states/ID.json"
+  },
+  {
+   "state": "IL",
+   "name": "Illinois",
+   "options": 1,
+   "url": "https://year-bound.github.io/homeschool-laws/v1/states/IL.json"
+  },
+  {
+   "state": "IN",
+   "name": "Indiana",
+   "options": 1,
+   "url": "https://year-bound.github.io/homeschool-laws/v1/states/IN.json"
+  },
+  {
+   "state": "KS",
+   "name": "Kansas",
+   "options": 1,
+   "url": "https://year-bound.github.io/homeschool-laws/v1/states/KS.json"
+  },
+  {
+   "state": "KY",
+   "name": "Kentucky",
+   "options": 1,
+   "url": "https://year-bound.github.io/homeschool-laws/v1/states/KY.json"
+  },
+  {
+   "state": "LA",
+   "name": "Louisiana",
+   "options": 2,
+   "url": "https://year-bound.github.io/homeschool-laws/v1/states/LA.json"
+  },
+  {
+   "state": "MA",
+   "name": "Massachusetts",
+   "options": 1,
+   "url": "https://year-bound.github.io/homeschool-laws/v1/states/MA.json"
+  },
+  {
+   "state": "MD",
+   "name": "Maryland",
+   "options": 2,
+   "url": "https://year-bound.github.io/homeschool-laws/v1/states/MD.json"
+  },
+  {
+   "state": "ME",
+   "name": "Maine",
+   "options": 1,
+   "url": "https://year-bound.github.io/homeschool-laws/v1/states/ME.json"
+  },
+  {
+   "state": "MI",
+   "name": "Michigan",
+   "options": 2,
+   "url": "https://year-bound.github.io/homeschool-laws/v1/states/MI.json"
+  },
+  {
+   "state": "MN",
+   "name": "Minnesota",
+   "options": 2,
+   "url": "https://year-bound.github.io/homeschool-laws/v1/states/MN.json"
+  },
+  {
+   "state": "MO",
+   "name": "Missouri",
+   "options": 2,
+   "url": "https://year-bound.github.io/homeschool-laws/v1/states/MO.json"
+  },
+  {
+   "state": "MS",
+   "name": "Mississippi",
+   "options": 1,
+   "url": "https://year-bound.github.io/homeschool-laws/v1/states/MS.json"
+  },
+  {
+   "state": "MT",
+   "name": "Montana",
+   "options": 1,
+   "url": "https://year-bound.github.io/homeschool-laws/v1/states/MT.json"
+  },
+  {
+   "state": "NC",
+   "name": "North Carolina",
+   "options": 1,
+   "url": "https://year-bound.github.io/homeschool-laws/v1/states/NC.json"
+  },
+  {
+   "state": "ND",
+   "name": "North Dakota",
+   "options": 1,
+   "url": "https://year-bound.github.io/homeschool-laws/v1/states/ND.json"
+  },
+  {
+   "state": "NE",
+   "name": "Nebraska",
+   "options": 1,
+   "url": "https://year-bound.github.io/homeschool-laws/v1/states/NE.json"
+  },
+  {
+   "state": "NH",
+   "name": "New Hampshire",
+   "options": 1,
+   "url": "https://year-bound.github.io/homeschool-laws/v1/states/NH.json"
+  },
+  {
+   "state": "NJ",
+   "name": "New Jersey",
+   "options": 1,
+   "url": "https://year-bound.github.io/homeschool-laws/v1/states/NJ.json"
+  },
+  {
+   "state": "NM",
+   "name": "New Mexico",
+   "options": 1,
+   "url": "https://year-bound.github.io/homeschool-laws/v1/states/NM.json"
+  },
+  {
+   "state": "NV",
+   "name": "Nevada",
+   "options": 1,
+   "url": "https://year-bound.github.io/homeschool-laws/v1/states/NV.json"
+  },
+  {
+   "state": "NY",
+   "name": "New York",
+   "options": 1,
+   "url": "https://year-bound.github.io/homeschool-laws/v1/states/NY.json"
+  },
+  {
+   "state": "OH",
+   "name": "Ohio",
+   "options": 1,
+   "url": "https://year-bound.github.io/homeschool-laws/v1/states/OH.json"
+  },
+  {
+   "state": "OK",
+   "name": "Oklahoma",
+   "options": 1,
+   "url": "https://year-bound.github.io/homeschool-laws/v1/states/OK.json"
+  },
+  {
+   "state": "OR",
+   "name": "Oregon",
+   "options": 1,
+   "url": "https://year-bound.github.io/homeschool-laws/v1/states/OR.json"
+  },
+  {
+   "state": "PA",
+   "name": "Pennsylvania",
+   "options": 2,
+   "url": "https://year-bound.github.io/homeschool-laws/v1/states/PA.json"
+  },
+  {
+   "state": "RI",
+   "name": "Rhode Island",
+   "options": 1,
+   "url": "https://year-bound.github.io/homeschool-laws/v1/states/RI.json"
+  },
+  {
+   "state": "SC",
+   "name": "South Carolina",
+   "options": 3,
+   "url": "https://year-bound.github.io/homeschool-laws/v1/states/SC.json"
+  },
+  {
+   "state": "SD",
+   "name": "South Dakota",
+   "options": 1,
+   "url": "https://year-bound.github.io/homeschool-laws/v1/states/SD.json"
+  },
+  {
+   "state": "TN",
+   "name": "Tennessee",
+   "options": 2,
+   "url": "https://year-bound.github.io/homeschool-laws/v1/states/TN.json"
+  },
+  {
+   "state": "TX",
+   "name": "Texas",
+   "options": 1,
+   "url": "https://year-bound.github.io/homeschool-laws/v1/states/TX.json"
+  },
+  {
+   "state": "UT",
+   "name": "Utah",
+   "options": 1,
+   "url": "https://year-bound.github.io/homeschool-laws/v1/states/UT.json"
+  },
+  {
+   "state": "VA",
+   "name": "Virginia",
+   "options": 3,
+   "url": "https://year-bound.github.io/homeschool-laws/v1/states/VA.json"
+  },
+  {
+   "state": "VT",
+   "name": "Vermont",
+   "options": 1,
+   "url": "https://year-bound.github.io/homeschool-laws/v1/states/VT.json"
+  },
+  {
+   "state": "WA",
+   "name": "Washington",
+   "options": 2,
+   "url": "https://year-bound.github.io/homeschool-laws/v1/states/WA.json"
+  },
+  {
+   "state": "WI",
+   "name": "Wisconsin",
+   "options": 1,
+   "url": "https://year-bound.github.io/homeschool-laws/v1/states/WI.json"
+  },
+  {
+   "state": "WV",
+   "name": "West Virginia",
+   "options": 2,
+   "url": "https://year-bound.github.io/homeschool-laws/v1/states/WV.json"
+  },
+  {
+   "state": "WY",
+   "name": "Wyoming",
+   "options": 1,
+   "url": "https://year-bound.github.io/homeschool-laws/v1/states/WY.json"
+  }
+ ]
+}

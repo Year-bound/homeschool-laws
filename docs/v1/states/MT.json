@@ -1,0 +1,83 @@
+{
+ "license": "CC BY 4.0",
+ "source": "Yearbound (https://yearbound.org/homeschool-laws-dataset)",
+ "updated": "2026-12-29",
+ "disclaimer": "Compiled from official sources. Not legal advice; check the linked source before you act.",
+ "state": "MT",
+ "name": "Montana",
+ "options": [
+  {
+   "id": "home-school",
+   "name": "Home school",
+   "legal_basis": "MCA 20-5-102(2)(e), 20-5-109(2)",
+   "rules": [
+    {
+     "topic": "notice",
+     "rule": "The home school notifies the county superintendent of schools of the county where it is located of the student's attendance, each school fiscal year.",
+     "value": "yearly, to county superintendent; no date in statute",
+     "status": "required",
+     "source_title": "MCA 20-5-109 Nonpublic and home school requirements for compulsory enrollment exemption (2025)",
+     "source_url": "https://archive.legmt.gov/bills/mca/title_0200/chapter_0050/part_0010/section_0090/0200-0050-0010-0090.html",
+     "quote": "shall notify the county superintendent of schools of the county in which the home school is located in each school fiscal year of the student's attendance at the school",
+     "read": "2026-12-08",
+     "note": "Statute sets no deadline. School fiscal year is July 1 to June 30 (MCA 20-1-301). MCA 20-5-102(2) requires enrollment \"within the first week of the school term\" unless the child is exempt (e.g. in a home school that complies with 20-5-109), so counties may ask for the notice by then (read 2026-12-11). In practice each county superintendent sets its own process and form: Yellowstone County uses a paper packet, Missoula County an online upload, per their pages as checked 2026-12-11; those pages refused automated access for this sync, so this is unconfirmed here. OPI's April 2026 slides for county superintendents say a new statewide collection is being developed. Check with your county."
+    },
+    {
+     "topic": "subjects",
+     "rule": "The home school provides an organized course of study that includes the subjects required of public schools as a basic instructional program under MCA 20-7-111.",
+     "value": "subjects of the public-school basic instructional program",
+     "status": "required",
+     "source_title": "MCA 20-5-109 Nonpublic and home school requirements for compulsory enrollment exemption (2025)",
+     "source_url": "https://archive.legmt.gov/bills/mca/title_0200/chapter_0050/part_0010/section_0090/0200-0050-0010-0090.html",
+     "quote": "shall provide an organized course of study that includes instruction in the subjects required of public schools as a basic instructional program pursuant to 20-7-111",
+     "read": "2026-12-08",
+     "note": "The subject list is set by the Board of Public Education under 20-7-111; not read."
+    },
+    {
+     "topic": "days_hours",
+     "rule": "The home school provides at least the minimum aggregate hours of instruction set by MCA 20-1-301 and 20-1-302.",
+     "value": "720 hours grades 1-3; 1,080 hours grades 4-12",
+     "status": "required",
+     "source_title": "MCA 20-5-109 Nonpublic and home school requirements for compulsory enrollment exemption (2025)",
+     "source_url": "https://archive.legmt.gov/bills/mca/title_0200/chapter_0050/part_0010/section_0090/0200-0050-0010-0090.html",
+     "quote": "shall provide at least the minimum aggregate hours of pupil instruction in accordance with 20-1-301 and 20-1-302",
+     "read": "2026-12-08",
+     "note": "MCA 20-1-301(2): 360 hours half-time or 720 full-time kindergarten, 720 hours grades 1-3, 1,080 hours grades 4-12. MCA 20-1-302 not read."
+    },
+    {
+     "topic": "assessment",
+     "rule": "No official statement found",
+     "value": "",
+     "status": "not_found",
+     "source_title": "",
+     "source_url": "",
+     "quote": "",
+     "read": "",
+     "note": "Searched the state's law and official pages; no statement either way."
+    },
+    {
+     "topic": "records",
+     "rule": "The home school keeps pupil attendance records and makes them available to the county superintendent on request.",
+     "value": "attendance records",
+     "status": "required",
+     "source_title": "MCA 20-5-109 Nonpublic and home school requirements for compulsory enrollment exemption (2025)",
+     "source_url": "https://archive.legmt.gov/bills/mca/title_0200/chapter_0050/part_0010/section_0090/0200-0050-0010-0090.html",
+     "quote": "shall maintain records on pupil attendance and make the records available to the county superintendent on request",
+     "read": "2026-12-08",
+     "note": "The law asks only for availability on request, but some counties make a standing yearly request: Yellowstone County's 2026-27 packet asks for each child's attendance and hours record by the end of the school year, and Missoula County asks for an attendance report by September 1 for the previous year (per county pages checked 2026-12-11; not re-readable for this sync, so unconfirmed here). Check with your county."
+    },
+    {
+     "topic": "teacher",
+     "rule": "No official statement found",
+     "value": "",
+     "status": "not_found",
+     "source_title": "",
+     "source_url": "",
+     "quote": "",
+     "read": "",
+     "note": "Searched the state's law and official pages; no statement either way."
+    }
+   ]
+  }
+ ]
+}

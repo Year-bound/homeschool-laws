@@ -1,0 +1,105 @@
+{
+ "license": "CC BY 4.0",
+ "source": "Yearbound (https://yearbound.org/homeschool-laws-dataset)",
+ "updated": "2026-12-29",
+ "disclaimer": "Compiled from official sources. Not legal advice; check the linked source before you act.",
+ "state": "VT",
+ "name": "Vermont",
+ "options": [
+  {
+   "id": "home-study",
+   "name": "Home study program",
+   "legal_basis": "16 V.S.A. § 166b",
+   "rules": [
+    {
+     "topic": "notice",
+     "rule": "The parent sends the Secretary of Education a notice of intent to enroll the child in home study at least 10 business days before home study starts.",
+     "value": "notice of intent ≥10 business days before start",
+     "status": "required",
+     "source_title": "16 V.S.A. § 166b Home study program",
+     "source_url": "https://legislature.vermont.gov/statutes/section/16/003/00166b",
+     "quote": "A parent or legal guardian shall send the Secretary notice of intent to enroll the parent’s or legal guardian’s child in a home study program at least 10 business days prior to commencing home study.",
+     "read": "2026-12-11",
+     "note": "Filings go to the Agency of Education's Home Study Office (online forms, or paper forms by email, fax or mail), not to the district. AOE's Home Study page (https://education.vermont.gov/schools/school-operations/home-study, read 2026-12-11) says: \"Submission of a Notice of Intent does not mean that the student has been enrolled in a Home Study program.\" AOE confirms enrollment by email and then by letter: \"Once you receive this confirmation, you may withdraw your student from their school and begin Home Study.\""
+    },
+    {
+     "topic": "notice",
+     "rule": "Each later year, the notice is provided at least 10 business days before the intended start date of the home study program.",
+     "value": "annual notice ≥10 business days before start",
+     "status": "required",
+     "source_title": "16 V.S.A. § 166b Home study program",
+     "source_url": "https://legislature.vermont.gov/statutes/section/16/003/00166b",
+     "quote": "This notice shall be provided at least 10 business days prior to the intended start date of the home study program.",
+     "read": "2026-12-08",
+     "note": ""
+    },
+    {
+     "topic": "subjects",
+     "rule": "The minimum course of study includes basic communication skills, including reading, writing, and the use of numbers; citizenship, history, and government in Vermont and the United States; and physical education and comprehensive health education.",
+     "value": "basic communication skills, including reading, writing, and the use of numbers; citizenship, history, and government in VT and US; PE and comprehensive health education",
+     "status": "required",
+     "source_title": "16 V.S.A. § 906 Course of study",
+     "source_url": "https://legislature.vermont.gov/statutes/section/16/023/00906",
+     "quote": "the fields of: (1) basic communication skills, including reading, writing, and the use of numbers; (2) citizenship, history, and government in Vermont and the United States; (3) physical education and comprehensive health education",
+     "read": "2026-12-11",
+     "note": "Per § 166b(a)(5), a child 13 or older needs only items (1), (2), (4) and (5)."
+    },
+    {
+     "topic": "subjects",
+     "rule": "The minimum course of study also includes English, American and other literature; the natural sciences; and the fine arts.",
+     "value": "literature; natural sciences; fine arts",
+     "status": "required",
+     "source_title": "16 V.S.A. § 906 Course of study",
+     "source_url": "https://legislature.vermont.gov/statutes/section/16/023/00906",
+     "quote": "(4) English, American, and other literature; (5) the natural sciences; and (6) the fine arts.",
+     "read": "2026-12-08",
+     "note": "Per § 166b(a)(5), a child 13 or older needs only items (1), (2), (4) and (5)."
+    },
+    {
+     "topic": "days_hours",
+     "rule": "The parent attests that the child will get the equivalent of at least 175 days of instruction in the minimum course of study per year.",
+     "value": "175 days",
+     "status": "required",
+     "source_title": "16 V.S.A. § 166b Home study program",
+     "source_url": "https://legislature.vermont.gov/statutes/section/16/003/00166b",
+     "quote": "An attestation that each child being enrolled in home study will be provided the equivalent of at least 175 days of instruction in the minimum course of study per year",
+     "read": "2026-12-08",
+     "note": ""
+    },
+    {
+     "topic": "assessment",
+     "rule": "The parent attests that each child's academic progress will be assessed at the end of each school year and that the parent will keep the record of those assessments.",
+     "value": "annual end-of-year assessment",
+     "status": "required",
+     "source_title": "16 V.S.A. § 166b Home study program",
+     "source_url": "https://legislature.vermont.gov/statutes/section/16/003/00166b",
+     "quote": "An attestation that the academic progress of each child enrolled in a home study program will be assessed at the end of each school year and that the parent or guardian will maintain the record of such assessments.",
+     "read": "2026-12-11",
+     "note": "Permitted means of assessment \"shall include\" (an open list, § 166b(a)(3)): (A) a standardized assessment; (B) a review of the student’s progress by an individual who holds a current Vermont teacher’s certificate; (C) a parent or guardian report and portfolio with a summary of what the student learned and at least four samples of student work; (D) grades from an online academy or school; or (E) evidence of passing of the GED. AOE says families are no longer required to submit the end-of-year assessment to AOE."
+    },
+    {
+     "topic": "records",
+     "rule": "The parent keeps the record of each year's assessment.",
+     "value": "assessment records",
+     "status": "required",
+     "source_title": "16 V.S.A. § 166b Home study program",
+     "source_url": "https://legislature.vermont.gov/statutes/section/16/003/00166b",
+     "quote": "the parent or guardian will maintain the record of such assessments.",
+     "read": "2026-12-08",
+     "note": ""
+    },
+    {
+     "topic": "teacher",
+     "rule": "No official statement found",
+     "value": "",
+     "status": "not_found",
+     "source_title": "",
+     "source_url": "",
+     "quote": "",
+     "read": "",
+     "note": "Searched the state's law and official pages; no statement either way."
+    }
+   ]
+  }
+ ]
+}

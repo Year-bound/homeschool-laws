@@ -1,0 +1,167 @@
+{
+ "license": "CC BY 4.0",
+ "source": "Yearbound (https://yearbound.org/homeschool-laws-dataset)",
+ "updated": "2026-12-29",
+ "disclaimer": "Compiled from official sources. Not legal advice; check the linked source before you act.",
+ "state": "LA",
+ "name": "Louisiana",
+ "options": [
+  {
+   "id": "home-study",
+   "name": "BESE-approved home study program",
+   "legal_basis": "La. R.S. 17:236.1",
+   "rules": [
+    {
+     "topic": "notice",
+     "rule": "The parent applies to the Department of Education within 15 days of starting the program.",
+     "value": "apply within 15 days; renew by Oct 1 yearly",
+     "status": "required",
+     "source_title": "Louisiana law: Home study programs (R.S. 17:236.1)",
+     "source_url": "https://legis.la.gov/legis/Law.aspx?d=80346",
+     "quote": "An initial application must be made within fifteen days after commencement of the program.",
+     "read": "2026-12-29",
+     "note": ""
+    },
+    {
+     "topic": "notice",
+     "rule": "The renewal application is due by October 1 of the school year, or within twelve months of approval, whichever is later.",
+     "value": "renew each year",
+     "status": "required",
+     "source_title": "Louisiana law: Home study programs (R.S. 17:236.1)",
+     "source_url": "https://legis.la.gov/legis/Law.aspx?d=80346",
+     "quote": "A renewal application must be made by the first of October of the school year, or within twelve months of approval of the initial application, whichever is later.",
+     "read": "2026-12-29",
+     "note": ""
+    },
+    {
+     "topic": "subjects",
+     "rule": "The program offers a sustained curriculum of quality at least equal to that of public schools at the same grade level.",
+     "value": "curriculum at least equal to public schools",
+     "status": "required",
+     "source_title": "Louisiana law: Home study programs (R.S. 17:236.1)",
+     "source_url": "https://legis.la.gov/legis/Law.aspx?d=80346",
+     "quote": "a sustained curriculum of quality at least equal to that offered by public schools at the same grade level",
+     "read": "2026-12-29",
+     "note": ""
+    },
+    {
+     "topic": "days_hours",
+     "rule": "The approved home study program runs at least 180 days in the school year.",
+     "value": "180 days",
+     "status": "required",
+     "source_title": "Louisiana Department of Education: Home study guidelines",
+     "source_url": "https://doe.louisiana.gov/docs/default-source/nonpublic-schools/bese-approved-home-study-guidelines-and-instructions.pdf",
+     "quote": "Approved Home Study program for at least 180 days in the school year",
+     "read": "2026-12-29",
+     "note": ""
+    },
+    {
+     "topic": "assessment",
+     "rule": "State testing is not required; a test result is one of three kinds of proof a family can send with its renewal.",
+     "value": "no state testing",
+     "status": "none_in_law",
+     "source_title": "Louisiana Department of Education: Home study guidelines",
+     "source_url": "https://doe.louisiana.gov/docs/default-source/nonpublic-schools/bese-approved-home-study-guidelines-and-instructions.pdf",
+     "quote": "State testing is not required for BESE Approved Home Study programs.",
+     "read": "2026-12-29",
+     "note": ""
+    },
+    {
+     "topic": "records",
+     "rule": "No official statement found",
+     "value": "",
+     "status": "not_found",
+     "source_title": "",
+     "source_url": "",
+     "quote": "",
+     "read": "",
+     "note": "Searched the state's law and official pages; no statement either way."
+    },
+    {
+     "topic": "teacher",
+     "rule": "No official statement found",
+     "value": "",
+     "status": "not_found",
+     "source_title": "",
+     "source_url": "",
+     "quote": "",
+     "read": "",
+     "note": "Searched the state's law and official pages; no statement either way."
+    }
+   ]
+  },
+  {
+   "id": "nonpublic-school",
+   "name": "Nonpublic school not seeking state approval",
+   "legal_basis": "La. R.S. 17:232(C)",
+   "rules": [
+    {
+     "topic": "notice",
+     "rule": "The school reports each child's attendance to the Department of Education within thirty days of the start of the school term.",
+     "value": "enrollment reported within 30 days of the school term",
+     "status": "required",
+     "source_title": "Louisiana law: School attendance (R.S. 17:221)",
+     "source_url": "https://legis.la.gov/legis/Law.aspx?d=80276",
+     "quote": "shall report the attendance of the child to the state Department of Education within thirty days of the start of the school term as provided in R.S. 17:232(C).",
+     "read": "2026-12-29",
+     "note": ""
+    },
+    {
+     "topic": "subjects",
+     "rule": "No official statement found",
+     "value": "",
+     "status": "not_found",
+     "source_title": "",
+     "source_url": "",
+     "quote": "",
+     "read": "",
+     "note": "Searched the state's law and official pages; no statement either way."
+    },
+    {
+     "topic": "days_hours",
+     "rule": "The school runs a minimum session of at least 180 days.",
+     "value": "180 days",
+     "status": "required",
+     "source_title": "Louisiana Department of Education: Nonpublic schools not seeking approval, guidelines",
+     "source_url": "https://doe.louisiana.gov/docs/default-source/nonpublic-schools/nonpublic-schools-not-seeking-state-approval-guidelines-and-instructions.pdf",
+     "quote": "Schools must op erate a minimum session of not less than one hundred eighty days.",
+     "read": "2026-12-29",
+     "note": ""
+    },
+    {
+     "topic": "assessment",
+     "rule": "Students are not required to take state testing.",
+     "value": "none",
+     "status": "none_in_law",
+     "source_title": "Louisiana Department of Education: Nonpublic schools not seeking approval",
+     "source_url": "https://doe.louisiana.gov/topic-pages/louisiana-school-choice/nonpublic-schools-not-seeking-state-approval",
+     "quote": "Are not required to take state testing.",
+     "read": "2026-12-29",
+     "note": ""
+    },
+    {
+     "topic": "records",
+     "rule": "The school keeps student attendance records.",
+     "value": "attendance records",
+     "status": "required",
+     "source_title": "Louisiana Department of Education: Nonpublic schools not seeking approval, guidelines",
+     "source_url": "https://doe.louisiana.gov/docs/default-source/nonpublic-schools/nonpublic-schools-not-seeking-state-approval-guidelines-and-instructions.pdf",
+     "quote": "Schools are to maintain student attendance records",
+     "read": "2026-12-29",
+     "note": ""
+    },
+    {
+     "topic": "teacher",
+     "rule": "No official statement found",
+     "value": "",
+     "status": "not_found",
+     "source_title": "",
+     "source_url": "",
+     "quote": "",
+     "read": "",
+     "note": "Searched the state's law and official pages; no statement either way."
+    }
+   ]
+  }
+ ]
+}

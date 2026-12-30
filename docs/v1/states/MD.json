@@ -1,0 +1,156 @@
+{
+ "license": "CC BY 4.0",
+ "source": "Yearbound (https://yearbound.org/homeschool-laws-dataset)",
+ "updated": "2026-12-29",
+ "disclaimer": "Compiled from official sources. Not legal advice; check the linked source before you act.",
+ "state": "MD",
+ "name": "Maryland",
+ "options": [
+  {
+   "id": "portfolio",
+   "name": "Home instruction with portfolio review by the local school system",
+   "legal_basis": "COMAR 13A.10.01.01",
+   "rules": [
+    {
+     "topic": "notice",
+     "rule": "A parent signs a State Department of Education form consenting to the home instruction requirements and submits it at least 15 days before starting, then verifies continuation each year before the school year; the regulation names the local superintendent, and in practice the form goes to the county school system's home instruction coordinator.",
+     "value": "form to local school system (home instruction coordinator) 15 days before start; annual verification",
+     "status": "required",
+     "source_title": "COMAR 13A.10.01.01 Home Instruction Program",
+     "source_url": "https://regs.maryland.gov/us/md/exec/comar/13A.10.01.01",
+     "quote": "Shall be submitted to the local superintendent at least 15 days before the beginning of a home instruction program. (2) Annual Verification. Annually thereafter, before the beginning of the school year, a parent or guardian shall verify",
+     "read": "2026-12-29",
+     "note": "Parents must also notify the superintendent of any change in status during the year (.01B(3)). MSDE's home instruction page (https://msde.maryland.gov/about/Pages/DEE/NPSA/Home-Instruction.aspx, read 2026-12-11): \"Fill out this form and send it to your local school system's home instruction coordinator.\" Some counties use their own version of the form, sent by email or online (Montgomery County: Form 270-34, emailed to its Home Instruction Office); check with your county."
+    },
+    {
+     "topic": "subjects",
+     "rule": "The program must include English, mathematics, science, social studies, art, music, health, and physical education.",
+     "value": "English, math, science, social studies, art, music, health, PE",
+     "status": "required",
+     "source_title": "COMAR 13A.10.01.01 Home Instruction Program",
+     "source_url": "https://regs.maryland.gov/us/md/exec/comar/13A.10.01.01",
+     "quote": "(b) Include instruction in English, mathematics, science, social studies, art, music, health, and physical education",
+     "read": "2026-12-08",
+     "note": ""
+    },
+    {
+     "topic": "days_hours",
+     "rule": "No number of days or hours is set: instruction takes place on a regular basis during the school year and lasts long enough to carry out the program.",
+     "value": "no set number (regular basis, sufficient duration)",
+     "status": "none_in_law",
+     "source_title": "Maryland regulation: Home instruction program (COMAR 13A.10.01.01)",
+     "source_url": "https://regs.maryland.gov/us/md/exec/comar/13A.10.01.01",
+     "quote": "Take place on a regular basis during the school year and be of sufficient duration to implement the instruction program.",
+     "read": "2026-12-29",
+     "note": ""
+    },
+    {
+     "topic": "assessment",
+     "rule": "The local superintendent or designee reviews the portfolio at the end of each semester of the local school system, at a mutually agreeable time and place, with no more than three reviews per school year.",
+     "value": "portfolio review, max 3 per year; no required test",
+     "status": "required",
+     "source_title": "COMAR 13A.10.01.01 Home Instruction Program",
+     "source_url": "https://regs.maryland.gov/us/md/exec/comar/13A.10.01.01",
+     "quote": "(1) The review is at a time and place mutually agreeable to the representative of the local school system and the parent or guardian; ... (3) There are not more than three reviews during a school year.",
+     "read": "2026-12-08",
+     "note": "Testing is voluntary: COMAR 13A.10.01.02 says 'Upon request of a parent or guardian, a child receiving home instruction may participate' in public school standardized testing."
+    },
+    {
+     "topic": "records",
+     "rule": "The parent keeps a portfolio showing regular, thorough instruction that includes relevant materials, such as instructional materials, reading materials, and examples of the child's writings, worksheets, workbooks, creative materials, and tests.",
+     "value": "portfolio of relevant materials (COMAR's list is examples, not exhaustive)",
+     "status": "required",
+     "source_title": "COMAR 13A.10.01.01 Home Instruction Program",
+     "source_url": "https://regs.maryland.gov/us/md/exec/comar/13A.10.01.01",
+     "quote": "(b) Includes relevant materials, such as instructional materials, reading materials, and examples of the child’s writings, worksheets, workbooks, creative materials, and tests",
+     "read": "2026-12-11",
+     "note": "A college report card or transcript may replace the portfolio for college courses (.01D(2)). MSDE FAQ (https://msde.maryland.gov/media/18382, rev. June 9, 2022, q13): \"This is not an exhaustive list, though, and thus the parent or guardian may provide other materials that he or she finds relevant, so long as they are sufficient to demonstrate regular, thorough instruction.\""
+    },
+    {
+     "topic": "teacher",
+     "rule": "No official statement found",
+     "value": "",
+     "status": "not_found",
+     "source_title": "",
+     "source_url": "",
+     "quote": "",
+     "read": "",
+     "note": "Searched the state's law and official pages; no statement either way."
+    }
+   ]
+  },
+  {
+   "id": "supervised",
+   "name": "Home instruction supervised by a church-operated school or a State Board-approved nonpublic school (umbrella)",
+   "legal_basis": "COMAR 13A.10.01.05",
+   "rules": [
+    {
+     "topic": "notice",
+     "rule": "A parent under school supervision still files the initial notice at least 15 days before starting (the regulation names the local superintendent; in practice the county school system's home instruction coordinator); after that the parent verifies each year with the supervising school or the superintendent.",
+     "value": "form to local school system 15 days before start; parent verifies yearly with the school",
+     "status": "required",
+     "source_title": "COMAR 13A.10.01.05 Home Instruction Under Supervision of Nonpublic School or Institution",
+     "source_url": "https://regs.maryland.gov/us/md/exec/comar/13A.10.01.05",
+     "quote": "A parent or guardian may provide a home instruction program for his or her child without compliance with the requirements of this regulation, other than the requirements of Regulations .01B(1)(b) and .04 of this chapter",
+     "read": "2026-12-27",
+     "note": "Annual verification: .01B(2), by the parent, with the superintendent or the supervising school; .05C is the school's own report to the superintendent. .01B(1)(b) is the 15-day submission rule. MSDE says to send the form to \"your local school system's home instruction coordinator\" (https://msde.maryland.gov/about/Pages/DEE/NPSA/Home-Instruction.aspx, read 2026-12-11). The supervising school must be registered with MSDE: its FAQ (https://msde.maryland.gov/media/18382, rev. June 9, 2022, q11–12) says a school or church organization \"must contact the Maryland State Department of Education for registration procedures\" and links a list of \"nonpublic entities registered to supervise home instruction\"."
+    },
+    {
+     "topic": "subjects",
+     "rule": "The program must offer regular, thorough instruction in the studies usually taught in public schools to children of the same age; no subject list is given.",
+     "value": "studies usually taught in public schools",
+     "status": "required",
+     "source_title": "COMAR 13A.10.01.05 Home Instruction Under Supervision of Nonpublic School or Institution",
+     "source_url": "https://regs.maryland.gov/us/md/exec/comar/13A.10.01.05",
+     "quote": "if that program offers regular, thorough instruction during the school year in the studies usually taught in the public schools to children of the same age",
+     "read": "2026-12-08",
+     "note": ""
+    },
+    {
+     "topic": "days_hours",
+     "rule": "No number of days or hours is set: instruction must be regular and thorough during the school year.",
+     "value": "no set number (regular during the school year)",
+     "status": "none_in_law",
+     "source_title": "Maryland regulation: Supervision by a nonpublic school or church organization (COMAR 13A.10.01.05)",
+     "source_url": "https://regs.maryland.gov/us/md/exec/comar/13A.10.01.05",
+     "quote": "if that program offers regular, thorough instruction during the school year in the studies usually taught in the public schools to children of the same age",
+     "read": "2026-12-29",
+     "note": ""
+    },
+    {
+     "topic": "assessment",
+     "rule": "No official statement found",
+     "value": "",
+     "status": "not_found",
+     "source_title": "",
+     "source_url": "",
+     "quote": "",
+     "read": "",
+     "note": "Searched the state's law and official pages; no statement either way."
+    },
+    {
+     "topic": "records",
+     "rule": "No official statement found",
+     "value": "",
+     "status": "not_found",
+     "source_title": "",
+     "source_url": "",
+     "quote": "",
+     "read": "",
+     "note": "Searched the state's law and official pages; no statement either way."
+    },
+    {
+     "topic": "teacher",
+     "rule": "No official statement found",
+     "value": "",
+     "status": "not_found",
+     "source_title": "",
+     "source_url": "",
+     "quote": "",
+     "read": "",
+     "note": "Searched the state's law and official pages; no statement either way."
+    }
+   ]
+  }
+ ]
+}

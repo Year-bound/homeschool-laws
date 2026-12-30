@@ -1,0 +1,83 @@
+{
+ "license": "CC BY 4.0",
+ "source": "Yearbound (https://yearbound.org/homeschool-laws-dataset)",
+ "updated": "2026-12-29",
+ "disclaimer": "Compiled from official sources. Not legal advice; check the linked source before you act.",
+ "state": "NJ",
+ "name": "New Jersey",
+ "options": [
+  {
+   "id": "equivalent-instruction",
+   "name": "Equivalent instruction elsewhere than at school",
+   "legal_basis": "N.J.S.A. 18A:38-25",
+   "rules": [
+    {
+     "topic": "notice",
+     "rule": "No notice is required in general; NJDOE encourages parents to notify the local board. Exception: a parent withdrawing an enrolled high school student completes the district's transfer form.",
+     "value": "none routinely; transfer form when withdrawing a high school student",
+     "status": "none_in_law",
+     "source_title": "New Jersey Department of Education, Frequently Asked Questions: Homeschooling",
+     "source_url": "https://www.nj.gov/education/safety/nontraditional/faq_homeschool.shtml",
+     "quote": "the New Jersey Department of Education encourages parents to notify the local board of education",
+     "read": "2026-12-11",
+     "note": "Same page: \"the parent/guardian will be required to complete a transfer form\" (high school withdrawal); a board with credible evidence may request documentation such as a letter of intent. Not a step for starting a homeschool: after a district refuses to enroll a child (a residency dispute), the parent may give a written statement that the child will be educated elsewhere; NJDOE's residency page (https://www.nj.gov/education/residency/index.shtml, read 2026-12-11) lists the \"Statement of Compliance with Compulsory Education Law (N.J.A.C. 6A:22-4.1 and 4.2)\". For a child enrolled now, some districts have their own withdrawal form; check with your district. FAQ page carries no revision date."
+    },
+    {
+     "topic": "subjects",
+     "rule": "No official statement found",
+     "value": "",
+     "status": "not_found",
+     "source_title": "",
+     "source_url": "",
+     "quote": "",
+     "read": "",
+     "note": "Searched the state's law and official pages; no statement either way."
+    },
+    {
+     "topic": "days_hours",
+     "rule": "No official statement found",
+     "value": "",
+     "status": "not_found",
+     "source_title": "",
+     "source_url": "",
+     "quote": "",
+     "read": "",
+     "note": "Searched the state's law and official pages; no statement either way."
+    },
+    {
+     "topic": "assessment",
+     "rule": "A child educated elsewhere than at school is not required to take a state or district standardized test.",
+     "value": "none",
+     "status": "none_in_law",
+     "source_title": "New Jersey Department of Education, Frequently Asked Questions: Homeschooling",
+     "source_url": "https://www.nj.gov/education/safety/nontraditional/faq_homeschool.shtml",
+     "quote": "A child educated elsewhere than at school is not required to sit for a state or district standardized test.",
+     "read": "2026-12-08",
+     "note": ""
+    },
+    {
+     "topic": "records",
+     "rule": "No official statement found",
+     "value": "",
+     "status": "not_found",
+     "source_title": "",
+     "source_url": "",
+     "quote": "",
+     "read": "",
+     "note": "Searched the state's law and official pages; no statement either way."
+    },
+    {
+     "topic": "teacher",
+     "rule": "The parent or instructor does not need New Jersey teacher certification.",
+     "value": "none",
+     "status": "none_in_law",
+     "source_title": "New Jersey Department of Education, Frequently Asked Questions: Homeschooling",
+     "source_url": "https://www.nj.gov/education/safety/nontraditional/faq_homeschool.shtml",
+     "quote": "is not required by law to be certified as a teacher in the State of New Jersey.",
+     "read": "2026-12-08",
+     "note": ""
+    }
+   ]
+  }
+ ]
+}

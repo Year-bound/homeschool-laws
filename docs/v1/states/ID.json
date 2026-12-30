@@ -1,0 +1,83 @@
+{
+ "license": "CC BY 4.0",
+ "source": "Yearbound (https://yearbound.org/homeschool-laws-dataset)",
+ "updated": "2026-12-29",
+ "disclaimer": "Compiled from official sources. Not legal advice; check the linked source before you act.",
+ "state": "ID",
+ "name": "Idaho",
+ "options": [
+  {
+   "id": "home-school",
+   "name": "Homeschool",
+   "legal_basis": "Idaho Code § 33-202",
+   "rules": [
+    {
+     "topic": "notice",
+     "rule": "No registration or sign-up is required to homeschool.",
+     "value": "none",
+     "status": "none_in_law",
+     "source_title": "Idaho Department of Education: Homeschool",
+     "source_url": "https://www.sde.idaho.gov/about-us/departments/school-choice/home-school/",
+     "quote": "There is no registration or sign up procedure required",
+     "read": "2026-12-08",
+     "note": "No state filing. If your child is enrolled in a public school, check with the school or district about how it handles withdrawal; some districts use their own withdrawal form (not confirmed on official pages)."
+    },
+    {
+     "topic": "subjects",
+     "rule": "The child is instructed in the subjects commonly and usually taught in Idaho public schools.",
+     "value": "subjects commonly taught in public schools",
+     "status": "required",
+     "source_title": "Idaho law: School attendance and home instruction (Idaho Code § 33-202)",
+     "source_url": "https://legislature.idaho.gov/statutesrules/idstat/Title33/T33CH2/SECT33-202/",
+     "quote": "shall cause the child to be instructed in subjects commonly and usually taught in the public schools of the state of Idaho.",
+     "read": "2026-12-29",
+     "note": ""
+    },
+    {
+     "topic": "days_hours",
+     "rule": "No official statement found",
+     "value": "",
+     "status": "not_found",
+     "source_title": "",
+     "source_url": "",
+     "quote": "",
+     "read": "",
+     "note": "Searched the state's law and official pages; no statement either way."
+    },
+    {
+     "topic": "assessment",
+     "rule": "Homeschooled children have no state testing requirement.",
+     "value": "none",
+     "status": "none_in_law",
+     "source_title": "Idaho Department of Education: Frequently Asked Questions about Homeschooling",
+     "source_url": "https://www.sde.idaho.gov/wp-content/uploads/2025/06/Home-School-FAQ.pdf",
+     "quote": "There are no requirements for state testing for homeschooling families.",
+     "read": "2026-12-08",
+     "note": ""
+    },
+    {
+     "topic": "records",
+     "rule": "No official statement found",
+     "value": "",
+     "status": "not_found",
+     "source_title": "",
+     "source_url": "",
+     "quote": "",
+     "read": "",
+     "note": "Searched the state's law and official pages; no statement either way."
+    },
+    {
+     "topic": "teacher",
+     "rule": "Homeschooling parents do not need a teaching license.",
+     "value": "none",
+     "status": "none_in_law",
+     "source_title": "Idaho Department of Education: Frequently Asked Questions about Homeschooling",
+     "source_url": "https://www.sde.idaho.gov/wp-content/uploads/2025/06/Home-School-FAQ.pdf",
+     "quote": "Parents/Guardians homeschooling their children are not required to hold teaching licenses.",
+     "read": "2026-12-08",
+     "note": ""
+    }
+   ]
+  }
+ ]
+}

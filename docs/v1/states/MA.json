@@ -1,0 +1,83 @@
+{
+ "license": "CC BY 4.0",
+ "source": "Yearbound (https://yearbound.org/homeschool-laws-dataset)",
+ "updated": "2026-12-29",
+ "disclaimer": "Compiled from official sources. Not legal advice; check the linked source before you act.",
+ "state": "MA",
+ "name": "Massachusetts",
+ "options": [
+  {
+   "id": "home-school",
+   "name": "District-approved home schooling",
+   "legal_basis": "G.L. c. 76, § 1 (as described by DESE)",
+   "rules": [
+    {
+     "topic": "notice",
+     "rule": "Parents must first notify the school district where they live, preferably in writing, and must have a home schooling plan approved in advance by that district before starting.",
+     "value": "notify district, then advance approval of plan",
+     "status": "required",
+     "source_title": "DESE: Home Schooling",
+     "source_url": "https://www.doe.mass.edu/homeschool/",
+     "quote": "Parents planning to educate their child at home must notify (preferably in writing) the district in which they live as the first step in the approval process. Notification alone does not authorize a parent to begin home schooling.",
+     "read": "2026-12-11",
+     "note": "Applies to children of compulsory school age (6-16). Page last updated November 23, 2020. Statute site (malegislature.gov) did not respond on 2026-12-08. In practice, larger districts (e.g., Boston, Springfield, Worcester) appear to run a home schooling office with their own yearly plan or notification form, by email, mail or online; seen only in search results on 2026-12-11, so unconfirmed. Check with your district for its form and whether it asks for a new plan each year."
+    },
+    {
+     "topic": "subjects",
+     "rule": "Home instruction must cover all the studies required by law, and must equal in thoroughness and efficiency, and in the progress made therein, the instruction in the public schools in the same town; the official page does not list the subjects.",
+     "value": "all studies required by law (list not given)",
+     "status": "required",
+     "source_title": "DESE: Home Schooling",
+     "source_url": "https://www.doe.mass.edu/homeschool/",
+     "quote": "\"instruction in all the studies required by law equals in thoroughness and efficiency, and in the progress made therein, that in the public schools in the same town.\"",
+     "read": "2026-12-11",
+     "note": "The subject list (G.L. c. 71, § 1) was not confirmed on an official site (malegislature.gov did not respond); ask your district."
+    },
+    {
+     "topic": "days_hours",
+     "rule": "Public school structured learning time requirements do not apply to home schooling; no state number of days or hours is set.",
+     "value": "none",
+     "status": "none_in_law",
+     "source_title": "DESE: Home Schooling",
+     "source_url": "https://www.doe.mass.edu/homeschool/",
+     "quote": "The requirements that apply to public schools, such as educator licensing or structured learning time, do not apply to home schooling.",
+     "read": "2026-12-08",
+     "note": "Districts typically review the plan's duration and frequency of instruction."
+    },
+    {
+     "topic": "assessment",
+     "rule": "No official statement found",
+     "value": "",
+     "status": "not_found",
+     "source_title": "",
+     "source_url": "",
+     "quote": "",
+     "read": "",
+     "note": "Searched the state's law and official pages; no statement either way."
+    },
+    {
+     "topic": "records",
+     "rule": "No official statement found",
+     "value": "",
+     "status": "not_found",
+     "source_title": "",
+     "source_url": "",
+     "quote": "",
+     "read": "",
+     "note": "Searched the state's law and official pages; no statement either way."
+    },
+    {
+     "topic": "teacher",
+     "rule": "Public school educator licensing requirements do not apply to home schooling parents.",
+     "value": "none",
+     "status": "none_in_law",
+     "source_title": "DESE: Home Schooling",
+     "source_url": "https://www.doe.mass.edu/homeschool/",
+     "quote": "The requirements that apply to public schools, such as educator licensing or structured learning time, do not apply to home schooling.",
+     "read": "2026-12-08",
+     "note": ""
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,156 @@
+{
+ "license": "CC BY 4.0",
+ "source": "Yearbound (https://yearbound.org/homeschool-laws-dataset)",
+ "updated": "2026-12-29",
+ "disclaimer": "Compiled from official sources. Not legal advice; check the linked source before you act.",
+ "state": "TN",
+ "name": "Tennessee",
+ "options": [
+  {
+   "id": "independent-home-school",
+   "name": "Independent home school",
+   "legal_basis": "Tenn. Code Ann. § 49-6-3050",
+   "rules": [
+    {
+     "topic": "notice",
+     "rule": "A new Intent to Home School Form or district-specific electronic form is submitted before the start of each school year.",
+     "value": "intent form; before each school year",
+     "status": "required",
+     "source_title": "TDOE, Independent Home School Requirements: Grades K-12 (Revised June 2026)",
+     "source_url": "https://www.tn.gov/content/dam/tn/education/nonpublic/Independent_Home_School_Requirements.pdf",
+     "quote": "A new Intent to Home School Form or district specific electronic form must be submitted prior to the start of each school year.",
+     "read": "2026-12-11",
+     "note": "First registration: 'Anytime. There is no deadline for registering your child for home school the first time.' The law (T.C.A. § 49-6-3050(b)(1)) addresses the notice to the local director of schools; in practice each district's home school coordinator handles it, usually by email. TDOE's Home Schooling page says \"Each Tennessee school district has a home school coordinator\" and lists them. Most Tennessee homeschoolers use a church-related umbrella school instead (see that option)."
+    },
+    {
+     "topic": "subjects",
+     "rule": "The parent submits a proposed curriculum, but the law does not specify what it should be.",
+     "value": "no curriculum specified",
+     "status": "none_in_law",
+     "source_title": "Tennessee Department of Education: Home school questions and answers (PDF)",
+     "source_url": "https://www.tn.gov/content/dam/tn/education/nonpublic/Home_School_FAQ.pdf",
+     "quote": "Tenn. Code Ann. § 49-6-3050 states that the parent or legal guardian shall submit the proposed curriculum to the director of schools; however, it does not specify what that curriculum should be.",
+     "read": "2026-12-29",
+     "note": ""
+    },
+    {
+     "topic": "days_hours",
+     "rule": "Students receive at least 4 hours of instruction per day for 180 days per school year.",
+     "value": "180 days; 4 hours/day",
+     "status": "required",
+     "source_title": "TDOE, Independent Home School Requirements: Grades K-12 (Revised June 2026)",
+     "source_url": "https://www.tn.gov/content/dam/tn/education/nonpublic/Independent_Home_School_Requirements.pdf",
+     "quote": "Students must receive a minimum of four (4) hours of instruction per day for 180 days per school year.",
+     "read": "2026-12-08",
+     "note": ""
+    },
+    {
+     "topic": "assessment",
+     "rule": "Students in grades 5, 7, and 9 take a standardized test.",
+     "value": "grades 5, 7, 9; results filed",
+     "status": "required",
+     "source_title": "TDOE, Independent Home School Requirements: Grades K-12 (Revised June 2026)",
+     "source_url": "https://www.tn.gov/content/dam/tn/education/nonpublic/Independent_Home_School_Requirements.pdf",
+     "quote": "Students in grades 5, 7, and 9 must take a standardized test.",
+     "read": "2026-12-08",
+     "note": "Options: a parent-selected nationally normed test proctored by a non-relative, or the state tests given to public school students. Results go to the parent-teacher, director of schools (or designee), and state board. Some district pages still describe the pre-2026 testing rules (for example end-of-course exams in grade 9); TDOE's June 2026 documents reflect 2026 Public Chapter 912. Check with your district's home school coordinator if they differ."
+    },
+    {
+     "topic": "records",
+     "rule": "Attendance records are submitted to the director of schools (or designee) in the student's district at the end of each school year.",
+     "value": "attendance records to district at year end",
+     "status": "required",
+     "source_title": "TDOE, Independent Home School Requirements: Grades K-12 (Revised June 2026)",
+     "source_url": "https://www.tn.gov/content/dam/tn/education/nonpublic/Independent_Home_School_Requirements.pdf",
+     "quote": "Attendance records must be submitted to the director of schools (or designee) in the school district where the student lives at the end of each school year.",
+     "read": "2026-12-11",
+     "note": "In practice attendance goes to the district's home school coordinator; Knox County Schools asks for it by June 30 (Knox County home school page, read 2026-12-11). Check your district's due date. TDOE also says the parent-teacher creates and maintains grades and transcripts; that is Department guidance, not a duty in the statute."
+    },
+    {
+     "topic": "teacher",
+     "rule": "Parent-teachers must have a high school diploma or equivalency credential, with proof submitted with the intent form.",
+     "value": "HS diploma or equivalency",
+     "status": "required",
+     "source_title": "TDOE, Independent Home School Requirements: Grades K-12 (Revised June 2026)",
+     "source_url": "https://www.tn.gov/content/dam/tn/education/nonpublic/Independent_Home_School_Requirements.pdf",
+     "quote": "Parent-teachers must have a high school diploma or equivalency credential. Proof of education must be submitted with the intent form.",
+     "read": "2026-12-08",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "church-related-umbrella",
+   "name": "Church-related umbrella school (most common route)",
+   "legal_basis": "Tenn. Code Ann. § 49-6-3050",
+   "rules": [
+    {
+     "topic": "notice",
+     "rule": "A family enrolled in a church-related umbrella school files no Intent to Home School form with the district; on withdrawal from public school, the district may ask for proof of enrollment in the umbrella school.",
+     "value": "no notice of intent; proof of enrollment if the district asks",
+     "status": "none_in_law",
+     "source_title": "TDOE, Home Schooling in Tennessee",
+     "source_url": "https://www.tn.gov/education/families/school-options/home-schooling-in-tn.html",
+     "quote": "An Intent to Home School form is not required for students enrolled in a church-related school because these programs are approved non-public schools.",
+     "read": "2026-12-11",
+     "note": "Same page: \"However, upon withdrawal from public school, parents or legal guardians may be required to provide proof of enrollment in the church-related school to the local school district.\" The umbrella school is responsible for record-keeping and testing. Most Tennessee homeschoolers use this route: the Comptroller's research office (OREA, 2018 snapshot) estimated about 80% in 2016-17, its last count."
+    },
+    {
+     "topic": "subjects",
+     "rule": "No official statement found",
+     "value": "",
+     "status": "not_found",
+     "source_title": "",
+     "source_url": "",
+     "quote": "",
+     "read": "",
+     "note": "Searched the state's law and official pages; no statement either way."
+    },
+    {
+     "topic": "days_hours",
+     "rule": "The State Board's rule asks church-related schools for at least 180 instructional days; the umbrella school sets how a home student meets it.",
+     "value": "180 days",
+     "status": "required",
+     "source_title": "Tenn. Comp. R. & Regs. 0520-07-02-.05(3)(h)",
+     "source_url": "https://publications.tnsosfiles.com/rules/0520/0520-07/0520-07-02.20240616.pdf",
+     "quote": "Each school shall maintain an operating schedule that includes the minimum number of instructional days (180) and minimum number of hours per day (6½) required of public schools.",
+     "read": "2026-12-27",
+     "note": ""
+    },
+    {
+     "topic": "assessment",
+     "rule": "State law sets no test of its own here: the parent follows the church-related school's requirements and is exempt from the rest of the home school section.",
+     "value": "set by the church-related school",
+     "status": "none_in_law",
+     "source_title": "Tennessee law: Home school options and the yearly notice (Tenn. Code Ann. § 49-6-3050, 2011 Public Chapter 499)",
+     "source_url": "https://publications.tnsosfiles.com/acts/107/pub/pc0499.pdf",
+     "quote": "Such parent-teacher shall be subject to the requirements established by the church-related school for home school teachers and exempt from the rest of the provisions of this section.",
+     "read": "2026-12-29",
+     "note": ""
+    },
+    {
+     "topic": "records",
+     "rule": "No official statement found",
+     "value": "",
+     "status": "not_found",
+     "source_title": "",
+     "source_url": "",
+     "quote": "",
+     "read": "",
+     "note": "Searched the state's law and official pages; no statement either way."
+    },
+    {
+     "topic": "teacher",
+     "rule": "A parent who registers with a church-related school to teach grades 9 to 12 at home needs at least a high school diploma or GED. For lower grades the umbrella school sets the rule.",
+     "value": "HS diploma or GED for grades 9–12",
+     "status": "required",
+     "source_title": "2011 Tenn. Public Chapter 499, § 49-6-3050(a)(2)(B)",
+     "source_url": "https://publications.tnsosfiles.com/acts/107/pub/pc0499.pdf",
+     "quote": "Parent-teachers who register with an organization, as defined by § 49-50-801, for conducting a home school for students in grades nine through twelve (9-12) shall possess at least a high school diploma or general education development certificate (GED).",
+     "read": "2026-12-27",
+     "note": ""
+    }
+   ]
+  }
+ ]
+}

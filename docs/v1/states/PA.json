@@ -1,0 +1,156 @@
+{
+ "license": "CC BY 4.0",
+ "source": "Yearbound (https://yearbound.org/homeschool-laws-dataset)",
+ "updated": "2026-12-29",
+ "disclaimer": "Compiled from official sources. Not legal advice; check the linked source before you act.",
+ "state": "PA",
+ "name": "Pennsylvania",
+ "options": [
+  {
+   "id": "home-education",
+   "name": "Home education program",
+   "legal_basis": "24 P.S. § 13-1327.1",
+   "rules": [
+    {
+     "topic": "notice",
+     "rule": "The parent files an affidavit with the superintendent of the school district of residence before the program starts and annually thereafter on August 1.",
+     "value": "affidavit before start, then by Aug 1 yearly, to the superintendent (in practice the superintendent's office or district home education contact)",
+     "status": "required",
+     "source_title": "24 P.S. § 13-1327.1 Home Education Program (PA General Assembly)",
+     "source_url": "https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?txtType=PDF&SessYr=1949&SessInd=0&ActNum=0014.&chpt=013.&subchpt=000.&sctn=027.&subsctn=001.",
+     "quote": "filed prior to the commencement of the home education program and annually thereafter on August 1 with the superintendent of the school district of residence",
+     "read": "2026-12-11",
+     "note": "The affidavit also sets out the supervisor, each child's name and age, site address and phone, an outline of education objectives by subject, immunization and health evidence, and a criminal-history certification. PDE's guide (rev. May 2026) says an unsworn declaration, signed under penalty of perjury without a notary, may be used instead. In practice the affidavit goes to the superintendent's office or the district's home education contact, often by email: the School District of Philadelphia's Office of Home Education and Private Tutoring takes it by email only (https://www.philasd.org/homeschooling/, read 2026-12-11 from the Internet Archive copy of 2026-07-12; live page down), and Mt. Lebanon and North Allegheny take it by email, mail or in person (district pages, read 2026-12-11 from Internet Archive copies). Check with your district."
+    },
+    {
+     "topic": "subjects",
+     "rule": "Elementary programs must teach English (spelling, reading, writing), arithmetic, science, geography, US and Pennsylvania history, civics and safety education, among other statutory subjects; secondary programs have a separate statutory list.",
+     "value": "elementary and secondary statutory lists",
+     "status": "required",
+     "source_title": "24 P.S. § 13-1327.1 Home Education Program (PA General Assembly)",
+     "source_url": "https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?txtType=PDF&SessYr=1949&SessInd=0&ActNum=0014.&chpt=013.&subchpt=000.&sctn=027.&subsctn=001.",
+     "quote": "At the elementary school level, the following courses shall be taught: English, to include spelling, reading and writing; arithmetic; science; geography; history of the United States and Pennsylvania; civics; safety education",
+     "read": "2026-12-08",
+     "note": "Secondary (§ 1327.1(c)(2)): English (language, literature, speech, composition); science; geography; social studies (civics, world history, US and PA history); mathematics (general math, algebra, geometry); art; music; physical education; health; fire safety education. Statute defines elementary as grades K-6 and secondary as 7-12 (§ 1327.1(e)(1)(i)-(ii))."
+    },
+    {
+     "topic": "days_hours",
+     "rule": "The program must provide at least 180 days of instruction, or 900 hours a year at the elementary level or 990 hours a year at the secondary level.",
+     "value": "180 days or 900 hrs (elem) / 990 hrs (sec)",
+     "status": "required",
+     "source_title": "24 P.S. § 13-1327.1 Home Education Program (PA General Assembly)",
+     "source_url": "https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?txtType=PDF&SessYr=1949&SessInd=0&ActNum=0014.&chpt=013.&subchpt=000.&sctn=027.&subsctn=001.",
+     "quote": "provides a minimum of one hundred eighty (180) days of instruction or nine hundred (900) hours of instruction per year at the elementary level, or nine hundred ninety (990) hours per year at the secondary level",
+     "read": "2026-12-08",
+     "note": ""
+    },
+    {
+     "topic": "assessment",
+     "rule": "An evaluator's certification that an appropriate education is occurring is given to the superintendent of the district of residence by June 30 each year.",
+     "value": "tests in grades 3, 5, 8 (kept); evaluation filed by June 30 yearly",
+     "status": "required",
+     "source_title": "24 P.S. § 13-1327.1 Home Education Program (PA General Assembly)",
+     "source_url": "https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?txtType=PDF&SessYr=1949&SessInd=0&ActNum=0014.&chpt=013.&subchpt=000.&sctn=027.&subsctn=001.",
+     "quote": "An evaluator's certification stating that an appropriate education is occurring for the school year under review shall be provided by the supervisor to the superintendent of the public school district of residence by June 30 of each year.",
+     "read": "2026-12-08",
+     "note": "Testing: § 1327.1(e)(1) requires 'in grades three, five and eight results of nationally normed standardized achievement tests in reading/language arts and mathematics or the results of Statewide tests' and that tests 'shall not be administered by the child's parent or guardian.' PDE guide: results 'are not reported to the school district.' Evaluator may not be the supervisor or spouse (§ 1327.1(e)(2))."
+    },
+    {
+     "topic": "records",
+     "rule": "The portfolio has a log, made at the time of instruction, naming by title the reading materials used, plus samples of any writings, worksheets, workbooks or creative materials used or developed by the student.",
+     "value": "portfolio kept by parent: log of reading materials + samples of any writings, worksheets, workbooks or creative materials used or developed by the student; grade 3, 5, 8 test results",
+     "status": "required",
+     "source_title": "24 P.S. § 13-1327.1 Home Education Program (PA General Assembly)",
+     "source_url": "https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?txtType=PDF&SessYr=1949&SessInd=0&ActNum=0014.&chpt=013.&subchpt=000.&sctn=027.&subsctn=001.",
+     "quote": "The portfolio shall consist of a log, made contemporaneously with the instruction, which designates by title the reading materials used, samples of any writings, worksheets, workbooks or creative materials used or developed by the student",
+     "read": "2026-12-11",
+     "note": "The statute's list covers materials the student used, not only finished work. § 1327.1(e)(1) also puts the grade 3, 5 and 8 test results (reading/language arts and mathematics) in the portfolio. PDE guide (rev. May 2026): since Act 196 of 2014 'the portfolio no longer is submitted to the school district.'"
+    },
+    {
+     "topic": "teacher",
+     "rule": "The supervisor responsible for instruction must have a high school diploma or its equivalent.",
+     "value": "high school diploma or equivalent",
+     "status": "required",
+     "source_title": "24 P.S. § 13-1327.1 Home Education Program (PA General Assembly)",
+     "source_url": "https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?txtType=PDF&SessYr=1949&SessInd=0&ActNum=0014.&chpt=013.&subchpt=000.&sctn=027.&subsctn=001.",
+     "quote": "\"Supervisor\" shall mean the parent or guardian or such person having legal custody of the child or children who shall be responsible for the provision of instruction, provided that such person has a high school diploma or its equivalent.",
+     "read": "2026-12-08",
+     "note": "The affidavit also certifies no § 111(e) convictions in the prior five years for the supervisor, adults in the home and legal custodians."
+    }
+   ]
+  },
+  {
+   "id": "private-tutor",
+   "name": "Properly qualified private tutor (rarely used: about 3% of children taught at home in 2025-26)",
+   "legal_basis": "24 P.S. § 13-1327(a); 22 Pa. Code § 11.31",
+   "rules": [
+    {
+     "topic": "notice",
+     "rule": "The private tutor files a copy of their Pennsylvania teaching certification and the required criminal history record with the student's district of residence superintendent.",
+     "value": "tutor files certification + criminal history record",
+     "status": "required",
+     "source_title": "24 P.S. § 13-1327 Compulsory School Attendance (PA General Assembly)",
+     "source_url": "https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?txtType=PDF&SessYr=1949&SessInd=0&ActNum=0014.&chpt=013.&subchpt=000.&sctn=027.&subsctn=000.",
+     "quote": "The private tutor must file a copy of his Pennsylvania certification and the required criminal history record with the student's district of residence superintendent.",
+     "read": "2026-12-08",
+     "note": "22 Pa. Code § 11.31(b) adds: 'School district approval is not required to commence private tutoring' and 'The parent shall provide written assurance that the instructional requirements listed in this section have been met.' No deadline is stated. Rarely used: in 2025-26, 1,494 children were privately tutored against 47,590 in home education programs (PDE Home Education Data by District and County 2025-2026, https://www.pa.gov/content/dam/copapwp-pagov/en/education/documents/data-and-reporting/home-school-education/homeschool%20data%20by%20district%20and%20county.xlsx, read 2026-12-11)."
+    },
+    {
+     "topic": "subjects",
+     "rule": "Secondary tutoring must include art, English, health, mathematics, music, physical education, science and social studies (including civics, world history, and US and Pennsylvania history); elementary has a separate regulatory list.",
+     "value": "elementary and secondary regulatory lists",
+     "status": "required",
+     "source_title": "22 Pa. Code § 11.31 Students not enrolled in public schools due to private tutoring",
+     "source_url": "https://www.pacodeandbulletin.gov/Display/pacode?file=/secure/pacode/data/022/chapter11/s11.31.html",
+     "quote": "For secondary school level students, the instruction must include: art; English; health; mathematics; music; physical education; science; and social studies, including civics, world history, United States and Pennsylvania history.",
+     "read": "2026-12-08",
+     "note": "Elementary list in § 11.31(a)(1): English, including spelling, reading and writing; arithmetic; geography; US and PA history; science; civics; safety education (fires); health, including physical education and physiology; music; art. Rarely used: in 2025-26, 1,494 children were privately tutored against 47,590 in home education programs (PDE Home Education Data by District and County 2025-2026, https://www.pa.gov/content/dam/copapwp-pagov/en/education/documents/data-and-reporting/home-school-education/homeschool%20data%20by%20district%20and%20county.xlsx, read 2026-12-11)."
+    },
+    {
+     "topic": "days_hours",
+     "rule": "Tutoring must be given during the school year for at least 180 days, or 900 hours for elementary or 990 hours for secondary students.",
+     "value": "180 days or 900 hrs (elem) / 990 hrs (sec)",
+     "status": "required",
+     "source_title": "22 Pa. Code § 11.31 Students not enrolled in public schools due to private tutoring",
+     "source_url": "https://www.pacodeandbulletin.gov/Display/pacode?file=/secure/pacode/data/022/chapter11/s11.31.html",
+     "quote": "The instruction must be given during the school year for a minimum of 180 days of instruction or for a minimum of 900 hours of instruction for an elementary level student and a minimum of 990 hours",
+     "read": "2026-12-08",
+     "note": "Rarely used: in 2025-26, 1,494 children were privately tutored against 47,590 in home education programs (PDE Home Education Data by District and County 2025-2026, https://www.pa.gov/content/dam/copapwp-pagov/en/education/documents/data-and-reporting/home-school-education/homeschool%20data%20by%20district%20and%20county.xlsx, read 2026-12-11)."
+    },
+    {
+     "topic": "assessment",
+     "rule": "No evaluation is required for privately tutored students.",
+     "value": "none",
+     "status": "none_in_law",
+     "source_title": "PDE Home Education and Private Tutoring Guide (revised May 2026)",
+     "source_url": "https://www.pa.gov/content/dam/copapwp-pagov/en/education/documents/instruction/home-education-and-private-tutoring/home%20education%20and%20private%20tutoring%20guide.pdf",
+     "quote": "No evaluation required",
+     "read": "2026-12-08",
+     "note": "From PDE's 'Private Tutoring Versus Home Education Programs' list. Under 22 Pa. Code § 11.31(b)(3), after a complaint the superintendent may request evidence of academic progress. Rarely used: in 2025-26, 1,494 children were privately tutored against 47,590 in home education programs (PDE Home Education Data by District and County 2025-2026, https://www.pa.gov/content/dam/copapwp-pagov/en/education/documents/data-and-reporting/home-school-education/homeschool%20data%20by%20district%20and%20county.xlsx, read 2026-12-11)."
+    },
+    {
+     "topic": "records",
+     "rule": "No official statement found",
+     "value": "",
+     "status": "not_found",
+     "source_title": "",
+     "source_url": "",
+     "quote": "",
+     "read": "",
+     "note": "Searched the state's law and official pages; no statement either way."
+    },
+    {
+     "topic": "teacher",
+     "rule": "The tutor must be certified to teach in Pennsylvania public schools and teach children of a single family.",
+     "value": "PA teaching certificate",
+     "status": "required",
+     "source_title": "24 P.S. § 13-1327 Compulsory School Attendance (PA General Assembly)",
+     "source_url": "https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?txtType=PDF&SessYr=1949&SessInd=0&ActNum=0014.&chpt=013.&subchpt=000.&sctn=027.&subsctn=000.",
+     "quote": "\"properly qualified private tutor\" shall mean a person who is certified by the Commonwealth of Pennsylvania to teach in the public schools of Pennsylvania; who is teaching one or more children who are members of a single family",
+     "read": "2026-12-08",
+     "note": "PDE guide: a parent may act as private tutor for their own children if PA-certified. Rarely used: in 2025-26, 1,494 children were privately tutored against 47,590 in home education programs (PDE Home Education Data by District and County 2025-2026, https://www.pa.gov/content/dam/copapwp-pagov/en/education/documents/data-and-reporting/home-school-education/homeschool%20data%20by%20district%20and%20county.xlsx, read 2026-12-11)."
+    }
+   ]
+  }
+ ]
+}

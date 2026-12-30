@@ -1,0 +1,83 @@
+{
+ "license": "CC BY 4.0",
+ "source": "Yearbound (https://yearbound.org/homeschool-laws-dataset)",
+ "updated": "2026-12-29",
+ "disclaimer": "Compiled from official sources. Not legal advice; check the linked source before you act.",
+ "state": "NH",
+ "name": "New Hampshire",
+ "options": [
+  {
+   "id": "home-education",
+   "name": "Home education",
+   "legal_basis": "RSA 193-A as amended by HB 1268 (2026)",
+   "rules": [
+    {
+     "topic": "notice",
+     "rule": "Parents notify only when withdrawing a student from public school or seeking access to public school courses, activities, or co-curricular programs under RSA 193:1-c.",
+     "value": "only on public-school withdrawal or to access public programs",
+     "status": "required",
+     "source_title": "NHED, Home Education Freedom Act (HB 1268) FAQ for Schools and Districts (July 2026)",
+     "source_url": "https://www.education.nh.gov/sites/g/files/ehbemt326/files/inline-documents/2026/home-education-freedom-act-faq-updated.pdf",
+     "quote": "Notification is only required if a student is being withdrawn from public school or when the family seeks access to public school courses, activities, or co-curricular programs under RSA 193:1-c.",
+     "read": "2026-12-08",
+     "note": "Official site blocked this network (403/refused) on 2026-12-08; text read from the Internet Archive snapshot of this exact official URL dated 2026-09-10. NHED page (snapshot 2026-11-05) adds that NHED no longer accepts home education notifications. FAQ names no deadline or recipient. RSA 193-A:4(II) says no superintendent, school board, or other school, local, or state official shall \"propose, adopt, or enforce any policy or procedure governing home educated students except for policies related to the courses and programs described in RSA 193:1-c\" (read 2026-12-11 from the Internet Archive copy of 2026-11-25). Some district pages, such as Nashua's policy and form, still described the pre-July 2026 notice rules on 2026-12-11."
+    },
+    {
+     "topic": "subjects",
+     "rule": "No official statement found",
+     "value": "",
+     "status": "not_found",
+     "source_title": "",
+     "source_url": "",
+     "quote": "",
+     "read": "",
+     "note": "Searched the state's law and official pages; no statement either way."
+    },
+    {
+     "topic": "days_hours",
+     "rule": "No official statement found",
+     "value": "",
+     "status": "not_found",
+     "source_title": "",
+     "source_url": "",
+     "quote": "",
+     "read": "",
+     "note": "Searched the state's law and official pages; no statement either way."
+    },
+    {
+     "topic": "assessment",
+     "rule": "Home education has no required evaluation.",
+     "value": "none",
+     "status": "none_in_law",
+     "source_title": "NHED, Home Education Freedom Act (HB 1268) FAQ for Schools and Districts (July 2026)",
+     "source_url": "https://www.education.nh.gov/sites/g/files/ehbemt326/files/inline-documents/2026/home-education-freedom-act-faq-updated.pdf",
+     "quote": "HB 1268 eliminates mandatory portfolios, evaluation requirements, and recordkeeping.",
+     "read": "2026-12-08",
+     "note": "Official site blocked this network (403/refused) on 2026-12-08; text read from the Internet Archive snapshot of this exact official URL dated 2026-09-10."
+    },
+    {
+     "topic": "records",
+     "rule": "Home education has no mandatory recordkeeping or portfolio requirement.",
+     "value": "none",
+     "status": "none_in_law",
+     "source_title": "NHED, Home Education Freedom Act (HB 1268) FAQ for Schools and Districts (July 2026)",
+     "source_url": "https://www.education.nh.gov/sites/g/files/ehbemt326/files/inline-documents/2026/home-education-freedom-act-faq-updated.pdf",
+     "quote": "No. HB 1268 eliminates mandatory portfolios, evaluation requirements, and recordkeeping.",
+     "read": "2026-12-08",
+     "note": "Official site blocked this network (403/refused) on 2026-12-08; text read from the Internet Archive snapshot of this exact official URL dated 2026-09-10."
+    },
+    {
+     "topic": "teacher",
+     "rule": "No official statement found",
+     "value": "",
+     "status": "not_found",
+     "source_title": "",
+     "source_url": "",
+     "quote": "",
+     "read": "",
+     "note": "Searched the state's law and official pages; no statement either way."
+    }
+   ]
+  }
+ ]
+}

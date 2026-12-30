@@ -1,0 +1,94 @@
+{
+ "license": "CC BY 4.0",
+ "source": "Yearbound (https://yearbound.org/homeschool-laws-dataset)",
+ "updated": "2026-12-29",
+ "disclaimer": "Compiled from official sources. Not legal advice; check the linked source before you act.",
+ "state": "KS",
+ "name": "Kansas",
+ "options": [
+  {
+   "id": "nonaccredited-private-school",
+   "name": "Non-accredited private school (homeschool)",
+   "legal_basis": "K.S.A. 72-3120(a)(2), 72-4345, 72-4346",
+   "rules": [
+    {
+     "topic": "notice",
+     "rule": "The school's official custodian registers its name and address with the state board of education; in practice this is done once, online, through KSDE's nonaccredited private school registration form.",
+     "value": "register name and address with KSDE, online, once",
+     "status": "required",
+     "source_title": "K.S.A. 72-4346 Nonaccredited private schools; registration",
+     "source_url": "https://www.kslegislature.gov/li/b2025_26/statute/072_000_0000_chapter/072_043_0000_article/072_043_0046_section/072_043_0046_k/",
+     "quote": "The official custodian of every private elementary or secondary school shall register the name and address of the private elementary or secondary school with the state board of education.",
+     "read": "2026-12-08",
+     "note": "Statute sets no deadline or yearly renewal. In practice registration is online through KSDE's form (apps.ksde.gov/naps_form), which says \"You DO NOT need to register every year.\" KSDE's Nonaccredited Private Schools page (read 2026-12-11) links only that online form and lists no paper or mail-in form. KSDE's page says \"No confirmation of registration will be sent\", but the online form says \"Please make sure to print or save a copy of your registration confirmation letter for your records.\" KSDE's page links a Letter of Registration Request form for a copy."
+    },
+    {
+     "topic": "subjects",
+     "rule": "No official statement found",
+     "value": "",
+     "status": "not_found",
+     "source_title": "",
+     "source_url": "",
+     "quote": "",
+     "read": "",
+     "note": "Searched the state's law and official pages; no statement either way."
+    },
+    {
+     "topic": "days_hours",
+     "rule": "Instruction runs for a period substantially equivalent to public school, which is at least 186 days of not less than 6 hours (1,116 hours in grades 1 to 11).",
+     "value": "as long as public school: 186 days or 1,116 hours",
+     "status": "required",
+     "source_title": "Kansas State Department of Education: Homeschooling in Kansas",
+     "source_url": "https://www.ksde.gov/student-success/learning-alternatives/nonaccredited-private-schools",
+     "quote": "Classes must be held for a period of time which is substantially equivalent to the time public schools are in session.",
+     "read": "2026-12-29",
+     "note": ""
+    },
+    {
+     "topic": "days_hours",
+     "rule": "Public school time is at least 186 days of not less than 6 hours a day, or 1,116 hours in grades 1 to 11.",
+     "value": "186 days, 1,116 hours",
+     "status": "required",
+     "source_title": "Kansas State Department of Education: Homeschooling in Kansas",
+     "source_url": "https://www.ksde.gov/student-success/learning-alternatives/nonaccredited-private-schools",
+     "quote": "The time required for public schools is at least 186 days of not less than 6 hours per day, or 1116 hours per year for grades 1-11.",
+     "read": "2026-12-29",
+     "note": ""
+    },
+    {
+     "topic": "assessment",
+     "rule": "No official statement found",
+     "value": "",
+     "status": "not_found",
+     "source_title": "",
+     "source_url": "",
+     "quote": "",
+     "read": "",
+     "note": "Searched the state's law and official pages; no statement either way."
+    },
+    {
+     "topic": "records",
+     "rule": "No official statement found",
+     "value": "",
+     "status": "not_found",
+     "source_title": "",
+     "source_url": "",
+     "quote": "",
+     "read": "",
+     "note": "Searched the state's law and official pages; no statement either way."
+    },
+    {
+     "topic": "teacher",
+     "rule": "The school is taught by a competent instructor; the statute does not define the term.",
+     "value": "competent instructor",
+     "status": "required",
+     "source_title": "K.S.A. 72-3120 Compulsory school attendance; exemptions",
+     "source_url": "https://www.kslegislature.gov/li/b2025_26/statute/072_000_0000_chapter/072_031_0000_article/072_031_0020_section/072_031_0020_k/",
+     "quote": "a private, denominational or parochial school taught by a competent instructor",
+     "read": "2026-12-08",
+     "note": ""
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,178 @@
+{
+ "license": "CC BY 4.0",
+ "source": "Yearbound (https://yearbound.org/homeschool-laws-dataset)",
+ "updated": "2026-12-29",
+ "disclaimer": "Compiled from official sources. Not legal advice; check the linked source before you act.",
+ "state": "WV",
+ "name": "West Virginia",
+ "options": [
+  {
+   "id": "notice-of-intent",
+   "name": "Home instruction by notice of intent",
+   "legal_basis": "W. Va. Code § 18-8-1(c)(2)",
+   "rules": [
+    {
+     "topic": "notice",
+     "rule": "When home instruction begins, the parent gives the county superintendent or county board a one-time notice of intent to provide home instruction; in practice it goes to the county's attendance or homeschool office.",
+     "value": "one-time notice of intent at start, to the county (attendance or homeschool office in practice)",
+     "status": "required",
+     "source_title": "W. Va. Legislature, Enrolled Committee Substitute for SB 268 (2022), reenacting W. Va. Code § 18-8-1",
+     "source_url": "https://www.wvlegislature.gov/Bill_Text_HTML/2022_SESSIONS/RS/bills/SB268%20SUB1%20ENR.pdf",
+     "quote": "Upon commencing home instruction under this section the parent of a child receiving home instruction shall present to the county superintendent or county board a notice of intent to provide home instruction",
+     "read": "2026-12-08",
+     "note": "Source is the 2022 enrolled act text of § 18-8-1; code.wvlegislature.gov blocked automated access on 2026-12-08, so later amendments could not be ruled out. If the child is in public school, notice is due on or before the date home instruction begins. Law names the county superintendent or county board; WVDE's homeschool page says \"A one-time notice of intent to home school to the county superintendent or his/her designee\" (read from the Internet Archive copy of 2026-08-17). In practice counties handle it in an attendance or homeschool office: Wood County's page says the notice goes \"to the county superintendent or their designee\" and lists its Attendance/Home Services Department; Berkeley County uses its Office of Attendance & Homeschool (both read 2026-12-11). Check with your county."
+    },
+    {
+     "topic": "subjects",
+     "rule": "The notice assures that the child will be taught reading, language, mathematics, science and social studies.",
+     "value": "reading, language, math, science, social studies",
+     "status": "required",
+     "source_title": "W. Va. Legislature, Enrolled Committee Substitute for SB 268 (2022), reenacting W. Va. Code § 18-8-1",
+     "source_url": "https://www.wvlegislature.gov/Bill_Text_HTML/2022_SESSIONS/RS/bills/SB268%20SUB1%20ENR.pdf",
+     "quote": "assurance that the child shall receive instruction in reading, language, mathematics, science, and social studies",
+     "read": "2026-12-08",
+     "note": "2022 enrolled act text; current code not reachable."
+    },
+    {
+     "topic": "days_hours",
+     "rule": "The notice of intent option sets no instructional year (no required days or hours).",
+     "value": "none",
+     "status": "none_in_law",
+     "source_title": "West Virginia Department of Education, Homeschool State Code",
+     "source_url": "https://wvde.us/academics/school-choice/homeschool-state-code",
+     "quote": "Parents who wish to provide home instruction do not have a set instructional year and are not required to be certified teachers.",
+     "read": "2026-12-11",
+     "note": "Read from the Internet Archive copy of 2026-08-17; the live page refuses automated access. The instructional term in § 18-5-45 applies only to the county board approval option."
+    },
+    {
+     "topic": "assessment",
+     "rule": "Every year the instructor obtains an academic assessment of the child for the previous school year in one of the ways the statute lists.",
+     "value": "annual assessment",
+     "status": "required",
+     "source_title": "W. Va. Legislature, Enrolled Committee Substitute for SB 268 (2022), reenacting W. Va. Code § 18-8-1",
+     "source_url": "https://www.wvlegislature.gov/Bill_Text_HTML/2022_SESSIONS/RS/bills/SB268%20SUB1%20ENR.pdf",
+     "quote": "Annually, the person or persons providing home instruction shall obtain an academic assessment of the child for the previous school year in one of the following ways:",
+     "read": "2026-12-08",
+     "note": "Four methods listed in § 18-8-1(c)(2)(C)(i)-(iv). 2022 enrolled act text; current code not reachable."
+    },
+    {
+     "topic": "assessment",
+     "rule": "The parent submits assessment results to the county superintendent for grades 3, 5, 8 and 11 by June 30 of the year the assessment was given; in practice the county's attendance or homeschool office receives them.",
+     "value": "results filed grades 3, 5, 8, 11 by June 30",
+     "status": "required",
+     "source_title": "W. Va. Legislature, Enrolled Committee Substitute for SB 268 (2022), reenacting W. Va. Code § 18-8-1",
+     "source_url": "https://www.wvlegislature.gov/Bill_Text_HTML/2022_SESSIONS/RS/bills/SB268%20SUB1%20ENR.pdf",
+     "quote": "submit to the county superintendent the results of the academic assessment of the child at grade levels three, five, eight, and 11, as applicable, by June 30 of the year in which the assessment was administered.",
+     "read": "2026-12-08",
+     "note": "2022 enrolled act text; current code not reachable. In practice, e.g. Berkeley County: \"Assessment or portfolio evaluation must be obtained on an annual basis, and are submitted to the BCS Office of Attendance and Homeschool at the end of grades 3, 5, 8, and 11 by June 30.\" (berkeleycountyschools.org/page/homeschool-hope-scholarship, read 2026-12-11). Check with your county."
+    },
+    {
+     "topic": "records",
+     "rule": "The parent keeps copies of each student's academic assessment for three years.",
+     "value": "assessments, keep 3 years",
+     "status": "required",
+     "source_title": "W. Va. Legislature, Enrolled Committee Substitute for SB 268 (2022), reenacting W. Va. Code § 18-8-1",
+     "source_url": "https://www.wvlegislature.gov/Bill_Text_HTML/2022_SESSIONS/RS/bills/SB268%20SUB1%20ENR.pdf",
+     "quote": "A parent or legal guardian shall maintain copies of each student’s Academic Assessment for three years.",
+     "read": "2026-12-08",
+     "note": "2022 enrolled act text; current code not reachable."
+    },
+    {
+     "topic": "teacher",
+     "rule": "The instructor submits evidence of a high school diploma or equivalent, or a post-secondary degree or certificate from a regionally accredited or West Virginia-authorized institution.",
+     "value": "HS diploma or equivalent",
+     "status": "required",
+     "source_title": "W. Va. Legislature, Enrolled Committee Substitute for SB 268 (2022), reenacting W. Va. Code § 18-8-1",
+     "source_url": "https://www.wvlegislature.gov/Bill_Text_HTML/2022_SESSIONS/RS/bills/SB268%20SUB1%20ENR.pdf",
+     "quote": "shall submit satisfactory evidence of a high school diploma or equivalent, or a post-secondary degree or certificate from a regionally accredited institution",
+     "read": "2026-12-08",
+     "note": "2022 enrolled act text; current code not reachable."
+    }
+   ]
+  },
+  {
+   "id": "board-approved",
+   "name": "Home instruction approved by county board (not described on WVDE's homeschool page)",
+   "legal_basis": "W. Va. Code § 18-8-1(c)(1)",
+   "rules": [
+    {
+     "topic": "notice",
+     "rule": "The parent requests home instruction, and the county board approves or denies it.",
+     "value": "county board approval of a request",
+     "status": "required",
+     "source_title": "West Virginia law: Home instruction (W. Va. Code § 18-8-1)",
+     "source_url": "https://code.wvlegislature.gov/18-8-1/",
+     "quote": "If the request for home instruction is denied by the county board, good and reasonable justification for the denial shall be furnished in writing to the applicant by the county board.",
+     "read": "2026-12-29",
+     "note": ""
+    },
+    {
+     "topic": "subjects",
+     "rule": "No official statement found",
+     "value": "",
+     "status": "not_found",
+     "source_title": "",
+     "source_url": "",
+     "quote": "",
+     "read": "",
+     "note": "Searched the state's law and official pages; no statement either way."
+    },
+    {
+     "topic": "days_hours",
+     "rule": "Instruction lasts a time equal to the public school instructional term.",
+     "value": "180 days (public school term)",
+     "status": "required",
+     "source_title": "West Virginia law: Home instruction (W. Va. Code § 18-8-1)",
+     "source_url": "https://code.wvlegislature.gov/18-8-1/",
+     "quote": "The instruction shall be in the home of the child or children or at some other place approved by the county board and for a time equal to the instructional term set forth in §18-5-45 of this code.",
+     "read": "2026-12-29",
+     "note": ""
+    },
+    {
+     "topic": "days_hours",
+     "rule": "The school calendar provides for 180 separate instructional days.",
+     "value": "180 instructional days",
+     "status": "required",
+     "source_title": "West Virginia law: School calendar, 180 days (W. Va. Code § 18-5-45, until June 30, 2027)",
+     "source_url": "https://code.wvlegislature.gov/signed_bills/2017/2017-RS-HB2711-SUB%20ENR_signed.pdf",
+     "quote": "The school calendar shall provide for one hundred eighty separate instructional days",
+     "read": "2026-12-29",
+     "note": ""
+    },
+    {
+     "topic": "assessment",
+     "rule": "No official statement found",
+     "value": "",
+     "status": "not_found",
+     "source_title": "",
+     "source_url": "",
+     "quote": "",
+     "read": "",
+     "note": "Searched the state's law and official pages; no statement either way."
+    },
+    {
+     "topic": "records",
+     "rule": "On request of the county superintendent, the instructor gives the county board attendance, instruction and progress records as required.",
+     "value": "records on request",
+     "status": "required",
+     "source_title": "W. Va. Legislature, Enrolled Committee Substitute for SB 268 (2022), reenacting W. Va. Code § 18-8-1",
+     "source_url": "https://www.wvlegislature.gov/Bill_Text_HTML/2022_SESSIONS/RS/bills/SB268%20SUB1%20ENR.pdf",
+     "quote": "shall furnish to the county board information and records as may be required periodically with respect to attendance, instruction, and progress of students receiving the instruction.",
+     "read": "2026-12-08",
+     "note": "2022 enrolled act text. Source is the enacted bill text, not the compiled code: later amendments can't be ruled out. WVDE's homeschool page does not describe this option; it describes the notice of intent option."
+    },
+    {
+     "topic": "teacher",
+     "rule": "Instruction is given by a person the county superintendent and county board judge qualified to teach the subjects required in public elementary schools.",
+     "value": "judged qualified by county",
+     "status": "required",
+     "source_title": "W. Va. Legislature, Enrolled Committee Substitute for SB 268 (2022), reenacting W. Va. Code § 18-8-1",
+     "source_url": "https://www.wvlegislature.gov/Bill_Text_HTML/2022_SESSIONS/RS/bills/SB268%20SUB1%20ENR.pdf",
+     "quote": "The instruction shall be conducted by a person or persons who, in the judgment of the county superintendent and county board, are qualified to give instruction in subjects required to be taught in public elementary schools in the state.",
+     "read": "2026-12-08",
+     "note": "2022 enrolled act text. Source is the enacted bill text, not the compiled code: later amendments can't be ruled out. WVDE's homeschool page does not describe this option; it describes the notice of intent option."
+    }
+   ]
+  }
+ ]
+}

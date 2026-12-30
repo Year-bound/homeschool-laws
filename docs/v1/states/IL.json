@@ -1,0 +1,83 @@
+{
+ "license": "CC BY 4.0",
+ "source": "Yearbound (https://yearbound.org/homeschool-laws-dataset)",
+ "updated": "2026-12-29",
+ "disclaimer": "Compiled from official sources. Not legal advice; check the linked source before you act.",
+ "state": "IL",
+ "name": "Illinois",
+ "options": [
+  {
+   "id": "private-school",
+   "name": "Homeschool as a private school",
+   "legal_basis": "105 ILCS 5/26-1 and 27-1 (as cited by ISBE)",
+   "rules": [
+    {
+     "topic": "notice",
+     "rule": "Illinois requires no homeschool forms, licenses or approvals; the state recommends, but does not require, telling the child's current school in writing about the withdrawal.",
+     "value": "none (written withdrawal notice to current school recommended)",
+     "status": "none_in_law",
+     "source_title": "ISBE, Illinois Homeschooling (PDF guide)",
+     "source_url": "https://www.isbe.net/Documents/Illinois-Homeschooling.pdf",
+     "quote": "There are no other forms, licenses, approvals, etc. that are required. ISBE no longer collects homeschool forms.",
+     "read": "2026-12-11",
+     "note": "ISBE Homeschooling FAQs (May 2022), q4: \"Please notify the school the child is currently attending that you are withdrawing the student to home-school so the child is not marked absent and truant. The best way to do this is by sending a letter or email, or signing a withdrawal form and keeping a copy for yourself.\" Chicago: CPS asks families to file a voluntary Statement of Assurance yearly per child with CPS's Department of Policy, Ethics & Records (online form or email), not the school; CPS Board Policy 601.6 says parents are not required to cooperate. ISBE PDF has no printed date (file metadata: modified 2023-03-15)."
+    },
+    {
+     "topic": "subjects",
+     "rule": "The law (105 ILCS 5/26-1) requires the branches of education taught in the public schools, taught in English; ISBE reads these as the areas listed in 105 ILCS 5/27-1: language arts, mathematics, biological and physical science, social science, fine arts, and physical development and health.",
+     "value": "language arts; mathematics; biological and physical science; social science; fine arts; physical development and health (in English)",
+     "status": "required",
+     "source_title": "ISBE, Illinois Homeschooling (PDF guide)",
+     "source_url": "https://www.isbe.net/Documents/Illinois-Homeschooling.pdf",
+     "quote": "Per 105 ILCS 5/26-1 and 27-1, you must provide instruction, in the English language, in the following subject areas:",
+     "read": "2026-12-11",
+     "note": "105 ILCS 5/26-1 exempts a child at a private school where children are taught the branches of education taught to children of corresponding age and grade in the public schools, with instruction in English; it does not list the branches. The six areas are 27-1's list for public schools, applied by ISBE. Statute text read on an unofficial copy on 2026-12-11 because ilga.gov did not respond; not re-checked on ilga.gov. ISBE PDF has no printed date (file metadata: modified 2023-03-15)."
+    },
+    {
+     "topic": "days_hours",
+     "rule": "Illinois sets no required number of school days or length of school day for homeschool students.",
+     "value": "none",
+     "status": "none_in_law",
+     "source_title": "ISBE, Illinois Homeschooling (PDF guide)",
+     "source_url": "https://www.isbe.net/Documents/Illinois-Homeschooling.pdf",
+     "quote": "There are no requirements for the number of school days or the length of a school day for homeschool students.",
+     "read": "2026-12-08",
+     "note": "ISBE PDF has no printed date (file metadata: modified 2023-03-15). Statute site ilga.gov timed out on 2026-12-08, so 105 ILCS 5/26-1 and 27-1 text was not read directly."
+    },
+    {
+     "topic": "assessment",
+     "rule": "Illinois does not require homeschool parents to give or submit tests or other materials to a school, district or ISBE.",
+     "value": "none",
+     "status": "none_in_law",
+     "source_title": "ISBE, Illinois Homeschooling (PDF guide)",
+     "source_url": "https://www.isbe.net/Documents/Illinois-Homeschooling.pdf",
+     "quote": "You are not required to administer or submit tests, homework, projects, grades, or any other materials to a school, district, or ISBE.",
+     "read": "2026-12-08",
+     "note": "ISBE PDF has no printed date (file metadata: modified 2023-03-15). Statute site ilga.gov timed out on 2026-12-08, so 105 ILCS 5/26-1 and 27-1 text was not read directly."
+    },
+    {
+     "topic": "records",
+     "rule": "Illinois has no recordkeeping requirement for homeschools, though ISBE strongly encourages keeping records.",
+     "value": "none (records strongly encouraged)",
+     "status": "none_in_law",
+     "source_title": "ISBE, Illinois Homeschooling (PDF guide)",
+     "source_url": "https://www.isbe.net/Documents/Illinois-Homeschooling.pdf",
+     "quote": "Although there are no specific recordkeeping requirements, you are strongly encouraged to keep good records of your homeschool program.",
+     "read": "2026-12-08",
+     "note": "ISBE PDF has no printed date (file metadata: modified 2023-03-15). Statute site ilga.gov timed out on 2026-12-08, so 105 ILCS 5/26-1 and 27-1 text was not read directly."
+    },
+    {
+     "topic": "teacher",
+     "rule": "No official statement found",
+     "value": "",
+     "status": "not_found",
+     "source_title": "",
+     "source_url": "",
+     "quote": "",
+     "read": "",
+     "note": "Searched the state's law and official pages; no statement either way."
+    }
+   ]
+  }
+ ]
+}

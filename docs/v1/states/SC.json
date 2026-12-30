@@ -1,0 +1,229 @@
+{
+ "license": "CC BY 4.0",
+ "source": "Yearbound (https://yearbound.org/homeschool-laws-dataset)",
+ "updated": "2026-12-29",
+ "disclaimer": "Compiled from official sources. Not legal advice; check the linked source before you act.",
+ "state": "SC",
+ "name": "South Carolina",
+ "options": [
+  {
+   "id": "option-1-district",
+   "name": "District-approved home school",
+   "legal_basis": "S.C. Code § 59-65-40",
+   "rules": [
+    {
+     "topic": "notice",
+     "rule": "Home instruction must be approved by the district board of trustees of the district where the children live.",
+     "value": "district board approval",
+     "status": "required",
+     "source_title": "S.C. Code Title 59 Chapter 65 (SC Legislature), § 59-65-40",
+     "source_url": "https://www.scstatehouse.gov/code/t59c065.php",
+     "quote": "Parents or guardians may teach their children at home if the instruction is approved by the district board of trustees of the district in which the children reside.",
+     "read": "2026-12-08",
+     "note": "The board's application asks for a program description, texts and materials, evaluation methods, and place of instruction (§ 59-65-40(B)); parents also sign a hold-harmless agreement (§ 59-65-40(A)(7)). In practice the district's homeschool office handles the application; Greenville County Schools (https://www.greenville.k12.sc.us/Parents/main.asp?titleid=counselhs, read 2026-12-11) asks for it by email as a PDF with a copy of the parent's high school diploma or GED and says \"Applications must be submitted and renewed annually.\" Check with your district for its form and dates."
+    },
+    {
+     "topic": "subjects",
+     "rule": "The curriculum includes reading, writing, mathematics, science, and social studies, and in grades 7-12 composition and literature.",
+     "value": "reading, writing, math, science, social studies; 7-12 composition and literature",
+     "status": "required",
+     "source_title": "S.C. Code Title 59 Chapter 65 (SC Legislature), § 59-65-40",
+     "source_url": "https://www.scstatehouse.gov/code/t59c065.php",
+     "quote": "the curriculum includes, but is not limited to, the basic instructional areas of reading, writing, mathematics, science, and social studies and in grades seven through twelve, composition and literature;",
+     "read": "2026-12-08",
+     "note": ""
+    },
+    {
+     "topic": "days_hours",
+     "rule": "The instructional day is at least 4.5 hours, excluding lunch and recesses, and the instructional year is at least 180 days.",
+     "value": "180 days; 4.5 hours/day",
+     "status": "required",
+     "source_title": "S.C. Code Title 59 Chapter 65 (SC Legislature), § 59-65-40",
+     "source_url": "https://www.scstatehouse.gov/code/t59c065.php",
+     "quote": "the instructional day is at least four and one-half hours, excluding lunch and recesses, and the instructional year is at least one hundred eighty days;",
+     "read": "2026-12-08",
+     "note": ""
+    },
+    {
+     "topic": "assessment",
+     "rule": "Students take the annual statewide tests and Basic Skills Assessment Program for their grade level.",
+     "value": "annual statewide tests",
+     "status": "required",
+     "source_title": "S.C. Code Title 59 Chapter 65 (SC Legislature), § 59-65-40",
+     "source_url": "https://www.scstatehouse.gov/code/t59c065.php",
+     "quote": "students must participate in the annual statewide testing program and the Basic Skills Assessment Program approved by the State Board of Education for their appropriate grade level.",
+     "read": "2026-12-08",
+     "note": "Given by a certified district employee, at school or at home at the parent's option (parent pays the administrator if at home)."
+    },
+    {
+     "topic": "records",
+     "rule": "The parent keeps a plan book, diary, or other written record of subjects taught and activities, a portfolio of samples of the student's academic work, and a record of evaluations of the student's academic progress, and submits a semiannual progress report to the district.",
+     "value": "plan book/diary, portfolio of samples of the student's academic work, record of evaluations; semiannual progress report to district",
+     "status": "required",
+     "source_title": "S.C. Code Title 59 Chapter 65 (SC Legislature), § 59-65-40",
+     "source_url": "https://www.scstatehouse.gov/code/t59c065.php",
+     "quote": "A semiannual progress report including attendance records and individualized assessments of the student's academic progress in each of the basic instructional areas specified in item (3) must be submitted to the school district.",
+     "read": "2026-12-11",
+     "note": "Kept records, in § 59-65-40(A)(4)(a)-(c): \"(a) a plan book, diary, or other written record indicating subjects taught and activities in which the student and parent engage;\" \"(b) a portfolio of samples of the student's academic work; and\" \"(c) a record of evaluations of the student's academic progress.\" They are kept for inspection upon reasonable notice by a representative of the school district (read 2026-12-11). Quote shows the submitted report."
+    },
+    {
+     "topic": "teacher",
+     "rule": "The parent holds at least a high school diploma or the equivalent GED certificate.",
+     "value": "HS diploma/GED or bachelor's",
+     "status": "required",
+     "source_title": "S.C. Code Title 59 Chapter 65 (SC Legislature), § 59-65-40",
+     "source_url": "https://www.scstatehouse.gov/code/t59c065.php",
+     "quote": "holds at least a high school diploma or the equivalent general educational development (GED) certificate",
+     "read": "2026-12-08",
+     "note": "Statute adds 'and ... attains a passing score on the basic skills examination' once the Department validates it; alternative (b) is a baccalaureate degree."
+    }
+   ]
+  },
+  {
+   "id": "option-2-scaihs",
+   "name": "SC Association of Independent Home Schools (SCAIHS)",
+   "legal_basis": "S.C. Code § 59-65-45",
+   "rules": [
+    {
+     "topic": "notice",
+     "rule": "Nothing is filed with the district: membership in SCAIHS exempts the home school from the district requirements.",
+     "value": "no district filing (join SCAIHS)",
+     "status": "none_in_law",
+     "source_title": "South Carolina law: School attendance and home schooling (S.C. Code Title 59, Chapter 65)",
+     "source_url": "https://www.scstatehouse.gov/code/t59c065.php",
+     "quote": "Bona fide membership and continuing compliance with the academic standards of South Carolina Association of Independent Home Schools exempts the home school from the further requirements of Section 59-65-40.",
+     "read": "2026-12-29",
+     "note": ""
+    },
+    {
+     "topic": "subjects",
+     "rule": "SCAIHS standards must at a minimum require reading, writing, mathematics, science, and social studies, and in grades 7-12 composition and literature.",
+     "value": "reading, writing, math, science, social studies; 7-12 composition and literature",
+     "status": "required",
+     "source_title": "S.C. Code Title 59 Chapter 65 (SC Legislature), § 59-65-45",
+     "source_url": "https://www.scstatehouse.gov/code/t59c065.php",
+     "quote": "the curriculum includes, but is not limited to, the basic instructional areas of reading, writing, mathematics, science, and social studies, and in grades seven through twelve, composition and literature.",
+     "read": "2026-12-08",
+     "note": ""
+    },
+    {
+     "topic": "days_hours",
+     "rule": "SCAIHS standards must at a minimum require an instructional year of at least 180 days.",
+     "value": "180 days",
+     "status": "required",
+     "source_title": "S.C. Code Title 59 Chapter 65 (SC Legislature), § 59-65-45",
+     "source_url": "https://www.scstatehouse.gov/code/t59c065.php",
+     "quote": "the instructional year is at least one hundred eighty days; and",
+     "read": "2026-12-08",
+     "note": ""
+    },
+    {
+     "topic": "assessment",
+     "rule": "Students outside district approved programs are not eligible to take the state assessments.",
+     "value": "no state tests",
+     "status": "none_in_law",
+     "source_title": "South Carolina Department of Education: Home school questions and answers",
+     "source_url": "https://ed.sc.gov/districts-schools/state-accountability/home-schooling/home-school-faq/",
+     "quote": "Students who are not home-schooled in district approved programs are not eligible to take those assessments.",
+     "read": "2026-12-29",
+     "note": ""
+    },
+    {
+     "topic": "records",
+     "rule": "No official statement found",
+     "value": "",
+     "status": "not_found",
+     "source_title": "",
+     "source_url": "",
+     "quote": "",
+     "read": "",
+     "note": "Searched the state's law and official pages; no statement either way."
+    },
+    {
+     "topic": "teacher",
+     "rule": "SCAIHS standards must at a minimum require the parent to hold at least a high school diploma or GED.",
+     "value": "HS diploma/GED",
+     "status": "required",
+     "source_title": "S.C. Code Title 59 Chapter 65 (SC Legislature), § 59-65-45",
+     "source_url": "https://www.scstatehouse.gov/code/t59c065.php",
+     "quote": "a parent must hold at least a high school diploma or the equivalent general educational development (GED) certificate;",
+     "read": "2026-12-08",
+     "note": "Minimum the Department checks in SCAIHS standards; SCAIHS may require more."
+    }
+   ]
+  },
+  {
+   "id": "option-3-association",
+   "name": "Home school association (50+ members)",
+   "legal_basis": "S.C. Code § 59-65-47",
+   "rules": [
+    {
+     "topic": "notice",
+     "rule": "Nothing is filed with the district: membership in an association of at least fifty members exempts the home school from its further requirements.",
+     "value": "no district filing (join an association)",
+     "status": "none_in_law",
+     "source_title": "South Carolina law: School attendance and home schooling (S.C. Code Title 59, Chapter 65)",
+     "source_url": "https://www.scstatehouse.gov/code/t59c065.php",
+     "quote": "Bona fide membership and continuing compliance with the academic standards of the associations exempts the home school from the further requirements",
+     "read": "2026-12-29",
+     "note": ""
+    },
+    {
+     "topic": "subjects",
+     "rule": "Association standards must at a minimum require reading, writing, mathematics, science, and social studies, and in grades 7-12 composition and literature.",
+     "value": "reading, writing, math, science, social studies; 7-12 composition and literature",
+     "status": "required",
+     "source_title": "S.C. Code Title 59 Chapter 65 (SC Legislature), § 59-65-47",
+     "source_url": "https://www.scstatehouse.gov/code/t59c065.php",
+     "quote": "the curriculum includes, but is not limited to, the basic instructional areas of reading, writing, mathematics, science, and social studies, and in grades seven through twelve, composition and literature; and",
+     "read": "2026-12-08",
+     "note": ""
+    },
+    {
+     "topic": "days_hours",
+     "rule": "Association standards must at a minimum require an instructional year of at least 180 days.",
+     "value": "180 days",
+     "status": "required",
+     "source_title": "S.C. Code Title 59 Chapter 65 (SC Legislature), § 59-65-47",
+     "source_url": "https://www.scstatehouse.gov/code/t59c065.php",
+     "quote": "the instructional year is at least one hundred eighty days;",
+     "read": "2026-12-08",
+     "note": ""
+    },
+    {
+     "topic": "assessment",
+     "rule": "Students outside district approved programs are not eligible to take the state assessments.",
+     "value": "no state tests",
+     "status": "none_in_law",
+     "source_title": "South Carolina Department of Education: Home school questions and answers",
+     "source_url": "https://ed.sc.gov/districts-schools/state-accountability/home-schooling/home-school-faq/",
+     "quote": "Students who are not home-schooled in district approved programs are not eligible to take those assessments.",
+     "read": "2026-12-29",
+     "note": ""
+    },
+    {
+     "topic": "records",
+     "rule": "Association standards must at a minimum require the parent-teacher to keep a plan book, diary, or other record of subjects taught and activities, a portfolio of samples of the student's academic work, and a semiannual progress report with attendance records and individualized documentation of the student's academic progress.",
+     "value": "plan book/diary, portfolio of samples of the student's academic work, semiannual progress report (attendance + individualized documentation of progress)",
+     "status": "required",
+     "source_title": "S.C. Code Title 59 Chapter 65 (SC Legislature), § 59-65-47",
+     "source_url": "https://www.scstatehouse.gov/code/t59c065.php",
+     "quote": "educational records shall be maintained by the parent-teacher and include:",
+     "read": "2026-12-11",
+     "note": "Items in § 59-65-47(d): \"(1) a plan book, diary, or other record indicating subjects taught and activities in which the student and parent-teacher engage;\" \"(2) a portfolio of samples of the student's academic work; and\" \"(3) a semiannual progress report including attendance records and individualized documentation of the student's academic progress in each of the basic instructional areas specified in item (c) above.\" (read 2026-12-11)"
+    },
+    {
+     "topic": "teacher",
+     "rule": "Association standards must at a minimum require the parent to hold at least a high school diploma or GED.",
+     "value": "HS diploma/GED",
+     "status": "required",
+     "source_title": "S.C. Code Title 59 Chapter 65 (SC Legislature), § 59-65-47",
+     "source_url": "https://www.scstatehouse.gov/code/t59c065.php",
+     "quote": "a parent must hold at least a high school diploma or the equivalent general educational development (GED) certificate;",
+     "read": "2026-12-08",
+     "note": ""
+    }
+   ]
+  }
+ ]
+}

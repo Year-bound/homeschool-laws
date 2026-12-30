@@ -1,0 +1,83 @@
+{
+ "license": "CC BY 4.0",
+ "source": "Yearbound (https://yearbound.org/homeschool-laws-dataset)",
+ "updated": "2026-12-29",
+ "disclaimer": "Compiled from official sources. Not legal advice; check the linked source before you act.",
+ "state": "DC",
+ "name": "District of Columbia",
+ "options": [
+  {
+   "id": "home-schooling",
+   "name": "Home schooling",
+   "legal_basis": "5-E DCMR §§ 5200-5299",
+   "rules": [
+    {
+     "topic": "notice",
+     "rule": "The parent submits written notification on the official OSSE form at least 15 days (not counting weekends or District holidays) before home instruction starts.",
+     "value": "15 business days before start; by Aug 15 yearly",
+     "status": "required",
+     "source_title": "5-E DCMR ch. 52 District of Columbia Home Schooling (OSSE final rulemaking)",
+     "source_url": "https://osse.dc.gov/sites/default/files/dc/sites/osse/publication/attachments/DCMR%205200%20Homeschooling.pdf",
+     "quote": "Shall be submitted to the OSSE at least 15 days, not including Saturdays, Sundays, or District holidays, prior to the first date of home instruction.",
+     "read": "2026-12-08",
+     "note": "§ 5203.1 requires the yearly Home Schooling Notification Form no later than August 15; § 5203.2 requires written notice of discontinuation 15 business days before stopping."
+    },
+    {
+     "topic": "subjects",
+     "rule": "Instruction must include, but need not be limited to, language arts, mathematics, science, social studies, art, music, health, and physical education.",
+     "value": "language arts, math, science, social studies, art, music, health, PE",
+     "status": "required",
+     "source_title": "5-E DCMR ch. 52 District of Columbia Home Schooling (OSSE final rulemaking)",
+     "source_url": "https://osse.dc.gov/sites/default/files/dc/sites/osse/publication/attachments/DCMR%205200%20Homeschooling.pdf",
+     "quote": "Provide instruction that includes, but need not be limited to, language arts, mathematics, science, social studies, art, music, health, and physical education.",
+     "read": "2026-12-08",
+     "note": ""
+    },
+    {
+     "topic": "days_hours",
+     "rule": "The rules set no number of days or hours; instruction must be thorough, regular, and of sufficient duration to carry out the program.",
+     "value": "none (thorough, regular, sufficient duration)",
+     "status": "none_in_law",
+     "source_title": "5-E DCMR ch. 52 District of Columbia Home Schooling (OSSE final rulemaking)",
+     "source_url": "https://osse.dc.gov/sites/default/files/dc/sites/osse/publication/attachments/DCMR%205200%20Homeschooling.pdf",
+     "quote": "Provide thorough, regular instruction of sufficient duration to implement the home school program",
+     "read": "2026-12-08",
+     "note": ""
+    },
+    {
+     "topic": "assessment",
+     "rule": "Standardized testing is voluntary; a home-schooled child may take the public school standardized tests free of charge.",
+     "value": "none (optional free testing)",
+     "status": "none_in_law",
+     "source_title": "5-E DCMR ch. 52 District of Columbia Home Schooling (OSSE final rulemaking)",
+     "source_url": "https://osse.dc.gov/sites/default/files/dc/sites/osse/publication/attachments/DCMR%205200%20Homeschooling.pdf",
+     "quote": "VOLUNTARY PARTICIPATION IN STANDARDIZED TESTING 5209.1 A child receiving home schooling may participate free of charge in the regularly scheduled standardized testing programs",
+     "read": "2026-12-08",
+     "note": "OSSE may request to review the portfolio in writing, at most twice a school year (§ 5206.1)."
+    },
+    {
+     "topic": "records",
+     "rule": "The parent maintains a portfolio of each child's current work that shows thorough, regular education (value: 'portfolio per child'; one-year retention is recommended, not required).",
+     "value": "portfolio (should be kept 1 year)",
+     "status": "required",
+     "source_title": "5-E DCMR ch. 52 District of Columbia Home Schooling (OSSE final rulemaking)",
+     "source_url": "https://osse.dc.gov/sites/default/files/dc/sites/osse/publication/attachments/DCMR%205200%20Homeschooling.pdf",
+     "quote": "shall maintain a portfolio of home schooling materials for each child which includes evidence of the child",
+     "read": "2026-12-08",
+     "note": "§ 5205.2: the portfolio \"should be maintained for at least one year and made available for review by the OSSE upon written request.\""
+    },
+    {
+     "topic": "teacher",
+     "rule": "A parent who teaches must have a high school diploma or its equivalent, or petition OSSE for a waiver.",
+     "value": "high school diploma or equivalent (waiver possible)",
+     "status": "required",
+     "source_title": "5-E DCMR ch. 52 District of Columbia Home Schooling (OSSE final rulemaking)",
+     "source_url": "https://osse.dc.gov/sites/default/files/dc/sites/osse/publication/attachments/DCMR%205200%20Homeschooling.pdf",
+     "quote": "Parents or legal guardians who wish to be their children’s instructors must have a high school diploma or its equivalent.",
+     "read": "2026-12-08",
+     "note": "§ 5207.2: a parent without one may petition OSSE for a waiver with evidence of ability to provide thorough, regular education."
+    }
+   ]
+  }
+ ]
+}

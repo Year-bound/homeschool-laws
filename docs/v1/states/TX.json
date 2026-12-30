@@ -1,0 +1,83 @@
+{
+ "license": "CC BY 4.0",
+ "source": "Yearbound (https://yearbound.org/homeschool-laws-dataset)",
+ "updated": "2026-12-29",
+ "disclaimer": "Compiled from official sources. Not legal advice; check the linked source before you act.",
+ "state": "TX",
+ "name": "Texas",
+ "options": [
+  {
+   "id": "home-school",
+   "name": "Home school operating as a private school",
+   "legal_basis": "Tex. Educ. Code § 25.086(a)(1); Texas Educ. Agency v. Leeper (Tex. 1994)",
+   "rules": [
+    {
+     "topic": "notice",
+     "rule": "There is no state registration. A parent withdrawing a child from public school gives written notice (district withdrawal forms or a letter of withdrawal); a signed, dated letter stating the child is being homeschooled and the start date is sufficient documentation. In practice the letter goes to the campus (registrar or front office). A district may ask in writing for a letter of assurance.",
+     "value": "signed, dated withdrawal letter to the campus, only when leaving a public school",
+     "status": "required",
+     "source_title": "TEA, To the Administrator Addressed: Home Schools (July 11, 2019)",
+     "source_url": "https://tea.texas.gov/about-tea/news-and-multimedia/correspondence/taa-letters/home-schools",
+     "quote": "a signed and dated letter from the parent or guardian stating that the student is being homeschooled",
+     "read": "2026-12-11",
+     "note": "Applies only on withdrawal from a public school. TEA Home Schooling page: \"The TEA does not regulate, index, monitor, approve, register, or accredit the programs\". Same TEA letter: \"It is not necessary for the parents to make a personal appearance with school officials\". In practice some campuses still ask for an in-person visit or their own form; an Austin ISD campus says \"All withdrawals during the school year must be completed in person at the Office of the Registrar.\" (Navarro ECHS, https://navarro.austinschools.org/parents/registration/withdrawals, read 2026-12-11). Check with your campus. A district may request a letter of assurance in writing; TEA: \"a letter of this type is not required each year.\""
+    },
+    {
+     "topic": "subjects",
+     "rule": "A home school must use a written curriculum covering reading, spelling, grammar, math and good citizenship.",
+     "value": "reading, spelling, grammar, math, good citizenship",
+     "status": "required",
+     "source_title": "TEA, Alternative Schooling",
+     "source_url": "https://tea.texas.gov/families-and-students/finding-school-your-child/alternative-schooling",
+     "quote": "using a written curriculum consisting of reading, spelling, grammar, math, and a course in good citizenship.",
+     "read": "2026-12-08",
+     "note": "Statute (Tex. Educ. Code § 25.086(a)(1)) names only \"a study of good citizenship\"; the five subjects come from TEA's reading of Leeper. TEA's Home Schooling page names only good citizenship."
+    },
+    {
+     "topic": "days_hours",
+     "rule": "No official statement found",
+     "value": "",
+     "status": "not_found",
+     "source_title": "",
+     "source_url": "",
+     "quote": "",
+     "read": "",
+     "note": "Searched the state's law and official pages; no statement either way."
+    },
+    {
+     "topic": "assessment",
+     "rule": "No official statement found",
+     "value": "",
+     "status": "not_found",
+     "source_title": "",
+     "source_url": "",
+     "quote": "",
+     "read": "",
+     "note": "Searched the state's law and official pages; no statement either way."
+    },
+    {
+     "topic": "records",
+     "rule": "No official statement found",
+     "value": "",
+     "status": "not_found",
+     "source_title": "",
+     "source_url": "",
+     "quote": "",
+     "read": "",
+     "note": "Searched the state's law and official pages; no statement either way."
+    },
+    {
+     "topic": "teacher",
+     "rule": "No official statement found",
+     "value": "",
+     "status": "not_found",
+     "source_title": "",
+     "source_url": "",
+     "quote": "",
+     "read": "",
+     "note": "Searched the state's law and official pages; no statement either way."
+    }
+   ]
+  }
+ ]
+}

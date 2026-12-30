@@ -1,0 +1,94 @@
+{
+ "license": "CC BY 4.0",
+ "source": "Yearbound (https://yearbound.org/homeschool-laws-dataset)",
+ "updated": "2026-12-29",
+ "disclaimer": "Compiled from official sources. Not legal advice; check the linked source before you act.",
+ "state": "RI",
+ "name": "Rhode Island",
+ "options": [
+  {
+   "id": "at-home-instruction",
+   "name": "At-home instruction approved by the school committee",
+   "legal_basis": "R.I. Gen. Laws § 16-19-2",
+   "rules": [
+    {
+     "topic": "notice",
+     "rule": "The parent presents an at-home instruction plan to the local school committee, which approves or denies it; each district sets its own process, and some approve one school year at a time.",
+     "value": "plan approved by school committee; renewal set by district (yearly in some)",
+     "status": "required",
+     "source_title": "RIDE, Homeschooling",
+     "source_url": "https://ride.ri.gov/students-families/education-programs/home-schooling",
+     "quote": "you must contact your local school committee of the town where your child resides and present an at-home instruction plan that complies with R.I. Gen. Laws § 16-19-2.",
+     "read": "2026-12-08",
+     "note": "RIDE summary of R.I. Gen. Laws § 16-19-2; the statute page itself did not load. The statute sets no renewal. West Warwick's policy V-A-22 (revised 09/16/2026, read 2026-12-11) has parents send the letter \"through the Assistant Superintendent's Office\" and says \"Upon submission of the Letter of Intent and proof of West Warwick residency, parents may proceed with their chosen Home School Program subject to annual renewal approval by the School Committee.\" RIDE's Home Schooling FAQ (Oct 2024) says the plan must be approved before you begin. District policies differ; check with your district."
+    },
+    {
+     "topic": "subjects",
+     "rule": "Reading, writing, geography, arithmetic, US history, Rhode Island history and the principles of American government, taught in English.",
+     "value": "7 subjects, in English",
+     "status": "required",
+     "source_title": "RIDE, Homeschooling",
+     "source_url": "https://ride.ri.gov/students-families/education-programs/home-schooling",
+     "quote": "Reading, writing, geography, arithmetic, the history of the United States, the history of Rhode Island, and the principles of American government must be taught in the English language",
+     "read": "2026-12-08",
+     "note": "RIDE summary of R.I. Gen. Laws § 16-19-2; the statute page itself did not load."
+    },
+    {
+     "topic": "days_hours",
+     "rule": "Attendance must be substantially equal to what public schools require.",
+     "value": "as public school: 180 days or 1,080 hours",
+     "status": "required",
+     "source_title": "Rhode Island Department of Education: Homeschooling",
+     "source_url": "https://ride.ri.gov/students-families/education-programs/home-schooling",
+     "quote": "The period of attendance must be substantially equal to that required in public schools.",
+     "read": "2026-12-29",
+     "note": ""
+    },
+    {
+     "topic": "days_hours",
+     "rule": "School districts provide at least 1,080 school hours a year, the equivalent of 5½ hours a day for at least 180 days.",
+     "value": "180 days, 1,080 hours",
+     "status": "required",
+     "source_title": "Rhode Island Department of Education: Homeschooling",
+     "source_url": "https://ride.ri.gov/students-families/education-programs/home-schooling",
+     "quote": "required to provide a minimum of one thousand eighty (1,080) school hours during each school year",
+     "read": "2026-12-29",
+     "note": ""
+    },
+    {
+     "topic": "assessment",
+     "rule": "No state test is required; the parent and school committee agree on how progress is checked, which may include testing.",
+     "value": "none by state law",
+     "status": "none_in_law",
+     "source_title": "Rhode Island Department of Education: Homeschooling",
+     "source_url": "https://ride.ri.gov/students-families/education-programs/home-schooling",
+     "quote": "The parent and school committee should agree on a way of evaluating your child’s progress in all the required at-home instruction subjects. This may include testing in the required subjects at regular intervals",
+     "read": "2026-12-29",
+     "note": ""
+    },
+    {
+     "topic": "records",
+     "rule": "Attendance registers are kept like public school registers and returned to the school committee, the superintendent of schools, truant officers, and RIDE.",
+     "value": "attendance records",
+     "status": "required",
+     "source_title": "RIDE, Homeschooling",
+     "source_url": "https://ride.ri.gov/students-families/education-programs/home-schooling",
+     "quote": "Attendance records for the homeschooled student are kept and returned to the school committee, the superintendent of schools, truant officers, and RIDE",
+     "read": "2026-12-08",
+     "note": "RIDE summary of R.I. Gen. Laws § 16-19-2; the statute page itself did not load."
+    },
+    {
+     "topic": "teacher",
+     "rule": "There is no minimum education requirement for parents.",
+     "value": "none",
+     "status": "none_in_law",
+     "source_title": "RIDE, Homeschooling",
+     "source_url": "https://ride.ri.gov/students-families/education-programs/home-schooling",
+     "quote": "There is no minimum education requirement for parents seeking to homeschool their student.",
+     "read": "2026-12-08",
+     "note": "RIDE summary of R.I. Gen. Laws § 16-19-2; the statute page itself did not load."
+    }
+   ]
+  }
+ ]
+}

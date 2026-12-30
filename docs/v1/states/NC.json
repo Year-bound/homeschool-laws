@@ -1,0 +1,83 @@
+{
+ "license": "CC BY 4.0",
+ "source": "Yearbound (https://yearbound.org/homeschool-laws-dataset)",
+ "updated": "2026-12-29",
+ "disclaimer": "Compiled from official sources. Not legal advice; check the linked source before you act.",
+ "state": "NC",
+ "name": "North Carolina",
+ "options": [
+  {
+   "id": "home-school",
+   "name": "Home school",
+   "legal_basis": "N.C.G.S. 115C-563 to 115C-565",
+   "rules": [
+    {
+     "topic": "notice",
+     "rule": "The parent submits a Notice of Intent to Operate a Home School to DNPE at least five business days before starting the home school.",
+     "value": "once, 5 business days before start",
+     "status": "required",
+     "source_title": "NC DOA Division of Non-Public Education, How to Start a Home School in North Carolina",
+     "source_url": "https://www.doa.nc.gov/divisions/non-public-education/home-schools/requirements-recommendations",
+     "quote": "Submit your Notice of Intent at least five business days before you plan to begin your home school.",
+     "read": "2026-12-11",
+     "note": "One notice per home school, not yearly. The law (G.S. 115C-552) also asks for the \"name of the school's owner\" with the school's name and address and chief administrator (read 2026-12-11 from the Internet Archive copy of 2026-11-05; ncleg.gov blocked). DNPE's filing page (https://www.doa.nc.gov/divisions/non-public-education/home-schools/file-notice-intent, read 2026-12-11): \"Notice of Intents may be submitted or filed July-April, Monday through Friday between the hours of 7 a.m. and 3 p.m.\" and \"Each household may have only one Notice of Intent on file (or one open home school).\" A past home school is reopened in the portal, not filed again. Wait for DNPE acknowledgment before withdrawing the child."
+    },
+    {
+     "topic": "subjects",
+     "rule": "No official statement found",
+     "value": "",
+     "status": "not_found",
+     "source_title": "",
+     "source_url": "",
+     "quote": "",
+     "read": "",
+     "note": "Searched the state's law and official pages; no statement either way."
+    },
+    {
+     "topic": "days_hours",
+     "rule": "The home school provides instruction on a regular schedule for at least nine calendar months of the year, excluding holidays and vacations.",
+     "value": "9 calendar months",
+     "status": "required",
+     "source_title": "NC DOA Division of Non-Public Education, How to Start a Home School in North Carolina",
+     "source_url": "https://www.doa.nc.gov/divisions/non-public-education/home-schools/requirements-recommendations",
+     "quote": "Provide instruction on a regular schedule for at least nine calendar months of the year, excluding holidays and vacations.",
+     "read": "2026-12-08",
+     "note": "Five hours a day is listed by DNPE as recommended, not required."
+    },
+    {
+     "topic": "assessment",
+     "rule": "Each student takes a nationally standardized test or other nationally standardized equivalent measurement every year, measuring achievement in English grammar, reading, spelling and mathematics.",
+     "value": "yearly nationally standardized test or equivalent measurement",
+     "status": "required",
+     "source_title": "N.C. Gen. Stat. Chapter 115C, Article 39 (G.S. 115C-549, applied to home schools by G.S. 115C-564)",
+     "source_url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/ByArticle/Chapter_115C/Article_39.html",
+     "quote": "a nationally standardized test or other nationally standardized equivalent measurement",
+     "read": "2026-12-11",
+     "note": "ncleg.gov blocked this network (403); read 2026-12-11 from the Internet Archive copy of 2026-11-05. The test measures \"achievement in the areas of English grammar, reading, spelling and mathematics\". Results are kept at the home school, not filed (see records). DNPE's page still says \"nationally standardized achievement test\". DNPE testing FAQ (read 2026-12-11): the first test is due \"within the first 12 months of DNPE's initial acknowledgment\"; all enrolled students are tested; the SAT, PSAT, ACT and PreACT count."
+    },
+    {
+     "topic": "records",
+     "rule": "The home school keeps immunization records and annual attendance records for each student, and keeps standardized test results at least one year for DNPE on request.",
+     "value": "attendance, immunization, test results (1 year)",
+     "status": "required",
+     "source_title": "NC DOA Division of Non-Public Education, How to Start a Home School in North Carolina",
+     "source_url": "https://www.doa.nc.gov/divisions/non-public-education/home-schools/requirements-recommendations",
+     "quote": "Maintain immunization records for each student, as required by law. Maintain annual attendance records for each student.",
+     "read": "2026-12-08",
+     "note": "Same page: 'Keep standardized test results for at least one year and provide them to DNPE if requested.'"
+    },
+    {
+     "topic": "teacher",
+     "rule": "The chief administrator and everyone who teaches in the home school hold at least a high school diploma or its equivalent.",
+     "value": "high school diploma or equivalent",
+     "status": "required",
+     "source_title": "NC DOA Division of Non-Public Education, How to Start a Home School in North Carolina",
+     "source_url": "https://www.doa.nc.gov/divisions/non-public-education/home-schools/requirements-recommendations",
+     "quote": "The chief administrator and all instructors in the household(s) must hold at least a high school diploma or its equivalent.",
+     "read": "2026-12-11",
+     "note": "G.S. 115C-564 applies this to \"persons providing academic instruction\" (read 2026-12-11 from the Internet Archive copy of 2026-11-05; ncleg.gov blocked). DNPE asks for proof of the diploma for each adult who runs or teaches in the school (DNPE Opening, Closing, Reopening FAQ, read 2026-12-11)."
+    }
+   ]
+  }
+ ]
+}

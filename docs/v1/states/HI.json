@@ -1,0 +1,156 @@
+{
+ "license": "CC BY 4.0",
+ "source": "Yearbound (https://yearbound.org/homeschool-laws-dataset)",
+ "updated": "2026-12-29",
+ "disclaimer": "Compiled from official sources. Not legal advice; check the linked source before you act.",
+ "state": "HI",
+ "name": "Hawaii",
+ "options": [
+  {
+   "id": "home-schooling",
+   "name": "Home schooling",
+   "legal_basis": "HRS § 302A-1132; HAR §§ 8-12-13 to 8-12-22",
+   "rules": [
+    {
+     "topic": "notice",
+     "rule": "The parent gives the local public school principal a notice of intent to home educate before starting, on Form 4140 or in a letter; the principal and the district (complex area) superintendent acknowledge it.",
+     "value": "before starting; once, new notice only when the child changes local public school",
+     "status": "required",
+     "source_title": "Haw. Admin. Rules Title 8 ch. 12 Compulsory Attendance Exceptions (Board of Education)",
+     "source_url": "https://boe.hawaii.gov/wp-content/uploads/2024/07/12-Compulsory-Attendance-Exceptions.pdf",
+     "quote": "The parent shall provide the local public school principal with a notice of intent to home educate the child before initiating home schooling.",
+     "read": "2026-12-11",
+     "note": "HAR § 8-12-13(b): \"The notice of intent shall be acknowledged by the principal and the district superintendent.\" HAR § 8-12-13(c): no yearly resubmission if the annual progress report has been filed, \"except in cases where the child is transferring from one local public school to another\". HIDOE FAQ (rev. 2/2026, read 2026-12-11): a new notice goes to the new school's principal if \"Your family moves to another school’s geographic area; or Your child transitions to a different school level\"; the school returns the form after the principal and complex area superintendent have signed it."
+    },
+    {
+     "topic": "subjects",
+     "rule": "No subjects are required; an elementary curriculum may include areas such as language arts, mathematics, social studies and science.",
+     "value": "none required",
+     "status": "none_in_law",
+     "source_title": "Hawaii rule: Homeschooling (HAR chapter 8-12)",
+     "source_url": "https://boe.hawaii.gov/wp-content/uploads/2024/07/12-Compulsory-Attendance-Exceptions.pdf",
+     "quote": "An elementary school curriculum may include the areas of language arts, mathematics, social studies, science, art, music, health and physical education",
+     "read": "2026-12-29",
+     "note": ""
+    },
+    {
+     "topic": "days_hours",
+     "rule": "No official statement found",
+     "value": "",
+     "status": "not_found",
+     "source_title": "",
+     "source_url": "",
+     "quote": "",
+     "read": "",
+     "note": "Searched the state's law and official pages; no statement either way."
+    },
+    {
+     "topic": "assessment",
+     "rule": "Test scores are required in grades 3, 5, 8 and 10, and the parent submits an annual progress report to the principal using one of four allowed methods.",
+     "value": "tests in grades 3, 5, 8, 10; annual progress report filed",
+     "status": "required",
+     "source_title": "Haw. Admin. Rules Title 8 ch. 12 Compulsory Attendance Exceptions (Board of Education)",
+     "source_url": "https://boe.hawaii.gov/wp-content/uploads/2024/07/12-Compulsory-Attendance-Exceptions.pdf",
+     "quote": "Test scores shall be required for grades identified in the Statewide Testing Program, grades three, five, eight, and ten.",
+     "read": "2026-12-08",
+     "note": "HAR § 8-12-18(b) requires the annual progress report (no date set). The DOE FAQ (rev. 2/2026) says public school students are now tested in grade 11, not grade 10."
+    },
+    {
+     "topic": "records",
+     "rule": "The parent keeps a record of the planned curriculum for the child.",
+     "value": "planned curriculum record",
+     "status": "required",
+     "source_title": "Haw. Admin. Rules Title 8 ch. 12 Compulsory Attendance Exceptions (Board of Education)",
+     "source_url": "https://boe.hawaii.gov/wp-content/uploads/2024/07/12-Compulsory-Attendance-Exceptions.pdf",
+     "quote": "The parent submitting a notice of intent to home school shall keep a record of the planned curriculum for the child.",
+     "read": "2026-12-08",
+     "note": "The rule says the record \"should include\" start and end dates, hours per week of instruction, subject areas, method to determine mastery, and a list of materials."
+    },
+    {
+     "topic": "teacher",
+     "rule": "A parent teaching their own child at home is deemed a qualified instructor.",
+     "value": "none",
+     "status": "none_in_law",
+     "source_title": "Haw. Admin. Rules Title 8 ch. 12 Compulsory Attendance Exceptions (Board of Education)",
+     "source_url": "https://boe.hawaii.gov/wp-content/uploads/2024/07/12-Compulsory-Attendance-Exceptions.pdf",
+     "quote": "A parent teaching the parent's child at home shall be deemed a qualified instructor.",
+     "read": "2026-12-08",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "alternative-program",
+   "name": "Approved alternative educational program other than home schooling, e.g. tutoring (not described on HIDOE's homeschool page)",
+   "legal_basis": "HRS § 302A-1132; HAR §§ 8-12-8 to 8-12-10",
+   "rules": [
+    {
+     "topic": "notice",
+     "rule": "The parent submits Form 4140 to the local public school with a planned curriculum, and the superintendent or designee must approve the program; the request is renewed every year.",
+     "value": "Form 4140 + curriculum, renewed yearly",
+     "status": "required",
+     "source_title": "Haw. Admin. Rules Title 8 ch. 12 Compulsory Attendance Exceptions (Board of Education)",
+     "source_url": "https://boe.hawaii.gov/wp-content/uploads/2024/07/12-Compulsory-Attendance-Exceptions.pdf",
+     "quote": "shall complete and submit Form 4140, Exceptions to Compulsory Education, to the local public school.",
+     "read": "2026-12-08",
+     "note": "HAR § 8-12-8(a), (c)-(e). HIDOE's homeschool page does not describe this option; it covers home schooling only."
+    },
+    {
+     "topic": "subjects",
+     "rule": "No official statement found",
+     "value": "",
+     "status": "not_found",
+     "source_title": "",
+     "source_url": "",
+     "quote": "",
+     "read": "",
+     "note": "Searched the state's law and official pages; no statement either way."
+    },
+    {
+     "topic": "days_hours",
+     "rule": "Instruction must average approximately three hours per school day.",
+     "value": "about 3 hours per school day",
+     "status": "required",
+     "source_title": "Haw. Admin. Rules Title 8 ch. 12 Compulsory Attendance Exceptions (Board of Education)",
+     "source_url": "https://boe.hawaii.gov/wp-content/uploads/2024/07/12-Compulsory-Attendance-Exceptions.pdf",
+     "quote": "The number of hours per week the child will spend in instruction which shall average approximately three hours per school day;",
+     "read": "2026-12-08",
+     "note": "HIDOE's homeschool page does not describe this option; it covers home schooling only."
+    },
+    {
+     "topic": "assessment",
+     "rule": "The child must take part in the Statewide Testing Program (or comparable private testing), and the family submits a narrative progress report and report card at the end of each school year.",
+     "value": "statewide test grades; year-end report filed",
+     "status": "required",
+     "source_title": "Haw. Admin. Rules Title 8 ch. 12 Compulsory Attendance Exceptions (Board of Education)",
+     "source_url": "https://boe.hawaii.gov/wp-content/uploads/2024/07/12-Compulsory-Attendance-Exceptions.pdf",
+     "quote": "Test scores are required for grades identified in the Statewide Testing Program. A child is eligible and required to participate in the Statewide Testing Program at the local public school.",
+     "read": "2026-12-08",
+     "note": "HIDOE's homeschool page does not describe this option; it covers home schooling only."
+    },
+    {
+     "topic": "records",
+     "rule": "No official statement found",
+     "value": "",
+     "status": "not_found",
+     "source_title": "",
+     "source_url": "",
+     "quote": "",
+     "read": "",
+     "note": "Searched the state's law and official pages; no statement either way."
+    },
+    {
+     "topic": "teacher",
+     "rule": "Professional staff or tutors must have at least a bachelor's degree from an accredited college or university.",
+     "value": "bachelor's degree",
+     "status": "required",
+     "source_title": "Haw. Admin. Rules Title 8 ch. 12 Compulsory Attendance Exceptions (Board of Education)",
+     "source_url": "https://boe.hawaii.gov/wp-content/uploads/2024/07/12-Compulsory-Attendance-Exceptions.pdf",
+     "quote": "Professional staff members or tutors, or both, providing instruction shall be persons who have at a minimum earned a bachelor's degree from an accredited college or university.",
+     "read": "2026-12-11",
+     "note": "HAR § 8-12-10(b): evidence goes to the local school principal with Form 4140 and includes names, addresses and telephone numbers of instructional personnel, any other place of employment, and \"Official transcripts verifying educational background.\" HIDOE's homeschool page does not describe this option."
+    }
+   ]
+  }
+ ]
+}

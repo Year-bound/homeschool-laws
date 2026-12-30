@@ -1,0 +1,83 @@
+{
+ "license": "CC BY 4.0",
+ "source": "Yearbound (https://yearbound.org/homeschool-laws-dataset)",
+ "updated": "2026-12-29",
+ "disclaimer": "Compiled from official sources. Not legal advice; check the linked source before you act.",
+ "state": "NV",
+ "name": "Nevada",
+ "options": [
+  {
+   "id": "homeschool",
+   "name": "Homeschool (notice of intent)",
+   "legal_basis": "NRS 388D.020-388D.070; NRS 392.070",
+   "rules": [
+    {
+     "topic": "notice",
+     "rule": "The parent files a written notice of intent to homeschool with the school district where the child lives, before starting, within 10 days of withdrawal from public school, or within 30 days of establishing Nevada residency; the law names the district superintendent, and in practice the district's homeschool office handles it.",
+     "value": "before starting; 10 days after withdrawal; 30 days after moving to NV; to the school district (homeschool office)",
+     "status": "required",
+     "source_title": "NRS 388D.020 Notice of intent to homeschool",
+     "source_url": "https://www.leg.state.nv.us/nrs/NRS-388D.html",
+     "quote": "the parent must file with the superintendent of schools of the school district in which the child resides a written notice of intent to homeschool the child.",
+     "read": "2026-12-08",
+     "note": "Statute text read from the Internet Archive snapshot of this exact official URL dated 2026-11-22 (official site blocked this network). Timing in 388D.020(2): before beginning, or not later than 10 days after withdrawal, or not later than 30 days after establishing residency. New notice within 30 days of a name or address change (388D.020(4)). Law says the superintendent of schools; in practice the NDE Nevada Homeschooling page (doe.nv.gov/offices/craleo/nevada-homeschooling, read 2026-12-11) says \"ALL NOTICE OF INTENT TO HOMESCHOOL FORMS MUST BE SUBMITTED TO THE SCHOOL DISTRICT IN WHICH THE CHILD RESIDES\" and links a district contact list; each district's homeschool office or contact takes it, so check with your district. The notice includes a signed and dated statement that the parent has \"control or charge of the child and the legal right to direct the education\" and \"assumes full responsibility\" for it (388D.020). The statute says signed by \"each such parent\"; NDE's Notice of Intent form (Jan 3, 2024) says \"(Only one parental signature is required.)\""
+    },
+    {
+     "topic": "subjects",
+     "rule": "The parent prepares an educational plan covering English language arts, mathematics, science and social studies (including history, geography, economics and government), as appropriate for the child as the parent determines.",
+     "value": "ELA, math, science, social studies",
+     "status": "required",
+     "source_title": "NRS 388D.050 Educational plan",
+     "source_url": "https://www.leg.state.nv.us/nrs/NRS-388D.html",
+     "quote": "an educational plan of instruction for the child in the subject areas of English language arts, mathematics, science and social studies, including history, geography, economics and government",
+     "read": "2026-12-08",
+     "note": "Official site blocked this network (403/refused) on 2026-12-08; text read from the Internet Archive snapshot of this exact official URL dated 2026-11-22. 388D.050(3): each subject need not be taught every year."
+    },
+    {
+     "topic": "days_hours",
+     "rule": "No official statement found",
+     "value": "",
+     "status": "not_found",
+     "source_title": "",
+     "source_url": "",
+     "quote": "",
+     "read": "",
+     "note": "Searched the state's law and official pages; no statement either way."
+    },
+    {
+     "topic": "assessment",
+     "rule": "No official statement found",
+     "value": "",
+     "status": "not_found",
+     "source_title": "",
+     "source_url": "",
+     "quote": "",
+     "read": "",
+     "note": "Searched the state's law and official pages; no statement either way."
+    },
+    {
+     "topic": "records",
+     "rule": "The parent must be prepared to present the educational plan and proof of the child's identity to a court if the court requires it.",
+     "value": "educational plan and proof of identity, if a court asks",
+     "status": "required",
+     "source_title": "NRS 388D.050 Educational plan",
+     "source_url": "https://www.leg.state.nv.us/nrs/NRS-388D.html",
+     "quote": "The parent must be prepared to present the educational plan of instruction and proof of the identity of the child to a court of law if required by the court.",
+     "read": "2026-12-08",
+     "note": "Official site blocked this network (403/refused) on 2026-12-08; text read from the Internet Archive snapshot of this exact official URL dated 2026-11-22."
+    },
+    {
+     "topic": "teacher",
+     "rule": "No official statement found",
+     "value": "",
+     "status": "not_found",
+     "source_title": "",
+     "source_url": "",
+     "quote": "",
+     "read": "",
+     "note": "Searched the state's law and official pages; no statement either way."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,229 @@
+{
+ "license": "CC BY 4.0",
+ "source": "Yearbound (https://yearbound.org/homeschool-laws-dataset)",
+ "updated": "2026-12-29",
+ "disclaimer": "Compiled from official sources. Not legal advice; check the linked source before you act.",
+ "state": "VA",
+ "name": "Virginia",
+ "options": [
+  {
+   "id": "home-instruction",
+   "name": "Home instruction",
+   "legal_basis": "Va. Code § 22.1-254.1",
+   "rules": [
+    {
+     "topic": "notice",
+     "rule": "The parent notifies the division superintendent each year of the intent to home instruct, with a list of subjects and evidence of meeting one qualification, no later than August 15; in practice each division's home instruction office handles notices.",
+     "value": "by Aug 15 yearly, to division superintendent (in practice, division home instruction office)",
+     "status": "required",
+     "source_title": "Code of Virginia § 22.1-254.1. Declaration of policy; requirements for home instruction of children",
+     "source_url": "https://law.lis.virginia.gov/vacode/title22.1/chapter14/section22.1-254.1/",
+     "quote": "Parents electing to provide home instruction shall provide such annual notice no later than August 15.",
+     "read": "2026-12-11",
+     "note": "A parent who moves in or starts after the school year begins notifies as soon as practicable and complies within 30 days. The law says notice comes \"in August\", but divisions accept it earlier: Prince William County Public Schools opens April 15, and Fairfax County Public Schools suggests sending it with the August 1 evidence. In practice the notice goes to the division's home instruction office, often by email or online form (Fairfax: HomeInstruction@fcps.edu or its online notice; Prince William: ParentVUE form or PWCSHomeInstruction@pwcs.edu). Division pages read from Internet Archive copies of 2026-01-24; check with your division."
+    },
+    {
+     "topic": "subjects",
+     "rule": "The law names no required subjects; the curriculum description in the notice is limited to a list of subjects the parent plans to teach.",
+     "value": "none (parent lists subjects)",
+     "status": "none_in_law",
+     "source_title": "Code of Virginia § 22.1-254.1. Declaration of policy; requirements for home instruction of children",
+     "source_url": "https://law.lis.virginia.gov/vacode/title22.1/chapter14/section22.1-254.1/",
+     "quote": "provide a description of the curriculum, limited to a list of subjects to be studied during the coming year",
+     "read": "2026-12-08",
+     "note": ""
+    },
+    {
+     "topic": "days_hours",
+     "rule": "No official statement found",
+     "value": "",
+     "status": "not_found",
+     "source_title": "",
+     "source_url": "",
+     "quote": "",
+     "read": "",
+     "note": "Searched the state's law and official pages; no statement either way."
+    },
+    {
+     "topic": "assessment",
+     "rule": "By August 1 after each school year, the parent gives the division superintendent either a composite test score in or above the fourth stanine, or an evaluation or assessment showing an adequate level of educational growth and progress.",
+     "value": "by Aug 1 yearly; test score or evaluation/assessment, filed with superintendent",
+     "status": "required",
+     "source_title": "Code of Virginia § 22.1-254.1. Declaration of policy; requirements for home instruction of children",
+     "source_url": "https://law.lis.virginia.gov/vacode/title22.1/chapter14/section22.1-254.1/",
+     "quote": "shall provide the division superintendent by August 1 following the school year in which the child has received home instruction with either (i) evidence that the child has attained a composite score in or above the fourth stanine",
+     "read": "2026-12-11",
+     "note": "Option (ii) is an evaluation or assessment the superintendent finds shows \"an adequate level of educational growth and progress\", including a letter from a person licensed to teach in any state or with a master's degree or higher, or a report card or transcript from \"an institution of higher education\", a college distance learning program, or a home-education correspondence school. ACT, SAT or PSAT equivalents count for option (i). Does not apply to children under 6 on Sept 30."
+    },
+    {
+     "topic": "records",
+     "rule": "The child follows the school immunization rules; the parent submits proof if the division superintendent asks, unless a religious affidavit or a medical certification is filed.",
+     "value": "immunization proof, on request",
+     "status": "required",
+     "source_title": "Code of Virginia § 22.1-271.4",
+     "source_url": "https://law.lis.virginia.gov/vacode/title22.1/chapter14/section22.1-271.4/",
+     "quote": "Upon request by the division superintendent, the parent shall submit to such division superintendent documentary proof of immunization in compliance with § 32.1-46.",
+     "read": "2026-12-27",
+     "note": ""
+    },
+    {
+     "topic": "teacher",
+     "rule": "The parent must hold a high school diploma, be a teacher with Board-prescribed qualifications, provide a program of study or curriculum, or show evidence of ability to provide an adequate education.",
+     "value": "one of 4 options (e.g. high school diploma)",
+     "status": "required",
+     "source_title": "Code of Virginia § 22.1-254.1. Declaration of policy; requirements for home instruction of children",
+     "source_url": "https://law.lis.virginia.gov/vacode/title22.1/chapter14/section22.1-254.1/",
+     "quote": "if he (i) holds a high school diploma; (ii) is a teacher of qualifications prescribed by the Board; (iii) provides the child with a program of study or curriculum",
+     "read": "2026-12-08",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "religious-exemption",
+   "name": "Religious exemption (used far less than home instruction)",
+   "legal_basis": "Va. Code § 22.1-254(B)(1)",
+   "rules": [
+    {
+     "topic": "notice",
+     "rule": "A school board must excuse a pupil who, together with the parents, is conscientiously opposed to school attendance by reason of bona fide religious training or belief; the statute sets no notice form or deadline, and political, sociological, philosophical or personal moral views do not qualify.",
+     "value": "excuse granted by school board",
+     "status": "required",
+     "source_title": "Code of Virginia § 22.1-254. Compulsory attendance required; excuses and waivers; alternative education program attendance; exemptions from article",
+     "source_url": "https://law.lis.virginia.gov/vacode/title22.1/chapter14/section22.1-254/",
+     "quote": "Any pupil who, together with his parents, by reason of bona fide religious training or belief is conscientiously opposed to attendance at school.",
+     "read": "2026-12-08",
+     "note": "Statute sets no form or deadline."
+    },
+    {
+     "topic": "subjects",
+     "rule": "No official statement found",
+     "value": "",
+     "status": "not_found",
+     "source_title": "",
+     "source_url": "",
+     "quote": "",
+     "read": "",
+     "note": "Searched the state's law and official pages; no statement either way."
+    },
+    {
+     "topic": "days_hours",
+     "rule": "No official statement found",
+     "value": "",
+     "status": "not_found",
+     "source_title": "",
+     "source_url": "",
+     "quote": "",
+     "read": "",
+     "note": "Searched the state's law and official pages; no statement either way."
+    },
+    {
+     "topic": "assessment",
+     "rule": "No official statement found",
+     "value": "",
+     "status": "not_found",
+     "source_title": "",
+     "source_url": "",
+     "quote": "",
+     "read": "",
+     "note": "Searched the state's law and official pages; no statement either way."
+    },
+    {
+     "topic": "records",
+     "rule": "The child follows the school immunization rules; the parent submits proof if the division superintendent asks, unless a religious affidavit or a medical certification is filed.",
+     "value": "immunization proof, on request",
+     "status": "required",
+     "source_title": "Code of Virginia § 22.1-271.4",
+     "source_url": "https://law.lis.virginia.gov/vacode/title22.1/chapter14/section22.1-271.4/",
+     "quote": "Upon request by the division superintendent, the parent shall submit to such division superintendent documentary proof of immunization in compliance with § 32.1-46.",
+     "read": "2026-12-27",
+     "note": ""
+    },
+    {
+     "topic": "teacher",
+     "rule": "No official statement found",
+     "value": "",
+     "status": "not_found",
+     "source_title": "",
+     "source_url": "",
+     "quote": "",
+     "read": "",
+     "note": "Searched the state's law and official pages; no statement either way."
+    }
+   ]
+  },
+  {
+   "id": "tutor",
+   "name": "Tutor or teacher",
+   "legal_basis": "Va. Code § 22.1-254(A)",
+   "rules": [
+    {
+     "topic": "notice",
+     "rule": "The tutor or teacher must be approved by the division superintendent.",
+     "value": "superintendent approves the tutor",
+     "status": "required",
+     "source_title": "Virginia law: Compulsory attendance, religious exemption and tutors (Va. Code § 22.1-254)",
+     "source_url": "https://law.lis.virginia.gov/vacode/title22.1/chapter14/section22.1-254/",
+     "quote": "have such child taught by a tutor or teacher of qualifications prescribed by the Board and approved by the division superintendent",
+     "read": "2026-12-29",
+     "note": ""
+    },
+    {
+     "topic": "subjects",
+     "rule": "No official statement found",
+     "value": "",
+     "status": "not_found",
+     "source_title": "",
+     "source_url": "",
+     "quote": "",
+     "read": "",
+     "note": "Searched the state's law and official pages; no statement either way."
+    },
+    {
+     "topic": "days_hours",
+     "rule": "The child is taught for the same number of days and hours per day as the public schools, during the part of the year they are in session.",
+     "value": "the same days and hours as public schools",
+     "status": "required",
+     "source_title": "Virginia law: Compulsory attendance, religious exemption and tutors (Va. Code § 22.1-254)",
+     "source_url": "https://law.lis.virginia.gov/vacode/title22.1/chapter14/section22.1-254/",
+     "quote": "during the period of each year the public schools are in session and for the same number of days and hours per day as the public schools",
+     "read": "2026-12-29",
+     "note": ""
+    },
+    {
+     "topic": "assessment",
+     "rule": "No official statement found",
+     "value": "",
+     "status": "not_found",
+     "source_title": "",
+     "source_url": "",
+     "quote": "",
+     "read": "",
+     "note": "Searched the state's law and official pages; no statement either way."
+    },
+    {
+     "topic": "records",
+     "rule": "No official statement found",
+     "value": "",
+     "status": "not_found",
+     "source_title": "",
+     "source_url": "",
+     "quote": "",
+     "read": "",
+     "note": "Searched the state's law and official pages; no statement either way."
+    },
+    {
+     "topic": "teacher",
+     "rule": "A child may be taught by a tutor or teacher with qualifications prescribed by the Board of Education and approved by the division superintendent.",
+     "value": "Board-prescribed qualifications + superintendent approval",
+     "status": "required",
+     "source_title": "Code of Virginia § 22.1-254. Compulsory attendance required; excuses and waivers; alternative education program attendance; exemptions from article",
+     "source_url": "https://law.lis.virginia.gov/vacode/title22.1/chapter14/section22.1-254/",
+     "quote": "have such child taught by a tutor or teacher of qualifications prescribed by the Board and approved by the division superintendent",
+     "read": "2026-12-08",
+     "note": "The Board's tutor qualifications were not read."
+    }
+   ]
+  }
+ ]
+}

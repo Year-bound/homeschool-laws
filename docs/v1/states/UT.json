@@ -1,0 +1,83 @@
+{
+ "license": "CC BY 4.0",
+ "source": "Yearbound (https://yearbound.org/homeschool-laws-dataset)",
+ "updated": "2026-12-29",
+ "disclaimer": "Compiled from official sources. Not legal advice; check the linked source before you act.",
+ "state": "UT",
+ "name": "Utah",
+ "options": [
+  {
+   "id": "home-school",
+   "name": "Home school exemption",
+   "legal_basis": "Utah Code § 53G-6-204",
+   "rules": [
+    {
+     "topic": "notice",
+     "rule": "The parent gives a one-time notification to the local school board of the district where the child lives (in practice, the district's home school office); a new notice is not needed each year.",
+     "value": "one-time notice to local school board (in practice, district home school office)",
+     "status": "required",
+     "source_title": "USBE, Home School (parent page), rev. 8/20/26",
+     "source_url": "https://schools.utah.gov/parent/homeschool",
+     "quote": "You must notify your local school district that you plan to homeschool your child. This notice is only required once for each child. You do not need to submit a new notice every year.",
+     "read": "2026-12-08",
+     "note": "Statute (le.utah.gov) unreachable on 2026-12-08; USBE page used. Utah Code 53G-6-204(3) names the local school board (read 2026-12-11 from the Internet Archive copy of 2026-02-07); the district must acknowledge receipt within 30 days. In practice the district's home school office takes the notice, often by email or a short district form. Example, Granite School District (https://www.graniteschools.org/ssp/home-school/, read 2026-12-11): parents give notice \"with the Granite School District’s Home School Office for each child when beginning to homeschool\", and \"an excuse certificate acknowledging the homeschool program will be sent to the parent/guardian within 30 days.\" Some district pages still show the pre-2025 affidavit; check with your district."
+    },
+    {
+     "topic": "subjects",
+     "rule": "Utah does not require a set curriculum, textbook or program; parents choose the materials and subjects.",
+     "value": "none",
+     "status": "none_in_law",
+     "source_title": "USBE, Home School (parent page), rev. 8/20/26",
+     "source_url": "https://schools.utah.gov/parent/homeschool",
+     "quote": "Utah does not require homeschool families to use a certain curriculum, textbook, or program. Parents may choose the learning materials and subjects that work best for their child.",
+     "read": "2026-12-08",
+     "note": ""
+    },
+    {
+     "topic": "days_hours",
+     "rule": "Utah law does not require a set number of school days or instructional hours.",
+     "value": "none",
+     "status": "none_in_law",
+     "source_title": "USBE, Home School (parent page), rev. 8/20/26",
+     "source_url": "https://schools.utah.gov/parent/homeschool",
+     "quote": "Utah law does not require homeschool families to follow a set number of school days or instructional hours.",
+     "read": "2026-12-08",
+     "note": ""
+    },
+    {
+     "topic": "assessment",
+     "rule": "The school district may not evaluate or supervise the homeschool program.",
+     "value": "none",
+     "status": "none_in_law",
+     "source_title": "USBE, Home School (parent page), rev. 8/20/26",
+     "source_url": "https://schools.utah.gov/parent/homeschool",
+     "quote": "The school district may not evaluate or supervise the homeschool program.",
+     "read": "2026-12-08",
+     "note": ""
+    },
+    {
+     "topic": "records",
+     "rule": "School districts may not require parents to keep attendance records or records of instruction.",
+     "value": "none (district may not require)",
+     "status": "none_in_law",
+     "source_title": "USBE, Home School (parent page), rev. 8/20/26",
+     "source_url": "https://schools.utah.gov/parent/homeschool",
+     "quote": "School districts also may not require parents to keep attendance records or records of instruction.",
+     "read": "2026-12-08",
+     "note": ""
+    },
+    {
+     "topic": "teacher",
+     "rule": "Parents do not need a teaching license, college degree or special training.",
+     "value": "none",
+     "status": "none_in_law",
+     "source_title": "USBE, Home School (parent page), rev. 8/20/26",
+     "source_url": "https://schools.utah.gov/parent/homeschool",
+     "quote": "Parents do not need a teaching license, college degree, or special training to homeschool their children.",
+     "read": "2026-12-08",
+     "note": ""
+    }
+   ]
+  }
+ ]
+}

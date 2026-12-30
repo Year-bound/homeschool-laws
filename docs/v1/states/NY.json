@@ -1,0 +1,171 @@
+{
+ "license": "CC BY 4.0",
+ "source": "Yearbound (https://yearbound.org/homeschool-laws-dataset)",
+ "updated": "2026-12-29",
+ "disclaimer": "Compiled from official sources. Not legal advice; check the linked source before you act.",
+ "state": "NY",
+ "name": "New York",
+ "options": [
+  {
+   "id": "home-instruction",
+   "name": "Home instruction",
+   "legal_basis": "Education Law §§ 3204(2), 3210(2)(d), 3212(2); 8 NYCRR § 100.10",
+   "rules": [
+    {
+     "topic": "notice",
+     "rule": "Parents must give the superintendent of their school district of residence written notice of intent to home instruct by July 1 each school year.",
+     "value": "by Jul 1 yearly, to the superintendent (in practice often the district home schooling office)",
+     "status": "required",
+     "source_title": "8 NYCRR § 100.10 Home instruction (text via Cornell LII)",
+     "source_url": "https://www.law.cornell.edu/regulations/new-york/8-NYCRR-100.10",
+     "quote": "shall annually provide written notice to the superintendent of schools of their school district of residence of their intention to educate their child at home by July 1st of each school year.",
+     "read": "2026-12-08",
+     "note": "LII mirror used: official NYCRR on govt.westlaw.com returned HTTP 403 and NYSED's p12 Part 100.10 link now redirects to the Home Instruction landing page (no regulation text). Read 2026-12-08. In practice: the regulation names the superintendent, but many districts have a home schooling office that takes the notice, often by email (Buffalo Office of Home Schooling, https://www.buffaloschools.org/o/dept-home-schooling/page/home-schooling; Rochester Home School Instruction, https://www.rcsdk12.org/departments/home-school-instruction/home-school-instruction; both read 2026-12-11). NYC Public Schools (https://www.schools.nyc.gov/enrollment/enrollment-help/home-schooling, read 2026-12-11): \"Email the Letter of Intent and required documents to letterofintent@schools.nyc.gov.\" Later documents go to homeschool@schools.nyc.gov. Check your district's website for the right office."
+    },
+    {
+     "topic": "notice",
+     "rule": "Parents who start home instruction or move into the district after the school year begins must give written notice within 14 days of starting.",
+     "value": "within 14 days of mid-year start",
+     "status": "required",
+     "source_title": "8 NYCRR § 100.10 Home instruction (text via Cornell LII)",
+     "source_url": "https://www.law.cornell.edu/regulations/new-york/8-NYCRR-100.10",
+     "quote": "shall provide written notice of their intention to educate their child at home within 14 days following the commencement of home instruction within the school district.",
+     "read": "2026-12-08",
+     "note": "LII mirror used: official NYCRR on govt.westlaw.com returned HTTP 403 and NYSED's p12 Part 100.10 link now redirects to the Home Instruction landing page (no regulation text). Read 2026-12-08. In practice: the regulation names the superintendent, but many districts have a home schooling office that takes the notice, often by email (Buffalo Office of Home Schooling, https://www.buffaloschools.org/o/dept-home-schooling/page/home-schooling; Rochester Home School Instruction, https://www.rcsdk12.org/departments/home-school-instruction/home-school-instruction; both read 2026-12-11). NYC Public Schools (https://www.schools.nyc.gov/enrollment/enrollment-help/home-schooling, read 2026-12-11): \"Email the Letter of Intent and required documents to letterofintent@schools.nyc.gov.\" Later documents go to homeschool@schools.nyc.gov. Check your district's website for the right office."
+    },
+    {
+     "topic": "subjects",
+     "rule": "Grades 1 to 6 must receive instruction in a set list of subjects.",
+     "value": "grades 1-6: arithmetic, reading, spelling, writing, English language, geography, US history, science, health education, music, visual arts, PE, bilingual education and/or English as a second language where the need is indicated",
+     "status": "required",
+     "source_title": "8 NYCRR § 100.10 Home instruction (text via Cornell LII)",
+     "source_url": "https://www.law.cornell.edu/regulations/new-york/8-NYCRR-100.10",
+     "quote": "For grades one through six: arithmetic, reading, spelling, writing, the English language, geography, United States history, science, health education, music, visual arts, physical education, bilingual education and/or English as a second language where the need is indicated.",
+     "read": "2026-12-11",
+     "note": "LII mirror used: official NYCRR on govt.westlaw.com returned HTTP 403 and NYSED's p12 Part 100.10 link now redirects to the Home Instruction landing page (no regulation text). Re-read 2026-12-11."
+    },
+    {
+     "topic": "subjects",
+     "rule": "Grades 7 and 8 must cover set subjects with cumulative unit requirements across both grades.",
+     "value": "grades 7-8: English 2u, history/geography 2u, science 2u, math 2u, art 1/2u, music 1/2u, PE, health, practical arts, library skills",
+     "status": "required",
+     "source_title": "8 NYCRR § 100.10 Home instruction (text via Cornell LII)",
+     "source_url": "https://www.law.cornell.edu/regulations/new-york/8-NYCRR-100.10",
+     "quote": "For grades seven and eight: English (two units); history and geography (two units); science (two units); mathematics (two units); physical education (on a regular basis); health education (on a regular basis); art (one-half unit); music (one-half unit);",
+     "read": "2026-12-08",
+     "note": "LII mirror used: official NYCRR on govt.westlaw.com returned HTTP 403 and NYSED's p12 Part 100.10 link now redirects to the Home Instruction landing page (no regulation text). Read 2026-12-08. Quote truncated at 40 words; list continues with practical arts and library skills (on a regular basis). A unit is 6,480 minutes per school year."
+    },
+    {
+     "topic": "subjects",
+     "rule": "United States history, New York State history, and the US and New York Constitutions must be taught at least once in grades 1 to 8.",
+     "value": "once in grades 1-8: US history, NYS history, US & NYS Constitutions",
+     "status": "required",
+     "source_title": "8 NYCRR § 100.10 Home instruction (text via Cornell LII)",
+     "source_url": "https://www.law.cornell.edu/regulations/new-york/8-NYCRR-100.10",
+     "quote": "The following courses shall be taught at least once during the first eight grades: United States history, New York State history, and the Constitutions of the United States and New York State.",
+     "read": "2026-12-08",
+     "note": "LII mirror used: official NYCRR on govt.westlaw.com returned HTTP 403 and NYSED's p12 Part 100.10 link now redirects to the Home Instruction landing page (no regulation text). Read 2026-12-08."
+    },
+    {
+     "topic": "subjects",
+     "rule": "Grades 9 to 12 must cover set subjects with cumulative unit requirements.",
+     "value": "grades 9-12: English 4u, social studies 4u, math 2u, science 2u, art/music 1u, health 1/2u, PE 2u, electives 3u",
+     "status": "required",
+     "source_title": "8 NYCRR § 100.10 Home instruction (text via Cornell LII)",
+     "source_url": "https://www.law.cornell.edu/regulations/new-york/8-NYCRR-100.10",
+     "quote": "For grades 9 through 12: English (four units); social studies (four units), which includes one unit of American history, one-half unit in participation in government, and one- half unit of economics; mathematics (two units); science (two units);",
+     "read": "2026-12-08",
+     "note": "LII mirror used: official NYCRR on govt.westlaw.com returned HTTP 403 and NYSED's p12 Part 100.10 link now redirects to the Home Instruction landing page (no regulation text). Read 2026-12-08. Quote truncated at 40 words; list continues: art and/or music (one unit); health education (one-half unit); physical education (two units); three units of electives."
+    },
+    {
+     "topic": "subjects",
+     "rule": "Patriotism and citizenship, alcohol/drug/tobacco misuse education, highway safety and traffic regulations including bicycle safety, and fire and arson prevention and safety must be covered in grades K to 12.",
+     "value": "K-12: patriotism and citizenship; alcohol, drug and tobacco misuse; highway safety and traffic regulations incl. bicycle safety; fire and arson prevention and safety",
+     "status": "required",
+     "source_title": "8 NYCRR § 100.10 Home instruction (text via Cornell LII)",
+     "source_url": "https://www.law.cornell.edu/regulations/new-york/8-NYCRR-100.10",
+     "quote": "(a) patriotism and citizenship; (b) health education regarding alcohol, drug and tobacco misuse; (c) highway safety and traffic regulations, including bicycle safety; and (d) fire and arson prevention and safety.",
+     "read": "2026-12-11",
+     "note": "LII mirror used: official NYCRR on govt.westlaw.com returned HTTP 403 and NYSED's p12 Part 100.10 link now redirects to the Home Instruction landing page (no regulation text). Re-read 2026-12-11."
+    },
+    {
+     "topic": "days_hours",
+     "rule": "Home instruction must provide the substantial equivalent of 180 days each school year.",
+     "value": "180 days",
+     "status": "required",
+     "source_title": "8 NYCRR § 100.10 Home instruction (text via Cornell LII)",
+     "source_url": "https://www.law.cornell.edu/regulations/new-york/8-NYCRR-100.10",
+     "quote": "The substantial equivalent of 180 days of instruction shall be provided each school year.",
+     "read": "2026-12-08",
+     "note": "LII mirror used: official NYCRR on govt.westlaw.com returned HTTP 403 and NYSED's p12 Part 100.10 link now redirects to the Home Instruction landing page (no regulation text). Read 2026-12-08."
+    },
+    {
+     "topic": "days_hours",
+     "rule": "Instruction must total 900 hours a year in grades 1 to 6 and 990 hours a year in grades 7 to 12.",
+     "value": "900 hours (gr 1-6); 990 hours (gr 7-12)",
+     "status": "required",
+     "source_title": "8 NYCRR § 100.10 Home instruction (text via Cornell LII)",
+     "source_url": "https://www.law.cornell.edu/regulations/new-york/8-NYCRR-100.10",
+     "quote": "The cumulative hours of instruction for grades 1 through 6 shall be 900 hours per year. The cumulative hours of instruction for grades 7 through 12 shall be 990 hours per year.",
+     "read": "2026-12-08",
+     "note": "LII mirror used: official NYCRR on govt.westlaw.com returned HTTP 403 and NYSED's p12 Part 100.10 link now redirects to the Home Instruction landing page (no regulation text). Read 2026-12-08."
+    },
+    {
+     "topic": "assessment",
+     "rule": "Parents must file an annual assessment, a norm-referenced achievement test or an allowed alternative evaluation, with the fourth quarterly report.",
+     "value": "annual; filed with 4th quarterly report",
+     "status": "required",
+     "source_title": "8 NYCRR § 100.10 Home instruction (text via Cornell LII)",
+     "source_url": "https://www.law.cornell.edu/regulations/new-york/8-NYCRR-100.10",
+     "quote": "At the time of filing the fourth quarterly report as specified in the IHIP, the parent shall also file an annual assessment in accordance with this subdivision.",
+     "read": "2026-12-08",
+     "note": "LII mirror used: official NYCRR on govt.westlaw.com returned HTTP 403 and NYSED's p12 Part 100.10 link now redirects to the Home Instruction landing page (no regulation text). Read 2026-12-08."
+    },
+    {
+     "topic": "assessment",
+     "rule": "A test score is adequate if the composite is above the 33rd percentile on national norms or shows one academic year of growth.",
+     "value": "composite >33rd percentile or 1 year growth",
+     "status": "required",
+     "source_title": "8 NYCRR § 100.10 Home instruction (text via Cornell LII)",
+     "source_url": "https://www.law.cornell.edu/regulations/new-york/8-NYCRR-100.10",
+     "quote": "A student's score shall be deemed adequate if: (a) the student has a composite score above the 33rd percentile on national norms; or",
+     "read": "2026-12-08",
+     "note": "LII mirror used: official NYCRR on govt.westlaw.com returned HTTP 403 and NYSED's p12 Part 100.10 link now redirects to the Home Instruction landing page (no regulation text). Read 2026-12-08. Clause (b), next line: \"the student's score reflects one academic year of growth as compared to a test administered during or subsequent to the prior school year.\""
+    },
+    {
+     "topic": "assessment",
+     "rule": "A written narrative evaluation may replace the test in grades 1 to 3, and in grades 4 to 8 no more often than every other school year.",
+     "value": "narrative: gr 1-3 any year; gr 4-8 every other year; none gr 9-12",
+     "status": "required",
+     "source_title": "8 NYCRR § 100.10 Home instruction (text via Cornell LII)",
+     "source_url": "https://www.law.cornell.edu/regulations/new-york/8-NYCRR-100.10",
+     "quote": "for grades four through eight, a written narrative prepared by a person specified in subparagraph (iii) of this paragraph. This alternative form of evaluation may be used no more often than every other school year for these grades;",
+     "read": "2026-12-08",
+     "note": "LII mirror used: official NYCRR on govt.westlaw.com returned HTTP 403 and NYSED's p12 Part 100.10 link now redirects to the Home Instruction landing page (no regulation text). Read 2026-12-08. Grades 9-12 have no narrative option in the text, so a test is used."
+    },
+    {
+     "topic": "records",
+     "rule": "Parents must keep attendance records for each student; no other records are legally required.",
+     "value": "attendance records",
+     "status": "required",
+     "source_title": "NYSED, Home Instruction Questions and Answers",
+     "source_url": "https://www.nysed.gov/nonpublic-schools/home-instruction-questions-and-answers",
+     "quote": "Parents are required to keep attendance records for each student, but there is no legal obligation for them to maintain any other records.",
+     "read": "2026-12-08",
+     "note": "Also 8 NYCRR 100.10(f)(4): records shown to the district on request. NYSED page notes it is under review for 2019 immunization law changes (not relevant here)."
+    },
+    {
+     "topic": "teacher",
+     "rule": "State law requires no specific credentials for the person providing home instruction.",
+     "value": "none",
+     "status": "none_in_law",
+     "source_title": "NYSED, Home Instruction Questions and Answers",
+     "source_url": "https://www.nysed.gov/nonpublic-schools/home-instruction-questions-and-answers",
+     "quote": "State law does not require any specific credentials for the person(s) providing home instruction.",
+     "read": "2026-12-08",
+     "note": ""
+    }
+   ]
+  }
+ ]
+}

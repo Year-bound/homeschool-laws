@@ -1,0 +1,167 @@
+{
+ "license": "CC BY 4.0",
+ "source": "Yearbound (https://yearbound.org/homeschool-laws-dataset)",
+ "updated": "2026-12-29",
+ "disclaimer": "Compiled from official sources. Not legal advice; check the linked source before you act.",
+ "state": "MI",
+ "name": "Michigan",
+ "options": [
+  {
+   "id": "home-school",
+   "name": "Home school, exemption (f)",
+   "legal_basis": "MCL 380.1561(3)(f)",
+   "rules": [
+    {
+     "topic": "notice",
+     "rule": "A family under exemption (f) does not report to the Michigan Department of Education.",
+     "value": "none to the state",
+     "status": "none_in_law",
+     "source_title": "MDE, Exemption (f) Home School",
+     "source_url": "https://www.michigan.gov/mde/services/flexible-learning/options/nonpub-home/home-school-information/exemption-f-home-school",
+     "quote": "The home school family does not report as a nonpublic school to the Michigan Department of Education.",
+     "read": "2026-12-08",
+     "note": "Leaving a public school: no notice is required by law, but MDE's memo \"Homeschool Information for 2020-2021\" (Oct 8, 2020) says the Department \"strongly recommends\" that parents notify the local district of their intent to homeschool and follow the district's disenrollment procedures. Check with your district."
+    },
+    {
+     "topic": "subjects",
+     "rule": "An organized educational program in reading, spelling, mathematics, science, history, civics, literature, writing and English grammar.",
+     "value": "9 subject areas",
+     "status": "required",
+     "source_title": "MDE, Exemption (f) Home School",
+     "source_url": "https://www.michigan.gov/mde/services/flexible-learning/options/nonpub-home/home-school-information/exemption-f-home-school",
+     "quote": "in an organized educational program in the subject areas of reading, spelling, mathematics, science, history, civics, literature, writing, and English grammar.",
+     "read": "2026-12-08",
+     "note": ""
+    },
+    {
+     "topic": "days_hours",
+     "rule": "No official statement found",
+     "value": "",
+     "status": "not_found",
+     "source_title": "",
+     "source_url": "",
+     "quote": "",
+     "read": "",
+     "note": "Searched the state's law and official pages; no statement either way."
+    },
+    {
+     "topic": "assessment",
+     "rule": "There are no required tests for a home-schooled student.",
+     "value": "none",
+     "status": "none_in_law",
+     "source_title": "Michigan Department of Education: Home schooling in Michigan (August 2017)",
+     "source_url": "https://www.michigan.gov/-/media/Project/Websites/mde/2017/08/01/home_schools.pdf",
+     "quote": "There are no required tests for a home-schooled student.",
+     "read": "2026-12-29",
+     "note": ""
+    },
+    {
+     "topic": "records",
+     "rule": "No law requires home schools to keep student records.",
+     "value": "none",
+     "status": "none_in_law",
+     "source_title": "Michigan Department of Education: Nonpublic and home school manual for 2026 to 2027",
+     "source_url": "https://www.michigan.gov/mde/-/media/Project/Websites/mde/Flexible-Learning-Options/homeschool/2026--2027-Nonpublic--Home-School-Information-Manual-v1.pdf",
+     "quote": "There is no law that requires nonpublic schools or home schools to maintain student records.",
+     "read": "2026-12-29",
+     "note": ""
+    },
+    {
+     "topic": "teacher",
+     "rule": "No minimum teacher qualifications, except the teacher must be the child's parent or legal guardian.",
+     "value": "parent or guardian",
+     "status": "none_in_law",
+     "source_title": "MDE, Exemption (f) Home School",
+     "source_url": "https://www.michigan.gov/mde/services/flexible-learning/options/nonpub-home/home-school-information/exemption-f-home-school",
+     "quote": "There are no minimum qualifications for teachers except that they must be the parents or legal guardians of the children.",
+     "read": "2026-12-08",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "nonpublic-school",
+   "name": "Home school as a nonpublic school, exemption (a) (rarely used)",
+   "legal_basis": "MCL 380.1561(3)(a)",
+   "rules": [
+    {
+     "topic": "notice",
+     "rule": "A family using the nonpublic school exemption reports to the Michigan Department of Education each year.",
+     "value": "yearly report to the state by Oct 31",
+     "status": "required",
+     "source_title": "Michigan Department of Education: Nonpublic and home school manual for 2026 to 2027",
+     "source_url": "https://www.michigan.gov/mde/-/media/Project/Websites/mde/Flexible-Learning-Options/homeschool/2026--2027-Nonpublic--Home-School-Information-Manual-v1.pdf",
+     "quote": "If a home school family chooses to operate under exemption (a), it reports to the Michigan Department of Education (MDE).",
+     "read": "2026-12-29",
+     "note": ""
+    },
+    {
+     "topic": "notice",
+     "rule": "The report is due October 31 each year.",
+     "value": "due Oct 31 each year",
+     "status": "required",
+     "source_title": "Michigan Department of Education: Nonpublic and home school manual for 2026 to 2027",
+     "source_url": "https://www.michigan.gov/mde/-/media/Project/Websites/mde/Flexible-Learning-Options/homeschool/2026--2027-Nonpublic--Home-School-Information-Manual-v1.pdf",
+     "quote": "October 15, at the start of the school year, with an October 31, due date annually.",
+     "read": "2026-12-29",
+     "note": ""
+    },
+    {
+     "topic": "subjects",
+     "rule": "The curriculum includes mathematics, reading, English, science, social studies, the constitutions and civil government.",
+     "value": "math, reading, English, science, social studies, constitutions, government",
+     "status": "required",
+     "source_title": "Michigan Department of Education: Nonpublic and home school manual for 2026 to 2027",
+     "source_url": "https://www.michigan.gov/mde/-/media/Project/Websites/mde/Flexible-Learning-Options/homeschool/2026--2027-Nonpublic--Home-School-Information-Manual-v1.pdf",
+     "quote": "This curricula includes mathematics, reading, English, science, social studies in all grades, and the Constitution of the United States, the Constitution of Michigan, and the history and present form of civil government of the United States, the State of Michigan",
+     "read": "2026-12-29",
+     "note": ""
+    },
+    {
+     "topic": "days_hours",
+     "rule": "A nonpublic school does not have to be in session for the 180 days public schools run.",
+     "value": "no 180-day rule",
+     "status": "none_in_law",
+     "source_title": "Michigan Department of Education: Nonpublic and home school manual for 2026 to 2027",
+     "source_url": "https://www.michigan.gov/mde/-/media/Project/Websites/mde/Flexible-Learning-Options/homeschool/2026--2027-Nonpublic--Home-School-Information-Manual-v1.pdf",
+     "quote": "ruled that the Nonpublic School Act did not require a nonpublic school to be in session for 180 days required for public schools.",
+     "read": "2026-12-29",
+     "note": ""
+    },
+    {
+     "topic": "assessment",
+     "rule": "There are no required tests for a home-schooled student.",
+     "value": "none",
+     "status": "none_in_law",
+     "source_title": "Michigan Department of Education: Home schooling in Michigan (August 2017)",
+     "source_url": "https://www.michigan.gov/-/media/Project/Websites/mde/2017/08/01/home_schools.pdf",
+     "quote": "There are no required tests for a home-schooled student.",
+     "read": "2026-12-29",
+     "note": ""
+    },
+    {
+     "topic": "records",
+     "rule": "No law requires nonpublic schools to keep student records.",
+     "value": "none",
+     "status": "none_in_law",
+     "source_title": "Michigan Department of Education: Nonpublic and home school manual for 2026 to 2027",
+     "source_url": "https://www.michigan.gov/mde/-/media/Project/Websites/mde/Flexible-Learning-Options/homeschool/2026--2027-Nonpublic--Home-School-Information-Manual-v1.pdf",
+     "quote": "There is no law that requires nonpublic schools or home schools to maintain student records.",
+     "read": "2026-12-29",
+     "note": ""
+    },
+    {
+     "topic": "teacher",
+     "rule": "A parent reporting to the state needs at least a bachelor's degree, unless claiming a religious belief against teacher certification.",
+     "value": "bachelor's degree (religious exception)",
+     "status": "required",
+     "source_title": "Michigan Department of Education: Home schooling in Michigan (August 2017)",
+     "source_url": "https://www.michigan.gov/-/media/Project/Websites/mde/2017/08/01/home_schools.pdf",
+     "quote": "A parent or legal guardian reporting to MDE must have a minimum bachelor’s degree to be approved unless they claim a sincerely held religious belief against teacher certification (People v DeJonge).",
+     "read": "2026-12-29",
+     "note": ""
+    }
+   ]
+  }
+ ]
+}

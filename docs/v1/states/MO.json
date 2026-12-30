@@ -1,0 +1,156 @@
+{
+ "license": "CC BY 4.0",
+ "source": "Yearbound (https://yearbound.org/homeschool-laws-dataset)",
+ "updated": "2026-12-29",
+ "disclaimer": "Compiled from official sources. Not legal advice; check the linked source before you act.",
+ "state": "MO",
+ "name": "Missouri",
+ "options": [
+  {
+   "id": "home-school",
+   "name": "Home school",
+   "legal_basis": "RSMo §§ 167.012, 167.031",
+   "rules": [
+    {
+     "topic": "notice",
+     "rule": "No registration with the state is required for home schooling.",
+     "value": "none",
+     "status": "none_in_law",
+     "source_title": "Missouri DESE: Frequently Asked Questions and Educational Topics",
+     "source_url": "https://dese.mo.gov/communications/frequently-asked-questions-and-educational-topics",
+     "quote": "The Department of Elementary and Secondary Education does not regulate or monitor home schooling. There is no registration required with the state.",
+     "read": "2026-12-08",
+     "note": "RSMo § 167.042 (eff. Aug 28, 2025) lets a parent give written notice to \"such school\" (the child's public school) of intent to pursue other educational options and ask that the child be removed from the district's rolls; the school must remove the child promptly. It is not stated as a requirement, and the law doesn't say how to deliver the notice. Check with your district."
+    },
+    {
+     "topic": "subjects",
+     "rule": "At least 600 of the required hours must be in reading, language arts, mathematics, social studies, science, or related academic courses.",
+     "value": "reading, language arts, math, social studies, science (600 hours)",
+     "status": "required",
+     "source_title": "RSMo § 167.012 Home school defined (eff. Aug 28, 2025)",
+     "source_url": "https://revisor.mo.gov/main/OneSection.aspx?section=167.012",
+     "quote": "at least six hundred hours of which shall be in reading, language arts, mathematics, social studies, science, or academic courses that are related to such subject areas and consonant with the child's age and ability.",
+     "read": "2026-12-08",
+     "note": "Does not apply to pupils 16 or older (subsec. 3)."
+    },
+    {
+     "topic": "days_hours",
+     "rule": "The parent offers at least 1,000 hours of instruction, at least 600 in core subjects.",
+     "value": "1,000 hours (600 core)",
+     "status": "required",
+     "source_title": "RSMo § 167.012 Home school defined (eff. Aug 28, 2025)",
+     "source_url": "https://revisor.mo.gov/main/OneSection.aspx?section=167.012",
+     "quote": "Offer at least one thousand hours of instruction, at least six hundred hours of which shall be in reading, language arts, mathematics, social studies, science, or academic courses that are related to such subject areas",
+     "read": "2026-12-08",
+     "note": "Does not apply to pupils 16 or older (subsec. 3). At least 400 of the 600 core hours at the regular school location. School year runs July 1 to June 30 (§ 167.031.3)."
+    },
+    {
+     "topic": "assessment",
+     "rule": "No official statement found",
+     "value": "",
+     "status": "not_found",
+     "source_title": "",
+     "source_url": "",
+     "quote": "",
+     "read": "",
+     "note": "Searched the state's law and official pages; no statement either way."
+    },
+    {
+     "topic": "records",
+     "rule": "The parent keeps a plan book, diary, or other written record of subjects taught and activities, a portfolio of work samples, and a record of evaluations, or equivalent evidence.",
+     "value": "plan book, portfolio, evaluation record",
+     "status": "required",
+     "source_title": "RSMo § 167.012 Home school defined (eff. Aug 28, 2025)",
+     "source_url": "https://revisor.mo.gov/main/OneSection.aspx?section=167.012",
+     "quote": "A plan book, diary, or other written record indicating subjects taught and activities engaged in; b. A portfolio of samples of the child's academic work; and c. A record of evaluations of the child's academic progress;",
+     "read": "2026-12-08",
+     "note": "Does not apply to pupils 16 or older (subsec. 3)."
+    },
+    {
+     "topic": "teacher",
+     "rule": "No official statement found",
+     "value": "",
+     "status": "not_found",
+     "source_title": "",
+     "source_url": "",
+     "quote": "",
+     "read": "",
+     "note": "Searched the state's law and official pages; no statement either way."
+    }
+   ]
+  },
+  {
+   "id": "fpe-school",
+   "name": "Family Paced Education (FPE) school",
+   "legal_basis": "RSMo §§ 167.013, 167.031",
+   "rules": [
+    {
+     "topic": "notice",
+     "rule": "No official statement found",
+     "value": "",
+     "status": "not_found",
+     "source_title": "",
+     "source_url": "",
+     "quote": "",
+     "read": "",
+     "note": "Searched the state's law and official pages; no statement either way."
+    },
+    {
+     "topic": "subjects",
+     "rule": "At least 600 of the required hours must be in reading, language arts, mathematics, social studies, science, or related academic courses.",
+     "value": "reading, language arts, math, social studies, science (600 hours)",
+     "status": "required",
+     "source_title": "RSMo § 167.013 FPE school defined (eff. Aug 28, 2025)",
+     "source_url": "https://revisor.mo.gov/main/OneSection.aspx?section=167.013",
+     "quote": "at least six hundred hours of which shall be in reading, language arts, mathematics, social studies, science, or academic courses that are related to such subject areas and consonant with the child's age and ability.",
+     "read": "2026-12-08",
+     "note": "Does not apply to pupils 16 or older (subsec. 3)."
+    },
+    {
+     "topic": "days_hours",
+     "rule": "The parent offers at least 1,000 hours of instruction, at least 600 in core subjects.",
+     "value": "1,000 hours (600 core)",
+     "status": "required",
+     "source_title": "RSMo § 167.013 FPE school defined (eff. Aug 28, 2025)",
+     "source_url": "https://revisor.mo.gov/main/OneSection.aspx?section=167.013",
+     "quote": "Offer at least one thousand hours of instruction, at least six hundred hours of which shall be in reading, language arts, mathematics, social studies, science, or academic courses that are related to such subject areas",
+     "read": "2026-12-08",
+     "note": "Does not apply to pupils 16 or older (subsec. 3). At least 400 of the 600 core hours at the regular school location. School year runs July 1 to June 30 (§ 167.031.3)."
+    },
+    {
+     "topic": "assessment",
+     "rule": "No official statement found",
+     "value": "",
+     "status": "not_found",
+     "source_title": "",
+     "source_url": "",
+     "quote": "",
+     "read": "",
+     "note": "Searched the state's law and official pages; no statement either way."
+    },
+    {
+     "topic": "records",
+     "rule": "The parent keeps a plan book, diary, or other written record of subjects taught and activities, a portfolio of work samples, and a record of evaluations, or equivalent evidence.",
+     "value": "plan book, portfolio, evaluation record",
+     "status": "required",
+     "source_title": "RSMo § 167.013 FPE school defined (eff. Aug 28, 2025)",
+     "source_url": "https://revisor.mo.gov/main/OneSection.aspx?section=167.013",
+     "quote": "A plan book, diary, or other written record indicating subjects taught and activities engaged in; b. A portfolio of samples of the child's academic work; and c. A record of evaluations of the child's academic progress;",
+     "read": "2026-12-08",
+     "note": "Does not apply to pupils 16 or older (subsec. 3)."
+    },
+    {
+     "topic": "teacher",
+     "rule": "No official statement found",
+     "value": "",
+     "status": "not_found",
+     "source_title": "",
+     "source_url": "",
+     "quote": "",
+     "read": "",
+     "note": "Searched the state's law and official pages; no statement either way."
+    }
+   ]
+  }
+ ]
+}

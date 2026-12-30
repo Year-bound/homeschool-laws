@@ -1,0 +1,229 @@
+{
+ "license": "CC BY 4.0",
+ "source": "Yearbound (https://yearbound.org/homeschool-laws-dataset)",
+ "updated": "2026-12-29",
+ "disclaimer": "Compiled from official sources. Not legal advice; check the linked source before you act.",
+ "state": "AL",
+ "name": "Alabama",
+ "options": [
+  {
+   "id": "church-school",
+   "name": "Church school (umbrella school)",
+   "legal_basis": "Ala. Code §§ 16-28-1, 16-28-3",
+   "rules": [
+    {
+     "topic": "notice",
+     "rule": "A child in a church school is exempt from public school attendance if the child follows the enrollment and reporting procedures in § 16-28-7.",
+     "value": "enrollment and reporting under § 16-28-7",
+     "status": "required",
+     "source_title": "Code of Alabama § 16-28-3",
+     "source_url": "https://alaleg.gov/code-of-alabama?section=16-28-3",
+     "quote": "every child attending a church school as defined in Section 16-28-1 is exempt from the requirements of this section, provided the child complies with enrollment and reporting procedures specified in Section 16-28-7.",
+     "read": "2026-12-08",
+     "note": "§ 16-28-7 could not be re-read on 2026-12-11 (alaleg.gov loads the text by script), so how often the church school enrollment form is filed and which office takes it are unconfirmed from an official source. In practice a school system's attendance or student services office often handles it (seen only in district form search results, unconfirmed). Check with your school system's central office."
+    },
+    {
+     "topic": "subjects",
+     "rule": "No official statement found",
+     "value": "",
+     "status": "not_found",
+     "source_title": "",
+     "source_url": "",
+     "quote": "",
+     "read": "",
+     "note": "Searched the state's law and official pages; no statement either way."
+    },
+    {
+     "topic": "days_hours",
+     "rule": "No official statement found",
+     "value": "",
+     "status": "not_found",
+     "source_title": "",
+     "source_url": "",
+     "quote": "",
+     "read": "",
+     "note": "Searched the state's law and official pages; no statement either way."
+    },
+    {
+     "topic": "assessment",
+     "rule": "No official statement found",
+     "value": "",
+     "status": "not_found",
+     "source_title": "",
+     "source_url": "",
+     "quote": "",
+     "read": "",
+     "note": "Searched the state's law and official pages; no statement either way."
+    },
+    {
+     "topic": "records",
+     "rule": "The church school keeps an attendance register for every pupil.",
+     "value": "attendance register",
+     "status": "required",
+     "source_title": "Alabama law: Attendance register (§ 16-28-8)",
+     "source_url": "https://alaleg.gov/code-of-alabama?section=16-28-8",
+     "quote": "The principal teacher of each public school, private school, church school and each private tutor shall keep an attendance register",
+     "read": "2026-12-29",
+     "note": ""
+    },
+    {
+     "topic": "teacher",
+     "rule": "No official statement found",
+     "value": "",
+     "status": "not_found",
+     "source_title": "",
+     "source_url": "",
+     "quote": "",
+     "read": "",
+     "note": "Searched the state's law and official pages; no statement either way."
+    }
+   ]
+  },
+  {
+   "id": "private-tutor",
+   "name": "Certified private tutor",
+   "legal_basis": "Ala. Code § 16-28-5",
+   "rules": [
+    {
+     "topic": "notice",
+     "rule": "Before starting, the tutor files a statement with the county or city superintendent listing the children, subjects and proposed period of instruction.",
+     "value": "statement before instruction starts",
+     "status": "required",
+     "source_title": "Code of Alabama § 16-28-5",
+     "source_url": "https://alaleg.gov/code-of-alabama?section=16-28-5",
+     "quote": "Such private tutor shall, prior to beginning the instruction of any child, file with the county superintendent of education",
+     "read": "2026-12-08",
+     "note": ""
+    },
+    {
+     "topic": "subjects",
+     "rule": "The tutor teaches the branches of study required in Alabama public schools, in English.",
+     "value": "public-school branches of study, in English",
+     "status": "required",
+     "source_title": "Code of Alabama § 16-28-5",
+     "source_url": "https://alaleg.gov/code-of-alabama?section=16-28-5",
+     "quote": "offers instruction in the several branches of study required to be taught in the public schools of this state",
+     "read": "2026-12-08",
+     "note": ""
+    },
+    {
+     "topic": "days_hours",
+     "rule": "At least 3 hours a day for 140 days each calendar year, between 8:00 a.m. and 4:00 p.m.",
+     "value": "3 h/day, 140 days",
+     "status": "required",
+     "source_title": "Code of Alabama § 16-28-5",
+     "source_url": "https://alaleg.gov/code-of-alabama?section=16-28-5",
+     "quote": "for at least three hours a day for 140 days each calendar year, between the hours of 8:00 A.M. and 4:00 P.M.",
+     "read": "2026-12-08",
+     "note": ""
+    },
+    {
+     "topic": "assessment",
+     "rule": "No official statement found",
+     "value": "",
+     "status": "not_found",
+     "source_title": "",
+     "source_url": "",
+     "quote": "",
+     "read": "",
+     "note": "Searched the state's law and official pages; no statement either way."
+    },
+    {
+     "topic": "records",
+     "rule": "The tutor keeps a register of work showing daily the hours of instruction and each child's presence or absence.",
+     "value": "register of work, daily",
+     "status": "required",
+     "source_title": "Alabama law: Private tutors (§ 16-28-5)",
+     "source_url": "https://alaleg.gov/code-of-alabama?section=16-28-5",
+     "quote": "Such tutor shall keep a register of work, showing daily the hours used for instruction and the presence or absence of any child being instructed",
+     "read": "2026-12-29",
+     "note": ""
+    },
+    {
+     "topic": "teacher",
+     "rule": "A private tutor holds a certificate issued by the State Superintendent of Education.",
+     "value": "state teaching certificate",
+     "status": "required",
+     "source_title": "Code of Alabama § 16-28-5",
+     "source_url": "https://alaleg.gov/code-of-alabama?section=16-28-5",
+     "quote": "instruction by a person who holds a certificate issued by the State Superintendent of Education",
+     "read": "2026-12-08",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "private-school",
+   "name": "Private school",
+   "legal_basis": "Code of Ala. §§ 16-1-11.1, 16-28-7, 16-28-8",
+   "rules": [
+    {
+     "topic": "notice",
+     "rule": "A private school registers with the Department of Education each year by October 10 and reports its enrollment and absences to the local superintendent.",
+     "value": "yearly registration by Oct 10; enrollment and weekly reports",
+     "status": "required",
+     "source_title": "Alabama law: Yearly private school registration (§ 16-1-11)",
+     "source_url": "https://alaleg.gov/code-of-alabama?section=16-1-11",
+     "quote": "shall register annually on or before October 10 with the Department of Education",
+     "read": "2026-12-29",
+     "note": ""
+    },
+    {
+     "topic": "subjects",
+     "rule": "Every private school (not a church school) runs a system of physical education.",
+     "value": "physical education",
+     "status": "required",
+     "source_title": "Alabama law: Physical education (§ 16-40-1)",
+     "source_url": "https://alaleg.gov/code-of-alabama?section=16-40-1",
+     "quote": "Every public school and private school, except church schools as defined in Section 16-28-1, shall carry out a system of physical education",
+     "read": "2026-12-29",
+     "note": ""
+    },
+    {
+     "topic": "days_hours",
+     "rule": "No official statement found",
+     "value": "",
+     "status": "not_found",
+     "source_title": "",
+     "source_url": "",
+     "quote": "",
+     "read": "",
+     "note": "Searched the state's law and official pages; no statement either way."
+    },
+    {
+     "topic": "assessment",
+     "rule": "No official statement found",
+     "value": "",
+     "status": "not_found",
+     "source_title": "",
+     "source_url": "",
+     "quote": "",
+     "read": "",
+     "note": "Searched the state's law and official pages; no statement either way."
+    },
+    {
+     "topic": "records",
+     "rule": "The private school keeps an attendance register for every pupil.",
+     "value": "attendance register",
+     "status": "required",
+     "source_title": "Alabama law: Attendance register (§ 16-28-8)",
+     "source_url": "https://alaleg.gov/code-of-alabama?section=16-28-8",
+     "quote": "The principal teacher of each public school, private school, church school and each private tutor shall keep an attendance register",
+     "read": "2026-12-29",
+     "note": ""
+    },
+    {
+     "topic": "teacher",
+     "rule": "No official statement found",
+     "value": "",
+     "status": "not_found",
+     "source_title": "",
+     "source_url": "",
+     "quote": "",
+     "read": "",
+     "note": "Searched the state's law and official pages; no statement either way."
+    }
+   ]
+  }
+ ]
+}

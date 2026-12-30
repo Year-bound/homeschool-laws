@@ -1,0 +1,83 @@
+{
+ "license": "CC BY 4.0",
+ "source": "Yearbound (https://yearbound.org/homeschool-laws-dataset)",
+ "updated": "2026-12-29",
+ "disclaimer": "Compiled from official sources. Not legal advice; check the linked source before you act.",
+ "state": "NE",
+ "name": "Nebraska",
+ "options": [
+  {
+   "id": "exempt-school",
+   "name": "Exempt school",
+   "legal_basis": "Neb. Rev. Stat. § 79-1601; 92 NAC 13 (Rule 13)",
+   "rules": [
+    {
+     "topic": "notice",
+     "rule": "The exempt school filing is due to the Nebraska Department of Education by July 15 of each year the school operates.",
+     "value": "by Jul 15 yearly, to NDE",
+     "status": "required",
+     "source_title": "NDE Exempt (Home) School FAQs, 2026/27 (current as of June 3, 2026)",
+     "source_url": "https://www.education.ne.gov/wp-content/uploads/2026/06/2627ESP_FAQs.pdf",
+     "quote": "The deadline is July 15 of each year the school will be in operation, whether using the online system or mailing or dropping off paper documents to NDE.",
+     "read": "2026-12-08",
+     "note": "Filing includes the Statement of Election and Assurances. Later filings are allowed for move-ins and withdrawals from an approved school after July 15 (Rule 13 § 003.02A, per FAQ). NDE FAQ (June 3, 2026) says Rule 13 is under revision; NDE program page lists a new Rule 13 effective 06/28/2026, not read (403). Signature (NDE 2026/27 instructions): on paper, sign the form by hand (NDE says not to use fill-and-sign apps); online, upload the signed Statement of Election and Assurances or confirm the signature by email (https://www.education.ne.gov/wp-content/uploads/2026/06/2627ESP_OL_Instructions.pdf). Birth certificate: a certified copy the first time you file, and again if it has been more than five school years since you last filed, since NDE no longer has it (https://www.education.ne.gov/wp-content/uploads/2026/06/2627ESP_InstructionsAndForms.pdf). Since July 18, 2026, NDE quotes § 28-711.01 (https://www.education.ne.gov/fos/exempt-schools/, updated Dec 10, 2026): during an active child abuse or neglect investigation of the parent, the student can't be disenrolled \"for fourteen days after receipt of the notice or until further notice from the department, whichever occurs first.\" and \"Any new election filed under section 79-1601 for such student to attend an exempt school shall be invalid during such time period.\""
+    },
+    {
+     "topic": "subjects",
+     "rule": "The program of instruction must lead to the basic skills in language arts, mathematics, science, social studies and health.",
+     "value": "language arts, math, science, social studies, health",
+     "status": "required",
+     "source_title": "NDE Exempt (Home) School FAQs, 2026/27 (current as of June 3, 2026)",
+     "source_url": "https://www.education.ne.gov/wp-content/uploads/2026/06/2627ESP_FAQs.pdf",
+     "quote": "Your program of instruction must lead to (but is not limited to) the basic skills in language arts, mathematics, science, social studies and health.",
+     "read": "2026-12-08",
+     "note": "Curriculum is no longer reported to NDE (LB 1027, 2024)."
+    },
+    {
+     "topic": "days_hours",
+     "rule": "The exempt school provides 1,032 hours of instruction for elementary grades or 1,080 hours for secondary grades each school year; no other calendar rules.",
+     "value": "1,032 hours (K-8) / 1,080 hours (9-12)",
+     "status": "required",
+     "source_title": "NDE Exempt (Home) School FAQs, 2026/27 (current as of June 3, 2026)",
+     "source_url": "https://www.education.ne.gov/wp-content/uploads/2026/06/2627ESP_FAQs.pdf",
+     "quote": "There are no legal or regulatory requirements other than that you must provide 1,032 hours of instruction (elementary grades) or 1,080 hours of instruction (secondary grades) for the school year.",
+     "read": "2026-12-08",
+     "note": ""
+    },
+    {
+     "topic": "assessment",
+     "rule": "Standardized testing is not required of exempt school students.",
+     "value": "none",
+     "status": "none_in_law",
+     "source_title": "NDE Exempt (Home) School FAQs, 2026/27 (current as of June 3, 2026)",
+     "source_url": "https://www.education.ne.gov/wp-content/uploads/2026/06/2627ESP_FAQs.pdf",
+     "quote": "Such testing is not required of exempt school students.",
+     "read": "2026-12-08",
+     "note": ""
+    },
+    {
+     "topic": "records",
+     "rule": "No official statement found",
+     "value": "",
+     "status": "not_found",
+     "source_title": "",
+     "source_url": "",
+     "quote": "",
+     "read": "",
+     "note": "Searched the state's law and official pages; no statement either way."
+    },
+    {
+     "topic": "teacher",
+     "rule": "Instructional monitors need no formal educational qualifications; the parent affirms on the Statement of Election and Assurances that they are qualified to monitor instruction in the basic skills. People convicted of a felony under §§ 28-319 to 28-322.05, 28-316.01, 28-323, 28-703, or 28-707 may not monitor or provide instruction (§ 79-1601(5)(b)).",
+     "value": "none formal; bar for listed felony convictions",
+     "status": "required",
+     "source_title": "NDE Exempt (Home) School FAQs, 2026/27 (current as of June 3, 2026)",
+     "source_url": "https://www.education.ne.gov/wp-content/uploads/2026/06/2627ESP_FAQs.pdf",
+     "quote": "There are no formal educational qualifications.",
+     "read": "2026-12-08",
+     "note": "From July 18, 2026, NDE quotes § 79-1601(5)(b) (https://www.education.ne.gov/fos/exempt-schools/, updated Dec 10, 2026, read 2026-12-11): \"Individuals monitoring or providing instruction at a school which elects not to meet state accreditation or approval requirements shall not have been convicted of any felony offense under sections 28-319 to 28-322.05 or section 28-316.01, 28-323, 28-703, or 28-707.\" FAQ quote not re-read on 2026-12-11."
+    }
+   ]
+  }
+ ]
+}

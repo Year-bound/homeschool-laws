@@ -1,0 +1,167 @@
+{
+ "license": "CC BY 4.0",
+ "source": "Yearbound (https://yearbound.org/homeschool-laws-dataset)",
+ "updated": "2026-12-29",
+ "disclaimer": "Compiled from official sources. Not legal advice; check the linked source before you act.",
+ "state": "MN",
+ "name": "Minnesota",
+ "options": [
+  {
+   "id": "home-school",
+   "name": "Home school (nonpublic school not accredited)",
+   "legal_basis": "Minn. Stat. §§ 120A.22, 120A.24",
+   "rules": [
+    {
+     "topic": "notice",
+     "rule": "The person providing instruction submits the initial report, including evidence of instructor qualification, by October 1 of the first school year the child receives instruction after turning 7.",
+     "value": "by Oct 1 of first year after age 7",
+     "status": "required",
+     "source_title": "Minn. Stat. § 120A.24 Reporting (2026)",
+     "source_url": "https://www.revisor.mn.gov/statutes/cite/120A.24",
+     "quote": "evidence of compliance with one of the requirements specified in section 120A.22, subdivision 10 : (1) by October 1 of the first school year the child receives instruction after reaching the age of seven;",
+     "read": "2026-12-08",
+     "note": "Report goes to the resident district superintendent and lists the child's name, birth date, address, planned tests, and each instructor's name. Also due within 15 days of withdrawing from public school after age 7, within 15 days of moving out of a district, and by Oct 1 after a new resident district is established. Another law adds a duty: the parent gives the district superintendent the child's immunization statements (or exemption statements) \"by October 1 of the first year of their homeschooling in Minnesota and the grade 7 year\" (Minn. Stat. § 121A.15, subd. 8, read 2026-12-11). Law says the report goes to the superintendent; in practice the district's enrollment or homeschool office handles it, and some districts take it through an online form (seen only in district form search results, unconfirmed). Check with your district."
+    },
+    {
+     "topic": "notice",
+     "rule": "Each school year, a letter of intent to continue, with any changes to the reported information, is due by October 1.",
+     "value": "by Oct 1 yearly",
+     "status": "required",
+     "source_title": "Minn. Stat. § 120A.24 Reporting (2026)",
+     "source_url": "https://www.revisor.mn.gov/statutes/cite/120A.24",
+     "quote": "must submit, by October 1 of each school year, a letter of intent to continue to provide instruction under this section for all students under the person's or school's supervision",
+     "read": "2026-12-08",
+     "note": ""
+    },
+    {
+     "topic": "subjects",
+     "rule": "Instruction must cover reading and writing, literature, fine arts, mathematics, science, social studies (history, geography, economics, government, citizenship), and health and physical education.",
+     "value": "communication skills, literature, fine arts, math, science, social studies, health, PE",
+     "status": "required",
+     "source_title": "Minn. Stat. § 120A.22 Compulsory instruction (2026)",
+     "source_url": "https://www.revisor.mn.gov/statutes/cite/120A.22",
+     "quote": "Instruction must be provided in at least the following subject areas: (1) basic communication skills including reading and writing, literature, and fine arts; (2) mathematics and science;",
+     "read": "2026-12-08",
+     "note": "Also (3) social studies including history, geography, economics, government, and citizenship; (4) health and physical education. Instruction must be in English."
+    },
+    {
+     "topic": "days_hours",
+     "rule": "No official statement found",
+     "value": "",
+     "status": "not_found",
+     "source_title": "",
+     "source_url": "",
+     "quote": "",
+     "read": "",
+     "note": "Searched the state's law and official pages; no statement either way."
+    },
+    {
+     "topic": "assessment",
+     "rule": "Each year the child (ages 7 through 16, and some 16-17-year-olds) takes a nationally norm-referenced standardized achievement test agreed on with the superintendent.",
+     "value": "annual norm-referenced test",
+     "status": "required",
+     "source_title": "Minn. Stat. § 120A.22 Compulsory instruction (2026)",
+     "source_url": "https://www.revisor.mn.gov/statutes/cite/120A.22",
+     "quote": "must be assessed using a nationally norm-referenced standardized achievement examination. The superintendent of the district in which the child receives instruction and the person in charge of the child's instruction must agree about the specific examination",
+     "read": "2026-12-08",
+     "note": "Results at or below the 30th percentile or one grade level below require additional evaluation. Accredited/recognized schools are exempt."
+    },
+    {
+     "topic": "records",
+     "rule": "The person providing instruction keeps documentation that required subjects are taught and tests given, including class schedules, instructional materials, and descriptions of assessment methods.",
+     "value": "schedules, materials, assessment methods, test proof",
+     "status": "required",
+     "source_title": "Minn. Stat. § 120A.24 Reporting (2026)",
+     "source_url": "https://www.revisor.mn.gov/statutes/cite/120A.24",
+     "quote": "This documentation must include class schedules, copies of materials used for instruction, and descriptions of methods used to assess student achievement.",
+     "read": "2026-12-08",
+     "note": ""
+    },
+    {
+     "topic": "teacher",
+     "rule": "The instructor must meet one of five options, including holding a bachelor's degree or being the parent of a child assessed under the annual testing rules.",
+     "value": "one of 5 options (incl. parent of tested child)",
+     "status": "required",
+     "source_title": "Minn. Stat. § 120A.22 Compulsory instruction (2026)",
+     "source_url": "https://www.revisor.mn.gov/statutes/cite/120A.22",
+     "quote": "A person who is providing instruction to a child must meet at least one of the following requirements:",
+     "read": "2026-12-08",
+     "note": "Options: MN teaching license; supervision by a licensed teacher; accredited/recognized school; bachelor's degree; or parent of a child assessed under subd. 11."
+    }
+   ]
+  },
+  {
+   "id": "accredited-home-school",
+   "name": "Accredited home school",
+   "legal_basis": "Minn. Stat. §§ 120A.22, subd. 11(d), 120A.24, subd. 3",
+   "rules": [
+    {
+     "topic": "notice",
+     "rule": "Homeschools accredited by a recognized agency still report each child's name, birth date and address by October 1 each year.",
+     "value": "by Oct 1 yearly",
+     "status": "required",
+     "source_title": "Minnesota Department of Education: Accrediting agencies the state recognizes (PDF)",
+     "source_url": "https://education.mn.gov/mdeprod/groups/educ/documents/basic/bwrl/mdg2/~edisp/mde086660.pdf",
+     "quote": "are still required by Minnesota state law to report by October 1 of each year the name, birth date and address of each child",
+     "read": "2026-12-29",
+     "note": ""
+    },
+    {
+     "topic": "subjects",
+     "rule": "Instruction is provided in at least the subject areas the law lists.",
+     "value": "reading, writing, literature, fine arts, math, science, social studies, health and PE",
+     "status": "required",
+     "source_title": "Minnesota law: Compulsory instruction (Minn. Stat. § 120A.22)",
+     "source_url": "https://www.revisor.mn.gov/statutes/cite/120A.22",
+     "quote": "(1) basic communication skills including reading and writing, literature, and fine arts; (2) mathematics and science; (3) social studies including history, geography, economics, government, and citizenship; and (4) health and physical education.",
+     "read": "2026-12-29",
+     "note": ""
+    },
+    {
+     "topic": "days_hours",
+     "rule": "No official statement found",
+     "value": "",
+     "status": "not_found",
+     "source_title": "",
+     "source_url": "",
+     "quote": "",
+     "read": "",
+     "note": "Searched the state's law and official pages; no statement either way."
+    },
+    {
+     "topic": "assessment",
+     "rule": "The yearly test does not apply to a child taught in a school accredited by a recognized agency.",
+     "value": "none while accredited",
+     "status": "none_in_law",
+     "source_title": "Minnesota law: Compulsory instruction (Minn. Stat. § 120A.22)",
+     "source_url": "https://www.revisor.mn.gov/statutes/cite/120A.22",
+     "quote": "A child receiving instruction from a nonpublic school, person, or institution that is accredited by an accrediting agency, recognized according to section 123B.445, or recognized by the commissioner, is exempt from the requirements of this subdivision.",
+     "read": "2026-12-29",
+     "note": ""
+    },
+    {
+     "topic": "records",
+     "rule": "A recognized accredited school or person is exempt from the documentation requirement.",
+     "value": "none while accredited",
+     "status": "none_in_law",
+     "source_title": "Minnesota law: Homeschool reporting and records (Minn. Stat. § 120A.24)",
+     "source_url": "https://www.revisor.mn.gov/statutes/cite/120A.24",
+     "quote": "A nonpublic school, person, or other institution that is accredited by an accrediting agency, recognized according to section 123B.445, or recognized by the commissioner, is exempt from the requirements in subdivision 2.",
+     "read": "2026-12-29",
+     "note": ""
+    },
+    {
+     "topic": "teacher",
+     "rule": "No official statement found",
+     "value": "",
+     "status": "not_found",
+     "source_title": "",
+     "source_url": "",
+     "quote": "",
+     "read": "",
+     "note": "Searched the state's law and official pages; no statement either way."
+    }
+   ]
+  }
+ ]
+}

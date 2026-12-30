@@ -1,0 +1,313 @@
+{
+ "license": "CC BY 4.0",
+ "source": "Yearbound (https://yearbound.org/homeschool-laws-dataset)",
+ "updated": "2026-12-29",
+ "disclaimer": "Compiled from official sources. Not legal advice; check the linked source before you act.",
+ "state": "IA",
+ "name": "Iowa",
+ "options": [
+  {
+   "id": "cpi-licensed",
+   "name": "Competent private instruction by a licensed practitioner (Option 1)",
+   "legal_basis": "Iowa Code §§ 299A.1(2)(a)(1), 299A.2, 299.4",
+   "rules": [
+    {
+     "topic": "notice",
+     "rule": "The parent files a report in duplicate on district forms with the school district by September 1, stating the child's name and age, the period of instruction, an outline of the course of study or texts that will be used, and the name and address of the instructor.",
+     "value": "by Sep 1 yearly",
+     "status": "required",
+     "source_title": "Iowa Code 2027 § 299.4 Reports as to private instruction",
+     "source_url": "https://www.legis.iowa.gov/docs/code/2027/299.html",
+     "quote": "shall furnish a report in duplicate on forms provided by the public school district, to the district by September 1 of the school year in which the child will be under competent private instruction.",
+     "read": "2026-12-27",
+     "note": "§ 299.4: \"The term “outline of course of study” shall include subjects covered, lesson plans, and time spent on the areas of study.\" First-time filers also give immunization evidence and, for elementary-age children, a blood lead test. Law: a district or accredited nonpublic school home school assistance program (HSAP) files its own report (§ 299.4(2)). In practice, the Department's Form A (https://educate.iowa.gov/media/3767/download, \"Complete and return to the district office.\") is also filed for families joining the HSAP, by September 15, and asks them for less. Form A asks for less than the statute lists: the course of study only from families who dual enroll, or if the HSAP requires it."
+    },
+    {
+     "topic": "subjects",
+     "rule": "No official statement found",
+     "value": "",
+     "status": "not_found",
+     "source_title": "",
+     "source_url": "",
+     "quote": "",
+     "read": "",
+     "note": "Searched the state's law and official pages; no statement either way."
+    },
+    {
+     "topic": "days_hours",
+     "rule": "Instruction is given on a daily basis for at least 148 days a school year, with at least 37 days each quarter.",
+     "value": "148 days (37 per quarter)",
+     "status": "required",
+     "source_title": "Iowa Code ch. 299A Private Instruction (2026)",
+     "source_url": "https://www.legis.iowa.gov/docs/code/299A.pdf",
+     "quote": "Private instruction provided on a daily basis for at least one hundred forty-eight days during a school year, to be met by attendance for at least thirty-seven days each school quarter",
+     "read": "2026-12-08",
+     "note": ""
+    },
+    {
+     "topic": "assessment",
+     "rule": "No annual achievement evaluation is required: Iowa Code §§ 299A.3 to 299A.7 do not apply to competent private instruction by a licensed practitioner, except that the September 1 report under § 299.4 still applies outside a home school assistance program.",
+     "value": "none",
+     "status": "none_in_law",
+     "source_title": "Iowa Code ch. 299A Private Instruction (2026)",
+     "source_url": "https://www.legis.iowa.gov/docs/code/299A.pdf",
+     "quote": "Sections 299A.3 through 299A.7 do not apply to competent private instruction provided by a licensed practitioner under this section.",
+     "read": "2026-12-08",
+     "note": ""
+    },
+    {
+     "topic": "records",
+     "rule": "No official statement found",
+     "value": "",
+     "status": "not_found",
+     "source_title": "",
+     "source_url": "",
+     "quote": "",
+     "read": "",
+     "note": "Searched the state's law and official pages; no statement either way."
+    },
+    {
+     "topic": "teacher",
+     "rule": "The practitioner holds a valid Iowa license or certificate from the Board of Educational Examiners.",
+     "value": "Iowa teaching license",
+     "status": "required",
+     "source_title": "Iowa Code ch. 299A Private Instruction (2026)",
+     "source_url": "https://www.legis.iowa.gov/docs/code/299A.pdf",
+     "quote": "the practitioner shall possess a valid license or certificate which has been issued by the state board of educational examiners",
+     "read": "2026-12-08",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "cpi-parent",
+   "name": "Competent private instruction by a parent (Option 2)",
+   "legal_basis": "Iowa Code § 299A.3",
+   "rules": [
+    {
+     "topic": "notice",
+     "rule": "The statute lists filing the district report as something a parent providing competent private instruction \"may\" do, so it is optional.",
+     "value": "optional",
+     "status": "none_in_law",
+     "source_title": "Iowa Code ch. 299A Private Instruction (2026)",
+     "source_url": "https://www.legis.iowa.gov/docs/code/299A.pdf",
+     "quote": "A parent, guardian, or legal custodian of a child of compulsory attendance age providing competent private instruction to the child may meet all of the following requirements:",
+     "read": "2026-12-08",
+     "note": "The listed items are the 299.4 report, an annual evaluation, and reporting results by Aug 1. Families who opt in or dual enroll follow those deadlines. The § 299.4 report states the child's name and age, the period of instruction, an outline of the course of study (subjects covered, lesson plans, and time spent on the areas of study), texts used, and the instructor's name and address. In practice it is filed on the Department's Form A (https://educate.iowa.gov/media/3767/download), which asks for the course of study only from families who dual enroll or if the home school assistance program requires it."
+    },
+    {
+     "topic": "subjects",
+     "rule": "The statute lists none. The Department's handbook says families who don't report are required to teach reading/language arts, mathematics, science and social studies, and encourages it for families who report.",
+     "value": "reading/language arts, math, science, social studies (Department handbook, if you don't report)",
+     "status": "required",
+     "source_title": "Iowa Department of Education: private instruction handbook (August 2026), page 8",
+     "source_url": "https://educate.iowa.gov/media/7743/download",
+     "quote": "However, you are required to provide instruction in reading/language arts, mathematics, science and social studies.",
+     "read": "2026-12-27",
+     "note": ""
+    },
+    {
+     "topic": "days_hours",
+     "rule": "At least 148 days of instruction each school year, with at least 37 days each quarter.",
+     "value": "148 days (37 per quarter)",
+     "status": "required",
+     "source_title": "Iowa Department of Education: Private Instruction Handbook (August 2026)",
+     "source_url": "https://educate.iowa.gov/media/7743/download",
+     "quote": "Homeschool students under CPI must be provided with instruction for a minimum of 148 days each school year.",
+     "read": "2026-12-29",
+     "note": ""
+    },
+    {
+     "topic": "assessment",
+     "rule": "The statute lists an annual evaluation, with results reported by August 1, as something the parent \"may\" do, so it is optional.",
+     "value": "optional",
+     "status": "none_in_law",
+     "source_title": "Iowa Code ch. 299A Private Instruction (2026)",
+     "source_url": "https://www.legis.iowa.gov/docs/code/299A.pdf",
+     "quote": "A parent, guardian, or legal custodian of a child of compulsory attendance age providing competent private instruction to the child may meet all of the following requirements:",
+     "read": "2026-12-11",
+     "note": "If used: evaluation by May 31 and results to the district and Department by Aug 1 (§§ 299A.3, 299A.4). Methods (§ 299A.4(1), (7)): \"a nationally recognized standardized achievement evaluation or other assessment tool developed or recognized by the department of education\" chosen from the Department's approved list, or instead a portfolio route reviewed by an Iowa-licensed practitioner the superintendent approves: \"A book of lesson plans, a diary, or other written record indicating the subjects taught and activities in which the child has been engaged\", plus a portfolio of the child's work \"including but not limited to\" a curriculum outline, homework copies and parent-produced evaluations, and any other completed assessments. A district or area education agency must give the evaluation at no cost if asked (§ 299A.4(6)). Source: https://www.legis.iowa.gov/docs/code/2026/299A.html (read 2026-12-11)."
+    },
+    {
+     "topic": "records",
+     "rule": "No official statement found",
+     "value": "",
+     "status": "not_found",
+     "source_title": "",
+     "source_url": "",
+     "quote": "",
+     "read": "",
+     "note": "Searched the state's law and official pages; no statement either way."
+    },
+    {
+     "topic": "teacher",
+     "rule": "Option 2 instruction is supervised by a parent without a current Iowa teaching license.",
+     "value": "none",
+     "status": "none_in_law",
+     "source_title": "Iowa Department of Education: Homeschooling (Private Instruction)",
+     "source_url": "https://educate.iowa.gov/pk-12/educational-choice/homeschooling",
+     "quote": "CPI supervised by a parent, guardian, or custodian (Option 2) without a current Iowa teaching license.",
+     "read": "2026-12-08",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "ipi",
+   "name": "Independent private instruction",
+   "legal_basis": "Iowa Code § 299A.1(2)(b)",
+   "rules": [
+    {
+     "topic": "notice",
+     "rule": "No filing is required; the instructor provides a report only upon written request from the district superintendent or the Department director.",
+     "value": "report only on written request",
+     "status": "none_in_law",
+     "source_title": "Iowa Department of Education: Homeschooling (Private Instruction)",
+     "source_url": "https://educate.iowa.gov/pk-12/educational-choice/homeschooling",
+     "quote": "Provides, upon written request from the superintendent of the school district in which the independent private instruction is provided, or from the director of the department of education, a report identifying the primary instructor",
+     "read": "2026-12-08",
+     "note": ""
+    },
+    {
+     "topic": "subjects",
+     "rule": "Instruction covers mathematics, reading and language arts, science, and social studies.",
+     "value": "math, reading/language arts, science, social studies",
+     "status": "required",
+     "source_title": "Iowa Department of Education: Homeschooling (Private Instruction)",
+     "source_url": "https://educate.iowa.gov/pk-12/educational-choice/homeschooling",
+     "quote": "Provides students in all grade levels with instruction in mathematics, reading and language arts, science, and social studies;",
+     "read": "2026-12-08",
+     "note": "2026 HF2754 removed the student-number and tuition limits; the 2026 Code PDF predates it."
+    },
+    {
+     "topic": "days_hours",
+     "rule": "No official statement found",
+     "value": "",
+     "status": "not_found",
+     "source_title": "",
+     "source_url": "",
+     "quote": "",
+     "read": "",
+     "note": "Searched the state's law and official pages; no statement either way."
+    },
+    {
+     "topic": "assessment",
+     "rule": "No official statement found",
+     "value": "",
+     "status": "not_found",
+     "source_title": "",
+     "source_url": "",
+     "quote": "",
+     "read": "",
+     "note": "Searched the state's law and official pages; no statement either way."
+    },
+    {
+     "topic": "records",
+     "rule": "No official statement found",
+     "value": "",
+     "status": "not_found",
+     "source_title": "",
+     "source_url": "",
+     "quote": "",
+     "read": "",
+     "note": "Searched the state's law and official pages; no statement either way."
+    },
+    {
+     "topic": "teacher",
+     "rule": "No official statement found",
+     "value": "",
+     "status": "not_found",
+     "source_title": "",
+     "source_url": "",
+     "quote": "",
+     "read": "",
+     "note": "Searched the state's law and official pages; no statement either way."
+    }
+   ]
+  },
+  {
+   "id": "cpi-parent-reporting",
+   "name": "Competent private instruction by a parent, with reporting",
+   "legal_basis": "Iowa Code §§ 299.4, 299A.3, 299A.4",
+   "rules": [
+    {
+     "topic": "notice",
+     "rule": "The parent files a report on the district's forms by September 1 of the school year.",
+     "value": "Form A by Sep 1 each year",
+     "status": "required",
+     "source_title": "Iowa law: School ages and the yearly report (Iowa Code chapter 299)",
+     "source_url": "https://www.legis.iowa.gov/docs/code/299.pdf",
+     "quote": "shall furnish a report in duplicate on forms provided by the public school district, to the district by September 1 of the school year in which the child will be under competent private instruction.",
+     "read": "2026-12-29",
+     "note": ""
+    },
+    {
+     "topic": "subjects",
+     "rule": "No official statement found",
+     "value": "",
+     "status": "not_found",
+     "source_title": "",
+     "source_url": "",
+     "quote": "",
+     "read": "",
+     "note": "Searched the state's law and official pages; no statement either way."
+    },
+    {
+     "topic": "days_hours",
+     "rule": "At least 148 days of instruction each school year, with at least 37 days each quarter.",
+     "value": "148 days (37 per quarter)",
+     "status": "required",
+     "source_title": "Iowa Department of Education: Private Instruction Handbook (August 2026)",
+     "source_url": "https://educate.iowa.gov/media/7743/download",
+     "quote": "Homeschool students under CPI must be provided with instruction for a minimum of 148 days each school year.",
+     "read": "2026-12-29",
+     "note": ""
+    },
+    {
+     "topic": "assessment",
+     "rule": "Each child of compulsory age is evaluated every year by May 31, and the result is reported to the district by August 1.",
+     "value": "yearly evaluation by May 31, results by Aug 1",
+     "status": "required",
+     "source_title": "Iowa law: Private instruction (Iowa Code chapter 299A)",
+     "source_url": "https://www.legis.iowa.gov/docs/code/299A.pdf",
+     "quote": "Each child of compulsory attendance age who is receiving competent private instruction shall either be evaluated annually by May 31",
+     "read": "2026-12-29",
+     "note": ""
+    },
+    {
+     "topic": "assessment",
+     "rule": "The annual evaluation is reported to the school district and the department of education by August 1.",
+     "value": "report by Aug 1",
+     "status": "required",
+     "source_title": "Iowa rules: Private instruction and dual enrollment (IAC 281, chapter 31)",
+     "source_url": "https://www.legis.iowa.gov/docs/iac/chapter/281.31.pdf",
+     "quote": "Report the child’s annual evaluation to the school district of residence of the child and to the department of education by August 1.",
+     "read": "2026-12-29",
+     "note": ""
+    },
+    {
+     "topic": "records",
+     "rule": "No official statement found",
+     "value": "",
+     "status": "not_found",
+     "source_title": "",
+     "source_url": "",
+     "quote": "",
+     "read": "",
+     "note": "Searched the state's law and official pages; no statement either way."
+    },
+    {
+     "topic": "teacher",
+     "rule": "No official statement found",
+     "value": "",
+     "status": "not_found",
+     "source_title": "",
+     "source_url": "",
+     "quote": "",
+     "read": "",
+     "note": "Searched the state's law and official pages; no statement either way."
+    }
+   ]
+  }
+ ]
+}

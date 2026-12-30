@@ -1,0 +1,229 @@
+{
+ "license": "CC BY 4.0",
+ "source": "Yearbound (https://yearbound.org/homeschool-laws-dataset)",
+ "updated": "2026-12-29",
+ "disclaimer": "Compiled from official sources. Not legal advice; check the linked source before you act.",
+ "state": "DE",
+ "name": "Delaware",
+ "options": [
+  {
+   "id": "single-family",
+   "name": "Single-family homeschool",
+   "legal_basis": "14 Del. C. §§ 2703, 2703A, 2704",
+   "rules": [
+    {
+     "topic": "notice",
+     "rule": "Homeschools count as nonpublic schools, and persons conducting nonpublic schools submit a statement of pupil enrollment to the Department of Education every year by September 30.",
+     "value": "enrollment by Sep 30 yearly; attendance by Jul 31 yearly",
+     "status": "required",
+     "source_title": "14 Del. C. ch. 27 subch. I (§§ 2703, 2703A, 2704)",
+     "source_url": "https://delcode.delaware.gov/title14/c027/sc01/index.html",
+     "quote": "(b) Such persons shall also submit annually, no later than September 30, a statement of pupil enrollment on such forms as prescribed by the Department of Education.",
+     "read": "2026-12-08",
+     "note": "\"Such persons\" are those conducting nonpublic schools (§ 2704(a)); § 2703A(a) says a homeschool is considered a nonpublic school. § 2704(a) also requires an end-of-year attendance report on or before July 31. How a new homeschool first registers is on DOE pages that were blocked (Cloudflare) and is not covered."
+    },
+    {
+     "topic": "subjects",
+     "rule": "No official statement found",
+     "value": "",
+     "status": "not_found",
+     "source_title": "",
+     "source_url": "",
+     "quote": "",
+     "read": "",
+     "note": "Searched the state's law and official pages; no statement either way."
+    },
+    {
+     "topic": "days_hours",
+     "rule": "No set number of days: the Department of Education does not require nonpublic schools to be open a specific number of days.",
+     "value": "none",
+     "status": "none_in_law",
+     "source_title": "Delaware Department of Education: Homeschool questions and answers",
+     "source_url": "https://education.delaware.gov/families/k12/homeschools-and-private-schools/frequently-asked-questions-faqs/",
+     "quote": "The DDOE does not require a specific number of days for nonpublic schools to be open during a school year.",
+     "read": "2026-12-29",
+     "note": ""
+    },
+    {
+     "topic": "assessment",
+     "rule": "No testing is required; private testing is optional.",
+     "value": "none",
+     "status": "none_in_law",
+     "source_title": "Delaware Department of Education: Homeschool questions and answers",
+     "source_url": "https://education.delaware.gov/families/k12/homeschools-and-private-schools/frequently-asked-questions-faqs/",
+     "quote": "There are private options available if you wish to pursue annual testing for you child(ren).",
+     "read": "2026-12-29",
+     "note": ""
+    },
+    {
+     "topic": "records",
+     "rule": "No official statement found",
+     "value": "",
+     "status": "not_found",
+     "source_title": "",
+     "source_url": "",
+     "quote": "",
+     "read": "",
+     "note": "Searched the state's law and official pages; no statement either way."
+    },
+    {
+     "topic": "teacher",
+     "rule": "No official statement found",
+     "value": "",
+     "status": "not_found",
+     "source_title": "",
+     "source_url": "",
+     "quote": "",
+     "read": "",
+     "note": "Searched the state's law and official pages; no statement either way."
+    }
+   ]
+  },
+  {
+   "id": "multi-family",
+   "name": "Multi-family homeschool",
+   "legal_basis": "14 Del. C. §§ 2703, 2703A, 2704",
+   "rules": [
+    {
+     "topic": "notice",
+     "rule": "Homeschools count as nonpublic schools, and persons conducting nonpublic schools submit a statement of pupil enrollment to the Department of Education every year by September 30; for a multi-family homeschool, its liaison does the registration and reporting.",
+     "value": "enrollment by Sep 30 yearly; attendance by Jul 31 yearly",
+     "status": "required",
+     "source_title": "14 Del. C. ch. 27 subch. I (§§ 2703, 2703A, 2704)",
+     "source_url": "https://delcode.delaware.gov/title14/c027/sc01/index.html",
+     "quote": "(b) Such persons shall also submit annually, no later than September 30, a statement of pupil enrollment on such forms as prescribed by the Department of Education.",
+     "read": "2026-12-08",
+     "note": "\"Such persons\" are those conducting nonpublic schools (§ 2704(a)); § 2703A(a) says a homeschool is considered a nonpublic school. § 2704(a) also requires an end-of-year attendance report on or before July 31. § 2703A(b)(1) says one person acts as liaison to the Department for reporting enrollment and attendance for all families. In practice, families joining a multi-family homeschool don't register their own school: DDOE's Register for a Nonpublic School page (https://education.delaware.gov/families/k12/homeschools-and-private-schools/opening-a-nonpublic-school/) says \"For multi-family homeschools, the school’s liaison/administrator is responsible for registration, reporting, and enrollment. They will add students to the multi-family homeschool as part of the enrollment process and provide the parent/guardian with a copy of the acknowledgement page.\" (Read from the Internet Archive copy of 2026-08-14; the live page refused our connection.)"
+    },
+    {
+     "topic": "subjects",
+     "rule": "No official statement found",
+     "value": "",
+     "status": "not_found",
+     "source_title": "",
+     "source_url": "",
+     "quote": "",
+     "read": "",
+     "note": "Searched the state's law and official pages; no statement either way."
+    },
+    {
+     "topic": "days_hours",
+     "rule": "No set number of days: the Department of Education does not require nonpublic schools to be open a specific number of days.",
+     "value": "none",
+     "status": "none_in_law",
+     "source_title": "Delaware Department of Education: Homeschool questions and answers",
+     "source_url": "https://education.delaware.gov/families/k12/homeschools-and-private-schools/frequently-asked-questions-faqs/",
+     "quote": "The DDOE does not require a specific number of days for nonpublic schools to be open during a school year.",
+     "read": "2026-12-29",
+     "note": ""
+    },
+    {
+     "topic": "assessment",
+     "rule": "No testing is required; private testing is optional.",
+     "value": "none",
+     "status": "none_in_law",
+     "source_title": "Delaware Department of Education: Homeschool questions and answers",
+     "source_url": "https://education.delaware.gov/families/k12/homeschools-and-private-schools/frequently-asked-questions-faqs/",
+     "quote": "There are private options available if you wish to pursue annual testing for you child(ren).",
+     "read": "2026-12-29",
+     "note": ""
+    },
+    {
+     "topic": "records",
+     "rule": "No official statement found",
+     "value": "",
+     "status": "not_found",
+     "source_title": "",
+     "source_url": "",
+     "quote": "",
+     "read": "",
+     "note": "Searched the state's law and official pages; no statement either way."
+    },
+    {
+     "topic": "teacher",
+     "rule": "No official statement found",
+     "value": "",
+     "status": "not_found",
+     "source_title": "",
+     "source_url": "",
+     "quote": "",
+     "read": "",
+     "note": "Searched the state's law and official pages; no statement either way."
+    }
+   ]
+  },
+  {
+   "id": "single-family-coordinated",
+   "name": "Single-family homeschool coordinated with the local school district (in the law; not one of DDOE's two main types)",
+   "legal_basis": "14 Del. C. §§ 2703, 2703A, 2704",
+   "rules": [
+    {
+     "topic": "notice",
+     "rule": "Homeschools count as nonpublic schools, and persons conducting nonpublic schools submit a statement of pupil enrollment to the Department of Education every year by September 30.",
+     "value": "enrollment by Sep 30 yearly; attendance by Jul 31 yearly",
+     "status": "required",
+     "source_title": "14 Del. C. ch. 27 subch. I (§§ 2703, 2703A, 2704)",
+     "source_url": "https://delcode.delaware.gov/title14/c027/sc01/index.html",
+     "quote": "(b) Such persons shall also submit annually, no later than September 30, a statement of pupil enrollment on such forms as prescribed by the Department of Education.",
+     "read": "2026-12-08",
+     "note": "\"Such persons\" are those conducting nonpublic schools (§ 2704(a)); § 2703A(a) says a homeschool is considered a nonpublic school. § 2704(a) also requires an end-of-year attendance report on or before July 31. How a new homeschool first registers is on DOE pages that were blocked (Cloudflare) and is not covered. This option is in the law (§ 2703A) but DDOE's Nonpublic Schools page (https://education.delaware.gov/families/k12/homeschools-and-private-schools/) says \"There are two main types of homeschool; single-family and multi-family.\" (Read from the Internet Archive copy of 2026-08-25; the live page refused our connection.) Check with your district whether it offers this option."
+    },
+    {
+     "topic": "subjects",
+     "rule": "The local superintendent must determine in writing that the child gets regular and thorough instruction in the subjects prescribed for Delaware public schools, using a superintendent-approved curriculum.",
+     "value": "public school subjects via approved curriculum",
+     "status": "required",
+     "source_title": "14 Del. C. ch. 27 subch. I (§§ 2703, 2703A, 2704)",
+     "source_url": "https://delcode.delaware.gov/title14/c027/sc01/index.html",
+     "quote": "The local superintendent shall determine in writing that the student is or will be provided with regular and thorough instruction by the student’s parent or legal guardian in the subjects prescribed for the public schools of the State",
+     "read": "2026-12-08",
+     "note": "This option is in the law (§ 2703A) but DDOE's Nonpublic Schools page (https://education.delaware.gov/families/k12/homeschools-and-private-schools/) says \"There are two main types of homeschool; single-family and multi-family.\" (Read from the Internet Archive copy of 2026-08-25; the live page refused our connection.) Check with your district whether it offers this option."
+    },
+    {
+     "topic": "days_hours",
+     "rule": "No official statement found",
+     "value": "",
+     "status": "not_found",
+     "source_title": "",
+     "source_url": "",
+     "quote": "",
+     "read": "",
+     "note": "Searched the state's law and official pages; no statement either way."
+    },
+    {
+     "topic": "assessment",
+     "rule": "No official statement found",
+     "value": "",
+     "status": "not_found",
+     "source_title": "",
+     "source_url": "",
+     "quote": "",
+     "read": "",
+     "note": "Searched the state's law and official pages; no statement either way."
+    },
+    {
+     "topic": "records",
+     "rule": "No official statement found",
+     "value": "",
+     "status": "not_found",
+     "source_title": "",
+     "source_url": "",
+     "quote": "",
+     "read": "",
+     "note": "Searched the state's law and official pages; no statement either way."
+    },
+    {
+     "topic": "teacher",
+     "rule": "No official statement found",
+     "value": "",
+     "status": "not_found",
+     "source_title": "",
+     "source_url": "",
+     "quote": "",
+     "read": "",
+     "note": "Searched the state's law and official pages; no statement either way."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,83 @@
+{
+ "license": "CC BY 4.0",
+ "source": "Yearbound (https://yearbound.org/homeschool-laws-dataset)",
+ "updated": "2026-12-29",
+ "disclaimer": "Compiled from official sources. Not legal advice; check the linked source before you act.",
+ "state": "WI",
+ "name": "Wisconsin",
+ "options": [
+  {
+   "id": "home-based",
+   "name": "Home-based private educational program",
+   "legal_basis": "Wis. Stat. §§ 118.15(4), 118.165(1), 115.001(3g), 115.30(3)",
+   "rules": [
+    {
+     "topic": "notice",
+     "rule": "The parent files the online PI-1206 Homeschool Enrollment Report every year on or before October 15.",
+     "value": "PI-1206 yearly by Oct 15",
+     "status": "required",
+     "source_title": "Wisconsin DPI, Home-Based Private Educational Program FAQ (March 2026)",
+     "source_url": "https://dpi.state.wi.us/media/27643/download?inline",
+     "quote": "Under current law, homeschooling parents are required to file the online PI-1206 homeschool report annually, on or before October 15.",
+     "read": "2026-12-08",
+     "note": "Statute site (docs.legis.wisconsin.gov) unreachable on 2026-12-08; DPI FAQ used. If a child leaves a school after Oct 15, DPI says the report should be filed or updated by the date the child stops attending. Withdrawing a child enrolled now: DPI's guidance to districts (WISEdata, Non-Traditional Students, https://dpi.wi.gov/wisedata/uncommon-situations/non-traditional-students, read 2026-12-11) says \"If a student is enrolled in a school prior to October 15 and then makes a shift to homeschooling after enrolling in an LEA, the parent is still responsible for following the district attendance policies.\" and \"Schools can record absences until the HOMER registration (PI-1206) is complete.\" Some districts have their own withdrawal form; check with your district."
+    },
+    {
+     "topic": "subjects",
+     "rule": "The program must provide a sequentially progressive curriculum of fundamental instruction in reading, language arts, mathematics, social studies, science and health.",
+     "value": "reading, language arts, math, social studies, science, health",
+     "status": "required",
+     "source_title": "Wisconsin DPI, Home-Based Private Educational Program FAQ (March 2026)",
+     "source_url": "https://dpi.state.wi.us/media/27643/download?inline",
+     "quote": "the program must provide a \"… sequentially progressive curriculum of fundamental instruction in reading, language arts, mathematics, social studies, science and health.\"",
+     "read": "2026-12-08",
+     "note": "DPI FAQ quoting Wis. Stat. § 118.165(1)."
+    },
+    {
+     "topic": "days_hours",
+     "rule": "The program must provide at least 875 hours of instruction each school year.",
+     "value": "875 hours",
+     "status": "required",
+     "source_title": "Wisconsin DPI, Home-Based Private Educational Program FAQ (March 2026)",
+     "source_url": "https://dpi.state.wi.us/media/27643/download?inline",
+     "quote": "Wis. Stat. sec.118.165(1) specifies that a home-based private educational program must provide \"… at least 875 hours of instruction each school year.\"",
+     "read": "2026-12-08",
+     "note": ""
+    },
+    {
+     "topic": "assessment",
+     "rule": "Wisconsin homeschool law does not require any testing or assessment.",
+     "value": "none",
+     "status": "none_in_law",
+     "source_title": "Wisconsin DPI, Home-Based Private Educational Program FAQ (March 2026)",
+     "source_url": "https://dpi.state.wi.us/media/27643/download?inline",
+     "quote": "Wisconsin's homeschooling laws do not require any form of testing or assessment.",
+     "read": "2026-12-08",
+     "note": ""
+    },
+    {
+     "topic": "records",
+     "rule": "The parent keeps copies of the PI-1206 homeschool reports.",
+     "value": "copies of PI-1206 reports",
+     "status": "required",
+     "source_title": "Wisconsin Department of Public Instruction: Homeschooling questions and answers (March 2026)",
+     "source_url": "https://dpi.wi.gov/media/27643/download?inline",
+     "quote": "It is the responsibility of the parent to maintain copies of PI-1206 reports.",
+     "read": "2026-12-29",
+     "note": ""
+    },
+    {
+     "topic": "teacher",
+     "rule": "There are no minimum education requirements for homeschooling parents, and they do not need a teaching certificate or license.",
+     "value": "none",
+     "status": "none_in_law",
+     "source_title": "Wisconsin DPI, Home-Based Private Educational Program FAQ (March 2026)",
+     "source_url": "https://dpi.state.wi.us/media/27643/download?inline",
+     "quote": "Under Wisconsin law, there are no minimum educational requirements for parents who provide a home-based private educational program. Nor are homeschooling parents required to hold a teaching certificate or license.",
+     "read": "2026-12-08",
+     "note": ""
+    }
+   ]
+  }
+ ]
+}

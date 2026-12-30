@@ -1,0 +1,18 @@
+{
+  "openapi": "3.0.3",
+  "info": {
+    "title": "US Homeschool Laws",
+    "description": "Homeschool rules for all 50 US states and DC as static JSON: notice, parent qualifications, subjects, days or hours, testing and records. Every rule links its official source with an exact quote. Free, no key. Compiled by Yearbound from official sources; not legal advice.",
+    "version": "1.0.0",
+    "contact": { "name": "Yearbound", "url": "https://yearbound.org/homeschool-laws-dataset", "email": "hello@yearbound.org" },
+    "license": { "name": "CC BY 4.0", "url": "https://creativecommons.org/licenses/by/4.0/" }
+  },
+  "externalDocs": { "url": "https://year-bound.github.io/homeschool-laws/" },
+  "servers": [{ "url": "https://year-bound.github.io/homeschool-laws/v1" }],
+  "paths": {
+    "/states.json": { "get": { "operationId": "listStates", "summary": "List all 51 jurisdictions", "responses": { "200": { "description": "States with links to their rules", "content": { "application/json": { "schema": { "type": "object" } } } } } } },
+    "/states/{state}.json": { "get": { "operationId": "getState", "summary": "Every legal homeschool option in one state, with its rules", "parameters": [{ "name": "state", "in": "path", "required": true, "description": "Two-letter code in capitals, for example TX or DC", "schema": { "type": "string", "pattern": "^[A-Z]{2}$" }, "example": "TX" }], "responses": { "200": { "description": "The state's options and rules", "content": { "application/json": { "schema": { "type": "object" } } } }, "404": { "description": "Unknown state code" } } } },
+    "/topics/{topic}.json": { "get": { "operationId": "getTopic", "summary": "One requirement across every state", "parameters": [{ "name": "topic", "in": "path", "required": true, "schema": { "type": "string", "enum": ["notice", "teacher", "subjects", "days_hours", "assessment", "records"] }, "example": "notice" }], "responses": { "200": { "description": "Rules on this topic", "content": { "application/json": { "schema": { "type": "object" } } } } } } },
+    "/all.json": { "get": { "operationId": "getAll", "summary": "The whole dataset", "responses": { "200": { "description": "All rows", "content": { "application/json": { "schema": { "type": "object" } } } } } } }
+  }
+}

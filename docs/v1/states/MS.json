@@ -1,0 +1,83 @@
+{
+ "license": "CC BY 4.0",
+ "source": "Yearbound (https://yearbound.org/homeschool-laws-dataset)",
+ "updated": "2026-12-29",
+ "disclaimer": "Compiled from official sources. Not legal advice; check the linked source before you act.",
+ "state": "MS",
+ "name": "Mississippi",
+ "options": [
+  {
+   "id": "home-instruction",
+   "name": "Home instruction program",
+   "legal_basis": "Miss. Code § 37-13-91(3)(c), as amended by SB 2103 (2026)",
+   "rules": [
+    {
+     "topic": "notice",
+     "rule": "The parent returns a certificate of enrollment to the school attendance officer by August 15 each year.",
+     "value": "by Aug 15 yearly",
+     "status": "required",
+     "source_title": "Mississippi law: School attendance and home instruction (Miss. Code § 37-13-91, in section 44 of this July 2026 act)",
+     "source_url": "https://billstatus.ls.state.ms.us/documents/20261E/html/SB/2001-2099/SB2001SG.htm",
+     "quote": "The certificate of enrollment shall be returned to the school attendance officer where the child resides on or before August 15 of each year.",
+     "read": "2026-12-29",
+     "note": ""
+    },
+    {
+     "topic": "subjects",
+     "rule": "No state agency has authority over a home instruction program's curriculum, so the state sets no subjects.",
+     "value": "none set by the state",
+     "status": "none_in_law",
+     "source_title": "Mississippi law: School attendance and home instruction (Miss. Code § 37-13-91, in section 44 of this July 2026 act)",
+     "source_url": "https://billstatus.ls.state.ms.us/documents/20261E/html/SB/2001-2099/SB2001SG.htm",
+     "quote": "any right or authority to any state agency or other entity to control, manage, supervise, provide for or affect the operation, management, program, curriculum, admissions policy or discipline of any such school or home instruction program.",
+     "read": "2026-12-29",
+     "note": ""
+    },
+    {
+     "topic": "days_hours",
+     "rule": "The law sets no fixed day count for nonpublic schools; the nonpublic school term is the number of days each school requires for promotion from grade to grade.",
+     "value": "set by the school; no state minimum",
+     "status": "none_in_law",
+     "source_title": "Mississippi SB 2103 (2026), as sent to Governor, amending Miss. Code § 37-13-91 (Chapter 477, Law)",
+     "source_url": "https://billstatus.ls.state.ms.us/documents/2026/html/SB/2100-2199/SB2103SG.htm",
+     "quote": "except that the \"nonpublic\" school term shall be the number of days that each school shall require for promotion from grade to grade.",
+     "read": "2026-12-08",
+     "note": "§ 37-13-91(2)(i) defines nonpublic school to include home instruction programs. Source is the enacted bill text, not the compiled code: later amendments can't be ruled out."
+    },
+    {
+     "topic": "assessment",
+     "rule": "No official statement found",
+     "value": "",
+     "status": "not_found",
+     "source_title": "",
+     "source_url": "",
+     "quote": "",
+     "read": "",
+     "note": "Searched the state's law and official pages; no statement either way."
+    },
+    {
+     "topic": "records",
+     "rule": "No official statement found",
+     "value": "",
+     "status": "not_found",
+     "source_title": "",
+     "source_url": "",
+     "quote": "",
+     "read": "",
+     "note": "Searched the state's law and official pages; no statement either way."
+    },
+    {
+     "topic": "teacher",
+     "rule": "No official statement found",
+     "value": "",
+     "status": "not_found",
+     "source_title": "",
+     "source_url": "",
+     "quote": "",
+     "read": "",
+     "note": "Searched the state's law and official pages; no statement either way."
+    }
+   ]
+  }
+ ]
+}
