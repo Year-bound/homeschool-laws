@@ -1,0 +1,434 @@
+{
+ "license": "CC BY 4.0",
+ "source": "Yearbound (https://yearbound.org/homeschool-laws-dataset)",
+ "updated": "2026-12-29",
+ "disclaimer": "Compiled from official sources. Not legal advice; check the linked source before you act.",
+ "states": [
+  {
+   "state": "AK",
+   "name": "Alaska",
+   "notice": "some",
+   "days_hours": "some",
+   "assessment": "some",
+   "records": "some"
+  },
+  {
+   "state": "AL",
+   "name": "Alabama",
+   "notice": "all",
+   "days_hours": "some",
+   "assessment": "not_found",
+   "records": "all"
+  },
+  {
+   "state": "AR",
+   "name": "Arkansas",
+   "notice": "all",
+   "days_hours": "none",
+   "assessment": "none",
+   "records": "not_found"
+  },
+  {
+   "state": "AZ",
+   "name": "Arizona",
+   "notice": "all",
+   "days_hours": "some",
+   "assessment": "not_found",
+   "records": "not_found"
+  },
+  {
+   "state": "CA",
+   "name": "California",
+   "notice": "some",
+   "days_hours": "some",
+   "assessment": "not_found",
+   "records": "some"
+  },
+  {
+   "state": "CO",
+   "name": "Colorado",
+   "notice": "some",
+   "days_hours": "some",
+   "assessment": "some",
+   "records": "some"
+  },
+  {
+   "state": "CT",
+   "name": "Connecticut",
+   "notice": "some",
+   "days_hours": "none",
+   "assessment": "none",
+   "records": "not_found",
+   "notes": {
+    "notice": "From the 2028-29 school year."
+   }
+  },
+  {
+   "state": "DC",
+   "name": "District of Columbia",
+   "notice": "all",
+   "days_hours": "none",
+   "assessment": "none",
+   "records": "all"
+  },
+  {
+   "state": "DE",
+   "name": "Delaware",
+   "notice": "all",
+   "days_hours": "not_found",
+   "assessment": "not_found",
+   "records": "not_found"
+  },
+  {
+   "state": "FL",
+   "name": "Florida",
+   "notice": "some",
+   "days_hours": "some",
+   "assessment": "some",
+   "records": "some"
+  },
+  {
+   "state": "GA",
+   "name": "Georgia",
+   "notice": "all",
+   "days_hours": "all",
+   "assessment": "all",
+   "records": "all"
+  },
+  {
+   "state": "HI",
+   "name": "Hawaii",
+   "notice": "all",
+   "days_hours": "some",
+   "assessment": "all",
+   "records": "some"
+  },
+  {
+   "state": "IA",
+   "name": "Iowa",
+   "notice": "some",
+   "days_hours": "some",
+   "assessment": "some",
+   "records": "not_found"
+  },
+  {
+   "state": "ID",
+   "name": "Idaho",
+   "notice": "none",
+   "days_hours": "not_found",
+   "assessment": "none",
+   "records": "not_found"
+  },
+  {
+   "state": "IL",
+   "name": "Illinois",
+   "notice": "none",
+   "days_hours": "none",
+   "assessment": "none",
+   "records": "none"
+  },
+  {
+   "state": "IN",
+   "name": "Indiana",
+   "notice": "none",
+   "days_hours": "all",
+   "assessment": "none",
+   "records": "all"
+  },
+  {
+   "state": "KS",
+   "name": "Kansas",
+   "notice": "all",
+   "days_hours": "all",
+   "assessment": "not_found",
+   "records": "not_found"
+  },
+  {
+   "state": "KY",
+   "name": "Kentucky",
+   "notice": "all",
+   "days_hours": "none",
+   "assessment": "not_found",
+   "records": "all"
+  },
+  {
+   "state": "LA",
+   "name": "Louisiana",
+   "notice": "all",
+   "days_hours": "all",
+   "assessment": "none",
+   "records": "some"
+  },
+  {
+   "state": "MA",
+   "name": "Massachusetts",
+   "notice": "all",
+   "days_hours": "none",
+   "assessment": "not_found",
+   "records": "not_found"
+  },
+  {
+   "state": "MD",
+   "name": "Maryland",
+   "notice": "all",
+   "days_hours": "none",
+   "assessment": "some",
+   "records": "some"
+  },
+  {
+   "state": "ME",
+   "name": "Maine",
+   "notice": "all",
+   "days_hours": "all",
+   "assessment": "all",
+   "records": "all"
+  },
+  {
+   "state": "MI",
+   "name": "Michigan",
+   "notice": "some",
+   "days_hours": "not_found",
+   "assessment": "none",
+   "records": "none"
+  },
+  {
+   "state": "MN",
+   "name": "Minnesota",
+   "notice": "all",
+   "days_hours": "not_found",
+   "assessment": "some",
+   "records": "some"
+  },
+  {
+   "state": "MO",
+   "name": "Missouri",
+   "notice": "not_found",
+   "days_hours": "all",
+   "assessment": "not_found",
+   "records": "all"
+  },
+  {
+   "state": "MS",
+   "name": "Mississippi",
+   "notice": "all",
+   "days_hours": "none",
+   "assessment": "not_found",
+   "records": "not_found"
+  },
+  {
+   "state": "MT",
+   "name": "Montana",
+   "notice": "all",
+   "days_hours": "all",
+   "assessment": "not_found",
+   "records": "all"
+  },
+  {
+   "state": "NC",
+   "name": "North Carolina",
+   "notice": "all",
+   "days_hours": "none",
+   "assessment": "all",
+   "records": "all",
+   "notes": {
+    "days_hours": "A regular schedule for at least nine calendar months."
+   }
+  },
+  {
+   "state": "ND",
+   "name": "North Dakota",
+   "notice": "all",
+   "days_hours": "all",
+   "assessment": "all",
+   "records": "all"
+  },
+  {
+   "state": "NE",
+   "name": "Nebraska",
+   "notice": "all",
+   "days_hours": "all",
+   "assessment": "none",
+   "records": "not_found"
+  },
+  {
+   "state": "NH",
+   "name": "New Hampshire",
+   "notice": "some",
+   "days_hours": "not_found",
+   "assessment": "none",
+   "records": "none",
+   "notes": {
+    "notice": "Only when leaving public school."
+   }
+  },
+  {
+   "state": "NJ",
+   "name": "New Jersey",
+   "notice": "none",
+   "days_hours": "not_found",
+   "assessment": "none",
+   "records": "not_found"
+  },
+  {
+   "state": "NM",
+   "name": "New Mexico",
+   "notice": "all",
+   "days_hours": "all",
+   "assessment": "none",
+   "records": "all"
+  },
+  {
+   "state": "NV",
+   "name": "Nevada",
+   "notice": "all",
+   "days_hours": "not_found",
+   "assessment": "not_found",
+   "records": "all"
+  },
+  {
+   "state": "NY",
+   "name": "New York",
+   "notice": "all",
+   "days_hours": "all",
+   "assessment": "all",
+   "records": "all"
+  },
+  {
+   "state": "OH",
+   "name": "Ohio",
+   "notice": "all",
+   "days_hours": "not_found",
+   "assessment": "not_found",
+   "records": "not_found"
+  },
+  {
+   "state": "OK",
+   "name": "Oklahoma",
+   "notice": "none",
+   "days_hours": "none",
+   "assessment": "none",
+   "records": "not_found",
+   "notes": {
+    "days_hours": "The full term the district's schools are in session."
+   }
+  },
+  {
+   "state": "OR",
+   "name": "Oregon",
+   "notice": "all",
+   "days_hours": "none",
+   "assessment": "all",
+   "records": "all"
+  },
+  {
+   "state": "PA",
+   "name": "Pennsylvania",
+   "notice": "all",
+   "days_hours": "all",
+   "assessment": "some",
+   "records": "some"
+  },
+  {
+   "state": "RI",
+   "name": "Rhode Island",
+   "notice": "all",
+   "days_hours": "all",
+   "assessment": "none",
+   "records": "all"
+  },
+  {
+   "state": "SC",
+   "name": "South Carolina",
+   "notice": "some",
+   "days_hours": "all",
+   "assessment": "some",
+   "records": "some"
+  },
+  {
+   "state": "SD",
+   "name": "South Dakota",
+   "notice": "all",
+   "days_hours": "not_found",
+   "assessment": "none",
+   "records": "not_found"
+  },
+  {
+   "state": "TN",
+   "name": "Tennessee",
+   "notice": "some",
+   "days_hours": "all",
+   "assessment": "some",
+   "records": "some"
+  },
+  {
+   "state": "TX",
+   "name": "Texas",
+   "notice": "some",
+   "days_hours": "not_found",
+   "assessment": "not_found",
+   "records": "not_found",
+   "notes": {
+    "notice": "Only when leaving public school."
+   }
+  },
+  {
+   "state": "UT",
+   "name": "Utah",
+   "notice": "all",
+   "days_hours": "none",
+   "assessment": "none",
+   "records": "none"
+  },
+  {
+   "state": "VA",
+   "name": "Virginia",
+   "notice": "all",
+   "days_hours": "some",
+   "assessment": "some",
+   "records": "some"
+  },
+  {
+   "state": "VT",
+   "name": "Vermont",
+   "notice": "all",
+   "days_hours": "all",
+   "assessment": "all",
+   "records": "all"
+  },
+  {
+   "state": "WA",
+   "name": "Washington",
+   "notice": "some",
+   "days_hours": "all",
+   "assessment": "all",
+   "records": "some"
+  },
+  {
+   "state": "WI",
+   "name": "Wisconsin",
+   "notice": "all",
+   "days_hours": "all",
+   "assessment": "none",
+   "records": "all"
+  },
+  {
+   "state": "WV",
+   "name": "West Virginia",
+   "notice": "all",
+   "days_hours": "some",
+   "assessment": "some",
+   "records": "all"
+  },
+  {
+   "state": "WY",
+   "name": "Wyoming",
+   "notice": "none",
+   "days_hours": "none",
+   "assessment": "not_found",
+   "records": "not_found",
+   "notes": {
+    "days_hours": "Attendance while the district's public schools are in session."
+   }
+  }
+ ]
+}

@@ -14,6 +14,7 @@ Base URL: `https://year-bound.github.io/homeschool-laws/v1`
 | [`/states.json`](v1/states.json) | The 51 jurisdictions, with a link to each |
 | [`/states/TX.json`](v1/states/TX.json) | Every legal homeschool option in one state and its rules |
 | [`/topics/notice.json`](v1/topics/notice.json) | One requirement across every state |
+| [`/summary.json`](v1/summary.json) | One word per state for notice, days or hours, testing and records |
 | [`/all.json`](v1/all.json) | The whole dataset |
 
 State codes are two capital letters, and DC is included. Topics are [`notice`](v1/topics/notice.json), [`teacher`](v1/topics/teacher.json), [`subjects`](v1/topics/subjects.json), [`days_hours`](v1/topics/days_hours.json), [`assessment`](v1/topics/assessment.json) and [`records`](v1/topics/records.json).
@@ -30,6 +31,12 @@ for (const option of texas.options) {
   console.log(option.name, "-", notice.rule, notice.source_url);
 }
 ```
+
+## Maps
+
+![US tile map: 32 of the 50 states and DC require a notice to homeschool](maps/notice.svg)
+
+Free to reuse with credit, as SVG: [notice](maps/notice.svg), [days or hours](maps/days_hours.svg), [testing](maps/assessment.svg), [records](maps/records.svg).
 
 ## Reading a rule
 

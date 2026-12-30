@@ -27,5 +27,28 @@ for code in sorted(NAMES):
 write("states.json", {"states": index})
 for t in TOPICS:
     write(f"topics/{t}.json", {"topic": t, "rules": [{**r, "name": NAMES[r["state"]]} for r in rows if r["topic"] == t]})
+# One word per state and topic. "all": every legal option requires it. "some": only some options or cases.
+# "none": official sources say it is not required. "not_found": no official statement found.
+CONDITIONAL = {("CT", "notice"): "From the 2028-29 school year.", ("NH", "notice"): "Only when leaving public school.", ("TX", "notice"): "Only when leaving public school."}
+NO_SET_NUMBER = {("NC", "days_hours"): "A regular schedule for at least nine calendar months.", ("OK", "days_hours"): "The full term the district's schools are in session.", ("WY", "days_hours"): "Attendance while the district's public schools are in session."}
+summary = []
+for code in sorted(NAMES):
+    row = {"state": code, "name": NAMES[code]}; notes = {}
+    for t in ("notice", "days_hours", "assessment", "records"):
+        last = {r["option_id"]: r["status"] for r in rows if r["state"] == code and r["topic"] == t}
+        options_all = {r["option_id"] for r in rows if r["state"] == code}
+        seen = [last.get(o) for o in options_all]
+        if (code, t) in NO_SET_NUMBER: v, notes[t] = "none", NO_SET_NUMBER[code, t]
+        elif all(x == "required" for x in seen): v = "all"
+        elif "required" in seen: v = "some"
+        elif all(x == "none_in_law" for x in seen): v = "none"
+        else: v = "not_found"
+        if v == "all" and (code, t) in CONDITIONAL: v, notes[t] = "some", CONDITIONAL[code, t]
+        row[t] = v
+    if notes: row["notes"] = notes
+    summary.append(row)
+write("summary.json", {"states": summary})
+for t in ("notice", "days_hours", "assessment", "records"):
+    print(t, {k: sum(r[t] == k for r in summary) for k in ("all", "some", "not_found", "none")})
 write("all.json", {"rules": rows})
 print(len(rows), "rows,", len(index), "states,", len(list(out.rglob("*.json"))), "files")
